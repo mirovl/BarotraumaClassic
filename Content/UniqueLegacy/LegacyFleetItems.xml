@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <Item identifier="legacy_railgunloader" nameidentifier="railgunloader" variantof="railgunloader">
+    <ItemContainer capacity="6" slotsperrow="6" />
+  </Item>
+</Items>

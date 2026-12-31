@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Afflictions>
+  <!-- UI-owned Affliction. No health effects, treatments or saved instances. -->
+  <Affliction identifier="classicexertion" type="classicfeedback" limbspecific="false" indicatorlimb="Torso"
+    maxstrength="100" healableinmedicalclinic="false" treatmentthreshold="101" treatmentsuggestionthreshold="101"
+    showinhealthscannerthreshold="101" showiconthreshold="0.5" showicontoothersthreshold="0.5"
+    vitalitylossrequiredfortreatment="true" hideiconafterdelay="false" showdescriptionintooltip="true">
+    <Icon texture="%ModDir%/Content/Ocean/Exertion.png" sourcerect="0,0,128,128" origin="0,0" />
+    <Description textidentifier="classicexertion.light" minstrength="0" maxstrength="50" />
+    <Description textidentifier="classicexertion.moderate" minstrength="50" maxstrength="80" />
+    <Description textidentifier="classicexertion.exhausted" minstrength="100" maxstrength="101" />
+    <Description textidentifier="classicexertion.heavy" minstrength="80" maxstrength="100" />
+    <Effect minstrength="0" maxstrength="100" />
+  </Affliction>
+</Afflictions>

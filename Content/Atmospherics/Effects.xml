@@ -1,0 +1,11 @@
+<Particles>
+  <classicairlayer lifetime="1" drawtarget="Air" blendstate="AlphaBlend">
+    <sprite texture="%ModDir%/Content/Atmospherics/SmokeLayer.png" sourcerect="0,0,384,160" origin="0,0" />
+  </classicairlayer>
+  <classicairsoot lifetime="1.6" startsizemin="0.08,0.07" startsizemax="0.14,0.12" sizechangemin="0.04,0.03" sizechangemax="0.07,0.06" startcolor="90,92,93,155" endcolor="88,90,90,0" growtime="0.25" drawalways="true" usecollision="true" collisionradius="5" deleteoncollision="true" drawtarget="Air" blendstate="AlphaBlend" animduration="1.6">
+    <animatedsprite texture="Content/Particles/SmokeParticleSheet.png" sourcerect="0,0,1024,1024" columns="5" rows="5" />
+  </classicairsoot>
+  <classicairvapor lifetime="1.2" startsizemin="0.045,0.055" startsizemax="0.075,0.08" sizechangemin="0.09,0.08" sizechangemax="0.14,0.14" startcolor="204,217,220,165" endcolor="207,218,219,0" growtime="0.1" drawalways="true" usecollision="true" collisionradius="4" deleteoncollision="true" drawtarget="Air" blendstate="AlphaBlend" animduration="1.2">
+    <animatedsprite texture="Content/Particles/SmokeParticleSheet.png" sourcerect="0,0,1024,1024" columns="5" rows="5" />
+  </classicairvapor>
+</Particles>

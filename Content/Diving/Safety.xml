@@ -1,0 +1,62 @@
+<Items>
+  <Item name="" identifier="classichandrail" category="Diving,Equipment" tags="smallitem,classicengineering" scale="0.56" health="145" cargocontaineridentifier="metalcrate" pickdistance="145" maxstacksize="1" impactSoundTag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Safety.png" sourcerect="104,48,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Safety.png" sourcerect="0,0,216,40" origin="0.5,0.5" depth="0.68" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Safety.png" sourcerect="224,0,216,40" origin="0.5,0.5" depth="0.68" maxcondition="48" fadein="true" />
+    <Price baseprice="130">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="12">
+      <RequiredSkill identifier="mechanical" level="15" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Body width="206" height="36" density="10" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="Any,RightHand,LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="58,0" handle1="0,0" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="mechanicalrepairsheader" deteriorationspeed="0" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairWrench" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem items="wrench" type="equipped" />
+    </Repairable>
+  </Item>
+  <Item name="" identifier="classicverticalrail" category="Diving,Equipment" tags="smallitem,classicengineering" scale="0.56" health="145" cargocontaineridentifier="metalcrate" pickdistance="145" maxstacksize="1" impactSoundTag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Safety.png" sourcerect="168,48,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Safety.png" sourcerect="0,48,40,216" origin="0.5,0.5" depth="0.68" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Safety.png" sourcerect="48,48,40,216" origin="0.5,0.5" depth="0.68" maxcondition="48" fadein="true" />
+    <Price baseprice="130">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="12">
+      <RequiredSkill identifier="mechanical" level="15" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Body width="36" height="206" density="10" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="Any,RightHand,LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="58,0" handle1="0,0" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="mechanicalrepairsheader" deteriorationspeed="0" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairWrench" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem items="wrench" type="equipped" />
+    </Repairable>
+  </Item>
+</Items>

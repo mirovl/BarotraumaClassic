@@ -1,0 +1,727 @@
+<Items>
+  <Item name="" identifier="classicairvent" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="125" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,0,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,0,92,62" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,0,92,62" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="240">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="24">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="86" height="56" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="pipe_in" displayname="classicair.pipe_in" maxwires="1" maxplayerconnectablewires="1" />
+      <output name="pipe_out" displayname="classicair.pipe_out" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <output name="flow_out" displayname="classicair.flow_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="80" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="33,-19" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairpump" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="125" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,72,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,72,92,62" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,72,92,62" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="490">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="25">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="2" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="86" height="56" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="pipe_in" displayname="classicair.pipe_in" maxwires="1" maxplayerconnectablewires="1" />
+      <output name="pipe_out" displayname="classicair.pipe_out" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <output name="flow_out" displayname="classicair.flow_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="180" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="33,-19" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairfilter" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="125" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,144,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,144,92,62" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,144,92,62" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="550">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="26">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="86" height="56" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="pipe_in" displayname="classicair.pipe_in" maxwires="1" maxplayerconnectablewires="1" />
+      <output name="pipe_out" displayname="classicair.pipe_out" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <output name="filter_out" displayname="classicair.filter_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="130" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="33,-19" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.12,0.12" anchor="Center" relativeoffset="0.17,0" style="ItemUI" />
+      <Containable items="carbon" />
+    </ItemContainer>
+  </Item>
+  <Item name="" identifier="classicairmanualvalve" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,216,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,216,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,216,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="80">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="14">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="pipe_in" displayname="classicair.pipe_in" maxwires="1" maxplayerconnectablewires="1" />
+      <output name="pipe_out" displayname="classicair.pipe_out" maxwires="1" maxplayerconnectablewires="1" />
+      <output name="valve_out" displayname="classicair.valve_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="0" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="16,-11" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <IntegerInput text="classicair.valve_out" propertyname="Opening" targetitemcomponent="ClassicAirDevice" min="0" max="100" step="5" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairelectricvalve" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,288,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,288,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,288,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="170">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="15">
+      <RequiredSkill identifier="electrical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="pipe_in" displayname="classicair.pipe_in" maxwires="1" maxplayerconnectablewires="1" />
+      <output name="pipe_out" displayname="classicair.pipe_out" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <input name="set_valve" displayname="classicair.set_valve" />
+      <output name="valve_out" displayname="classicair.valve_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="12" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="16,-11" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+      <IntegerInput text="classicair.valve_out" propertyname="Opening" targetitemcomponent="ClassicAirDevice" min="0" max="100" step="5" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairtee" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,360,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,360,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,360,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="45">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="16">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="pipe_in" displayname="classicair.pipe_in" maxwires="1" maxplayerconnectablewires="1" />
+      <output name="pipe_out" displayname="classicair.pipe_out" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="pipe_branch" displayname="classicair.pipe_branch" maxwires="1" maxplayerconnectablewires="1" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="0" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="16,-11" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+  </Item>
+  <Item name="" identifier="classicairgassensor" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,432,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,432,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,432,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="170">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="17">
+      <RequiredSkill identifier="electrical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <output name="oxygen_out" displayname="classicair.oxygen_out" />
+      <output name="co2_out" displayname="classicair.co2_out" />
+      <output name="smoke_out" displayname="classicair.smoke_out" />
+      <output name="alarm_out" displayname="classicair.alarm_out" />
+      <output name="sample_out" displayname="classicair.sample_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="10" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="16,-11" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairbarometer" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,504,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,504,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,504,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="85">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="18">
+      <RequiredSkill identifier="electrical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <output name="pressure_out" displayname="classicair.pressure_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="5" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="16,-11" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairthermometer" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,576,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,576,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,576,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="80">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="19">
+      <RequiredSkill identifier="electrical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <output name="temperature_out" displayname="classicair.temperature_out" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="5" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="16,-11" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairheater" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="125" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,648,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,648,92,62" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,648,92,62" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="410">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="33">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="2" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="86" height="56" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <input name="set_temperature" displayname="classicair.set_temperature" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="320" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="33,-19" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+      <IntegerInput text="classicair.set_temperature" propertyname="TargetTemperature" targetitemcomponent="ClassicAirDevice" min="0" max="40" step="1" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairsuppressor" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="125" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,720,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,720,92,62" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,720,92,62" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="640">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="34">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="86" height="56" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="set_state" displayname="classicair.set_state" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="75" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="33,-19" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.12,0.12" anchor="Center" relativeoffset="0.17,0" style="ItemUI" />
+      <Containable items="fireextinguisher" />
+    </ItemContainer>
+  </Item>
+  <Item name="" identifier="classicairmonitor" category="Electrical" tags="mediumitem,classicengineering,classicairdevice" scale="0.70" cargocontaineridentifier="metalcrate" health="125" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,792,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,792,92,62" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,792,92,62" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="240">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="35">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="86" height="56" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <input name="sample_in" displayname="classicair.sample_in" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="25" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+    <DecorativeSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="35,867,9,10" origin="0.5,0.5" offset="33,-19" depth="0.695">
+      <Conditional targetitemcomponent="ClassicAirDevice" indicator="eq true" />
+    </DecorativeSprite>
+    <CustomInterface canbeselected="true" ElementStates="1">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <TickBox text="classicair.drive" propertyname="Drive" targetitemcomponent="ClassicAirDevice" ContinuousSignal="false" GetValueInterval="0.5" />
+    </CustomInterface>
+  </Item>
+  <Item name="" identifier="classicairpipe" category="Electrical" Tags="smallitem,wire,classicairpipe" maxstacksize="32" maxstacksizecharacterinventory="8" spritecolor="255,255,255,255" InventoryIconColor="255,255,255,255" canbepicked="true" cargocontaineridentifier="metalcrate" scale="0.5" impactsoundtag="impact_metal_light">
+    <Price baseprice="22">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" sold="false" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Deconstruct time="1" />
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="58,865,36,21" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" depth="0.8" sourcerect="58,865,36,21" origin="0.5,0.5" />
+    <Body radius="14" width="60" density="15" />
+    <Holdable slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect" />
+    <Wire width="0.85" maxlength="1000">
+      <WireSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="2,868,16,10" origin="0.5,0.5" depth="0.845" />
+    </Wire>
+    <Repairable selectkey="Action" fixDurationHighSkill="4" fixDurationLowSkill="12" RepairThreshold="90">
+      <GuiFrame relativesize="0.22,0.15" minsize="215,90" anchor="Center" relativeoffset="-0.18,0" style="ItemUI" />
+      <RequiredItem items="wrench" type="equipped" />
+    </Repairable>
+    <Fabricate suitablefabricators="fabricator" requiredtime="5" amount="3">
+      <RequiredItem identifier="rubber" />
+      <RequiredItem identifier="steel" />
+    </Fabricate>
+  </Item>
+</Items>

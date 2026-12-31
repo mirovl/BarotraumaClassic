@@ -1,0 +1,21 @@
+<Missions>
+  <MineralMission identifier="classiccoresurvey" textIdentifier="classiccoresurvey" tags="collectminerals,collectminerals_set1,collectminerals_mainpath" achievementidentifier="miningmission" type="Mineral" difficulty="2" commonness="18" resourceHandoverAmount="0" positionType="mainpath" reward="900">
+    <Items>
+      <Item identifier="classicironcore" />
+      <Item identifier="classicironcore" />
+      <Item identifier="classicironcore" />
+    </Items>
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="256,0,256,256" color="243,146,55" />
+    <LocationType from="Outpost" to="City" />
+    <LocationType from="Outpost" to="Outpost" />
+    <LocationType from="Outpost" to="Military" />
+    <LocationType from="Outpost" to="Research" />
+    <LocationType from="Outpost" to="Mine" />
+    <LocationType from="City" to="Mine" />
+    <LocationType from="Military" to="Mine" />
+    <LocationType from="Research" to="Mine" />
+    <LocationType from="Mine" to="AnyOutpost" />
+    <Reputation identifier="location" amount="1" amountforopposingfaction="-1" />
+    <message header="missionheader0.classiccoresurvey" text="missionmessage0.classiccoresurvey" />
+  </MineralMission>
+</Missions>

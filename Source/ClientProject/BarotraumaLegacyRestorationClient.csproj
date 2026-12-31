@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\BuildData.props" />
+
+  <PropertyGroup>
+    <AssemblyName>BarotraumaLegacyRestorationClient</AssemblyName>
+    <RootNamespace>BarotraumaLegacyRestoration</RootNamespace>
+    <DefineConstants>$(DefineConstants);CLIENT</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="Barotrauma">
+      <HintPath>$(BarotraumaDir)\Barotrauma.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="MonoGame.Framework.$(MonoGamePlatformName).NetStandard">
+      <HintPath>$(BarotraumaDir)\MonoGame.Framework.$(MonoGamePlatformName).NetStandard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\ArtCacheFormat.cs" Link="ArtCacheFormat.cs" />
+    <Compile Include="..\SharedProject\**\*.cs" Link="Shared\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

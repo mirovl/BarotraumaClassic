@@ -1,0 +1,651 @@
+<infotexts language="Russian" nowhitespace="false" translatedname="Русский">
+  <legacyrestoration.packagetitle>Barotrauma Classic</legacyrestoration.packagetitle>
+  <legacyrestoration.setting.legacy_menu>Главное меню Legacy</legacyrestoration.setting.legacy_menu>
+  <legacyrestoration.setting.legacy_menu.tooltip>Восстанавливает анимированное подводное главное меню Legacy с плывущим раптором, искажением воды и оригинальным логотипом. На поддерживаемых системах также включает оригинальную иконку окна Legacy.</legacyrestoration.setting.legacy_menu.tooltip>
+  <legacyrestoration.setting.legacy_sprites>Спрайты Legacy</legacyrestoration.setting.legacy_sprites>
+  <legacyrestoration.setting.legacy_sprites.tooltip>Восстанавливает спрайты персонажей, существ, одежды, оружия, инструментов, предметов и орудий Legacy.</legacyrestoration.setting.legacy_sprites.tooltip>
+  <legacyrestoration.setting.legacy_environment>Окружение Legacy</legacyrestoration.setting.legacy_environment>
+  <legacyrestoration.setting.legacy_environment.tooltip>Восстанавливает интерьеры подлодок, стены, двери, конструкции, руины, фоны уровней, ледяные стены и подводную пыль Legacy.</legacyrestoration.setting.legacy_environment.tooltip>
+  <legacyrestoration.setting.legacy_ui>Интерфейс Legacy</legacyrestoration.setting.legacy_ui>
+  <legacyrestoration.setting.legacy_ui.tooltip>Восстанавливает холодную индустриальную сине-стальную стилистику интерфейса, UI_Atlas, шрифты Exo2, курсор и окна оборудования.</legacyrestoration.setting.legacy_ui.tooltip>
+  <legacyrestoration.setting.legacy_hud>Игровой HUD Legacy</legacyrestoration.setting.legacy_hud>
+  <legacyrestoration.setting.legacy_hud.tooltip>Восстанавливает индикаторы здоровья, кислорода, кровотечения и давления Legacy, шум гипоксии, эффект повреждений и стиль инвентаря.</legacyrestoration.setting.legacy_hud.tooltip>
+  <legacyrestoration.setting.legacy_campaign_map>Карта кампании Legacy</legacyrestoration.setting.legacy_campaign_map>
+  <legacyrestoration.setting.legacy_campaign_map.tooltip>Восстанавливает ледяную поверхность Европы, красные трещины маршрутов, маркеры локаций и классическое оформление карты Legacy.</legacyrestoration.setting.legacy_campaign_map.tooltip>
+  <legacyrestoration.setting.legacy_music>Музыка Legacy</legacyrestoration.setting.legacy_music>
+  <legacyrestoration.setting.legacy_music.tooltip>Восстанавливает оригинальный саундтрек Legacy и классическую одноканальную логику переключения тем (реактор, затопление, монстры, глубина, руины).</legacyrestoration.setting.legacy_music.tooltip>
+  <legacyrestoration.setting.legacy_sounds>Звуки Legacy</legacyrestoration.setting.legacy_sounds>
+  <legacyrestoration.setting.legacy_sounds.tooltip>Восстанавливает стартовый гул, подводный эмбиент, атмосферные звуки, шаги, повреждения, оружие, предметы, существ и звуки интерфейса Legacy. Звуки интерфейса, повреждений и эмбиента переключаются сразу; звуки предметов, механизмов и персонажей — со следующего раунда.</legacyrestoration.setting.legacy_sounds.tooltip>
+  <legacyrestoration.setting.legacy_lighting>Освещение Legacy</legacyrestoration.setting.legacy_lighting>
+  <legacyrestoration.setting.legacy_lighting.tooltip>Восстанавливает холодное тёмное освещение, распространение света между отсеками и классический ореол вокруг персонажа.</legacyrestoration.setting.legacy_lighting.tooltip>
+  <legacyrestoration.setting.legacy_rendering>Рендеринг Legacy</legacyrestoration.setting.legacy_rendering>
+  <legacyrestoration.setting.legacy_rendering.tooltip>Восстанавливает чёткую линию обзора (LOS), холодный стальной цвет воды, масштаб камеры 1.0 и отключает хроматическую аберрацию и зернистость.</legacyrestoration.setting.legacy_rendering.tooltip>
+  <legacyrestoration.setting.legacy_animations>Анимации Legacy [Сервер]</legacyrestoration.setting.legacy_animations>
+  <legacyrestoration.setting.legacy_animations.tooltip>Заменяет современные алгоритмы стояния, ходьбы, бега, приседания, плавания, лазания и HandIK на портированную анимационную систему Barotrauma Legacy на клиенте и сервере.</legacyrestoration.setting.legacy_animations.tooltip>
+  <legacyrestoration.setting.legacy_turret_mechanics>Механика орудий Legacy [Сервер]</legacyrestoration.setting.legacy_turret_mechanics>
+  <legacyrestoration.setting.legacy_turret_mechanics.tooltip>Восстанавливает управление орудиями через удержание ПКМ на перископе, прямое пропорциональное вращение турелей без пружинной инерции и верхний HUD заряда/боеприпасов. Синхронизируется в сети.</legacyrestoration.setting.legacy_turret_mechanics.tooltip>
+  <legacyrestoration.setting.legacy_gameplay>Геймплей Legacy [Сервер]</legacyrestoration.setting.legacy_gameplay>
+  <legacyrestoration.setting.legacy_gameplay.tooltip>Восстанавливает отдельные геймплейные особенности Legacy (перископы, камера, отклик систем подлодки) с сетевой синхронизацией.</legacyrestoration.setting.legacy_gameplay.tooltip>
+  <legacyrestoration.setting.legacy_submarines>Подлодки Legacy [Сервер]</legacyrestoration.setting.legacy_submarines>
+  <legacyrestoration.setting.legacy_submarines.tooltip>Добавляет оригинальные подлодки Barotrauma Legacy 2017–2018 гг. (Vellamo, Aegir Mark III, Nehalennia, The Blind Carp, The Nibbler) в доступный флот и верфь, не удаляя современные подлодки.</legacyrestoration.setting.legacy_submarines.tooltip>
+  <legacyrestoration.setting.legacy_campaign_generation>Карта кампании Classic</legacyrestoration.setting.legacy_campaign_generation>
+  <legacyrestoration.setting.legacy_campaign_generation.tooltip>Региональные маршруты для новых одиночных кампаний. Выберите размер мира при создании кампании. Старые карты сохраняются.</legacyrestoration.setting.legacy_campaign_generation.tooltip>
+  <legacyrestoration.setting.legacy_styled_modern_content>Стилизация нового контента под Legacy</legacyrestoration.setting.legacy_styled_modern_content>
+  <legacyrestoration.setting.legacy_styled_modern_content.tooltip>Применяет холодную индустриальную цветовую палитру и контраст Legacy к современным предметам, конструкциям и существам.</legacyrestoration.setting.legacy_styled_modern_content.tooltip>
+  <legacyrestoration.setting.legacy_outpost_menu>Меню аванпостов Legacy</legacyrestoration.setting.legacy_outpost_menu>
+  <legacyrestoration.setting.legacy_outpost_menu.tooltip>Открывает единое меню аванпоста в стиле Legacy (торговля, найм экипажа, миссии, улучшения и ремонт, подлодки, медклиника, карта) поверх реальных систем игры, сохраняя свободное исследование физических аванпостов.</legacyrestoration.setting.legacy_outpost_menu.tooltip>
+  <legacyrestoration.setting.legacy_navigation>Навигационный терминал Legacy</legacyrestoration.setting.legacy_navigation>
+  <legacyrestoration.setting.legacy_navigation.tooltip>Восстанавливает оригинальную компоновку навигационного терминала Barotrauma Legacy: компактные флажки автопилота, зелёные индикаторы скорости и глубины, векторный прицел и встроенные современные функции стыковки.</legacyrestoration.setting.legacy_navigation.tooltip>
+  <legacyrestoration.setting.legacy_autopilot>Пилотирование и автопилот Legacy [Сервер]</legacyrestoration.setting.legacy_autopilot>
+  <legacyrestoration.setting.legacy_autopilot.tooltip>Восстанавливает мгновенный отклик ручного управления Legacy, полноскоростной автопилот, точное удержание позиции и обход стен при полной совместимости с современными двигателями, балластом, стыковкой и проводкой. Синхронизируется в сети.</legacyrestoration.setting.legacy_autopilot.tooltip>
+  <legacyrestoration.setting.legacy_sonar>Сонар Legacy</legacyrestoration.setting.legacy_sonar>
+  <legacyrestoration.setting.legacy_sonar.tooltip>Восстанавливает оригинальные текстуры и визуальный стиль сонара Legacy (pingCircle, radarOverlay, radarBlip), длительное затухание эха, чёткий контур подлодки и звук radarPing на всех сонарах. Звук пинга переключается со следующего раунда, визуальная часть — сразу.</legacyrestoration.setting.legacy_sonar.tooltip>
+  <legacyrestoration.setting.legacy_reactor_ui>Интерфейс реактора Legacy</legacyrestoration.setting.legacy_reactor_ui>
+  <legacyrestoration.setting.legacy_reactor_ui.tooltip>Восстанавливает оригинальную панель реактора Barotrauma Legacy с объединённым красно-жёлтым графиком мощности и нагрузки, оранжевым графиком деления, голубым графиком турбины и кнопками +/-.</legacyrestoration.setting.legacy_reactor_ui.tooltip>
+  <legacyrestoration.setting.legacy_reactor_mechanics>Механика реактора Legacy [Сервер]</legacyrestoration.setting.legacy_reactor_mechanics>
+  <legacyrestoration.setting.legacy_reactor_mechanics.tooltip>Восстанавливает пропорциональную тепловую динамику реактора Legacy, упреждающий авторегулятор AutoTemp и более резкий перегрев при полной совместимости с современными электросетями, топливными стержнями и проводкой. Синхронизируется в сети.</legacyrestoration.setting.legacy_reactor_mechanics.tooltip>
+  <legacyrestoration.outpost.openmenu>Меню аванпоста</legacyrestoration.outpost.openmenu>
+  <legacyrestoration.outpost.explore>Исследовать аванпост</legacyrestoration.outpost.explore>
+  <legacyrestoration.outpost.tab.map>Карта и миссии</legacyrestoration.outpost.tab.map>
+  <legacyrestoration.outpost.tab.store>Магазин</legacyrestoration.outpost.tab.store>
+  <legacyrestoration.outpost.tab.crew>Экипаж</legacyrestoration.outpost.tab.crew>
+  <legacyrestoration.outpost.tab.upgrade>Улучшения и ремонт</legacyrestoration.outpost.tab.upgrade>
+  <legacyrestoration.outpost.tab.subs>Подлодки</legacyrestoration.outpost.tab.subs>
+  <legacyrestoration.outpost.tab.medical>Медклиника</legacyrestoration.outpost.tab.medical>
+  <legacyrestoration.outpost.unavailable>Услуга недоступна на этом аванпосте</legacyrestoration.outpost.unavailable>
+  <legacyrestoration.outpost.hostile>Недоступно (враждебная репутация фракции)</legacyrestoration.outpost.hostile>
+  <legacyrestoration.outpost.physicalnpcs>NPC на станции: [count]</legacyrestoration.outpost.physicalnpcs>
+  <legacyrestoration.periscope.holdaimhint>Удерживайте [[aim]] для управления орудием  |  [[release] / A / D] Отойти</legacyrestoration.periscope.holdaimhint>
+  <entityname.legacy_corrigodone>Корригодон</entityname.legacy_corrigodone>
+  <entitydescription.legacy_corrigodone>Классический препарат эпохи Legacy. Эффективно лечит физические травмы без опиатной зависимости.</entitydescription.legacy_corrigodone>
+  <entityname.legacy_erythrozine>Эритрозин</entityname.legacy_erythrozine>
+  <entitydescription.legacy_erythrozine>Классический препарат Legacy для быстрого устранения кислородного голодания и лёгкой кровопотери.</entitydescription.legacy_erythrozine>
+  <entityname.legacy_fibrinozine>Фибринозин</entityname.legacy_fibrinozine>
+  <entitydescription.legacy_fibrinozine>Классический коагулянт Legacy, стремительно останавливающий сильное кровотечение.</entitydescription.legacy_fibrinozine>
+  <entityname.legacy_chloromydride>Хлоромидрид</entityname.legacy_chloromydride>
+  <entitydescription.legacy_chloromydride>Классический синаптический и кардиостимулятор Legacy для стабилизации экипажа в критическом состоянии.</entitydescription.legacy_chloromydride>
+  <entityname.legacy_auxiliorizine>Ауксилиоризин</entityname.legacy_auxiliorizine>
+  <entitydescription.legacy_auxiliorizine>Мощный регенеративный стимулятор на основе корригодона из ранних экспедиций Европы.</entitydescription.legacy_auxiliorizine>
+  <entityname.legacy_ancientweapon>Древнее оружие</entityname.legacy_ancientweapon>
+  <entitydescription.legacy_ancientweapon>Восстановленный инопланетный плазменный излучатель эпохи Legacy. Выпускает мощный непрерывный поток плазмы с сильной отдачей, питаясь сварочным топливом, кислородом или осколками оксигенита.</entitydescription.legacy_ancientweapon>
+  <entityname.legacy_sulphuriteshard>Осколок сульфурита</entityname.legacy_sulphuriteshard>
+  <entitydescription.legacy_sulphuriteshard>Нестабильный алый кристалл из ранних руин Европы. Разбивается кислотным взрывом при ударе или разбирается на концентрированную серную кислоту.</entitydescription.legacy_sulphuriteshard>
+  <character.legacycoelanth>Целант</character.legacycoelanth>
+  <character.legacycarrier>Носитель</character.legacycarrier>
+  <character.legacymantisclassic>Богомол (Legacy)</character.legacymantisclassic>
+  <missionname.legacy_killcoelanth>Охота на Целанта</missionname.legacy_killcoelanth>
+  <missiondescription.legacy_killcoelanth>Дальний сонар между [location1] и [location2] зафиксировал глубоководного Целанта на маршруте. Уничтожьте хищника за награду [reward].</missiondescription.legacy_killcoelanth>
+  <missionsuccess.legacy_killcoelanth>Целант уничтожен.</missionsuccess.legacy_killcoelanth>
+  <missionfailure.legacy_killcoelanth>Не удалось уничтожить Целанта.</missionfailure.legacy_killcoelanth>
+  <missionheader0.legacy_killcoelanth>Цель ликвидирована</missionheader0.legacy_killcoelanth>
+  <missionmessage0.legacy_killcoelanth>Целант мёртв. Доведите подлодку до следующего аванпоста для получения награды.</missionmessage0.legacy_killcoelanth>
+  <missionsonarlabel.legacy_killcoelanth>Целант</missionsonarlabel.legacy_killcoelanth>
+  <missionname.legacy_killcarrier>Ликвидация Носителя</missionname.legacy_killcarrier>
+  <missiondescription.legacy_killcarrier>В проходах между [location1] и [location2] замечен древний биомеханический Носитель. Уничтожьте его, пока он не атаковал конвои. Награда: [reward].</missiondescription.legacy_killcarrier>
+  <missionsuccess.legacy_killcarrier>Носитель уничтожен.</missionsuccess.legacy_killcarrier>
+  <missionfailure.legacy_killcarrier>Не удалось уничтожить Носителя.</missionfailure.legacy_killcarrier>
+  <missionheader0.legacy_killcarrier>Цель ликвидирована</missionheader0.legacy_killcarrier>
+  <missionmessage0.legacy_killcarrier>Носитель уничтожен. Доберитесь до аванпоста назначения, чтобы забрать награду.</missionmessage0.legacy_killcarrier>
+  <missionsonarlabel.legacy_killcarrier>Носитель</missionsonarlabel.legacy_killcarrier>
+  <missionname.legacy_killmantis>Охота на классических богомолов</missionname.legacy_killmantis>
+  <missiondescription.legacy_killmantis>Агрессивные золотистые богомолы эпохи Legacy атакуют суда между [location1] и [location2]. Уничтожьте стаю за награду [reward].</missiondescription.legacy_killmantis>
+  <missionsuccess.legacy_killmantis>Стая классических богомолов уничтожена.</missionsuccess.legacy_killmantis>
+  <missionfailure.legacy_killmantis>Не удалось уничтожить стаю богомолов.</missionfailure.legacy_killmantis>
+  <missionheader0.legacy_killmantis>Стая ликвидирована</missionheader0.legacy_killmantis>
+  <missionmessage0.legacy_killmantis>Богомолы Legacy мертвы. Доведите подлодку до аванпоста назначения для получения награды.</missionmessage0.legacy_killmantis>
+  <missionsonarlabel.legacy_killmantis>Богомол (Legacy)</missionsonarlabel.legacy_killmantis>
+  <entityname.legacy_medicalsyringe>Медицинский шприц</entityname.legacy_medicalsyringe>
+  <missionname.legacy_infrasonicsignal>Поиски артефакта</missionname.legacy_infrasonicsignal>
+  <missiondescription.legacy_infrasonicsignal>Исследователи [location1] засекли инфразвуковой сигнал, очень похожий на излучение найденных на Европе инопланетных артефактов. Найдите его источник и, если это артефакт, поднимите его на борт.</missiondescription.legacy_infrasonicsignal>
+  <missionsonarlabel.legacy_infrasonicsignal>Инфразвуковой сигнал</missionsonarlabel.legacy_infrasonicsignal>
+  <missionsuccess.legacy_infrasonicsignal>Оказалось, что сигнал издавал молох. Исследователи [location1] всё же согласились выплатить вознаграждение за его уничтожение.</missionsuccess.legacy_infrasonicsignal>
+  <missionheader0.legacy_infrasonicsignal>Поиски артефакта</missionheader0.legacy_infrasonicsignal>
+  <missionmessage0.legacy_infrasonicsignal>Оказалось, что сигнал издавал молох. Исследователи [location1] всё же согласились выплатить вознаграждение за его уничтожение.</missionmessage0.legacy_infrasonicsignal>
+  <missionname.legacy_missingfreighter>Поиски пропавшего судна</missionname.legacy_missingfreighter>
+  <missiondescription.legacy_missingfreighter>Два месяца назад по пути из [location1] в [location2] исчез грузовик с образцами инопланетного происхождения. Возле [location2] заработал его аварийный маяк. Отыщите судно и груз.</missiondescription.legacy_missingfreighter>
+  <missionsonarlabel.legacy_missingfreighter>Аварийный сигнал</missionsonarlabel.legacy_missingfreighter>
+  <missionsuccess.legacy_missingfreighter>Исследователи [location2] расспрашивают вас обо всех подробностях встречи, но неохотно отвечают на вопросы о судне. Впрочем, они предлагают вам 1000 кредитов «за доставленные хлопоты».</missionsuccess.legacy_missingfreighter>
+  <missionheader0.legacy_missingfreighter>Поиски пропавшего судна</missionheader0.legacy_missingfreighter>
+  <missionmessage0.legacy_missingfreighter>Исследователи [location2] расспрашивают вас обо всех подробностях встречи, но неохотно отвечают на вопросы о судне. Впрочем, они предлагают вам 1000 кредитов «за доставленные хлопоты».</missionmessage0.legacy_missingfreighter>
+  <legacyrestoration.shipdescription.vellamo>Судно средних размеров с простой планировкой и длинными коридорами без переборок.</legacyrestoration.shipdescription.vellamo>
+  <legacyrestoration.shipdescription.aegirmarkiii>Громоздкая старая подлодка. За десятилетия службы на флоте её постепенно модернизировали.</legacyrestoration.shipdescription.aegirmarkiii>
+  <legacyrestoration.shipdescription.nehalennia>Быстрое компактное судно с двумя рельсотронами в носовой части.</legacyrestoration.shipdescription.nehalennia>
+  <legacyrestoration.shipdescription.theblindcarp>Небольшое быстроходное транспортное судно. Названием оно обязано своей причудливой форме и отсутствию окон.</legacyrestoration.shipdescription.theblindcarp>
+  <legacyrestoration.shipdescription.thenibbler>Небольшое невооружённое судно, используемое главным образом для перевозки людей.</legacyrestoration.shipdescription.thenibbler>
+  <entitydescription.legacy_medicalsyringe>Вставьте ампулу в шприц. Сделайте инъекцию вручную или зарядите шприц в шприцемёт.</entitydescription.legacy_medicalsyringe>
+  <legacyrestoration.crew.all>Весь экипаж</legacyrestoration.crew.all>
+  <legacyrestoration.crew.empty>Нет доступных членов экипажа</legacyrestoration.crew.empty>
+  <legacyrestoration.crew.idle>Нет приказов</legacyrestoration.crew.idle>
+  <legacyrestoration.crew.categoryempty>В этой категории нет приказов</legacyrestoration.crew.categoryempty>
+  <legacyrestoration.crew.select>Выберите хотя бы одного члена экипажа</legacyrestoration.crew.select>
+  <legacyrestoration.crew.count>Членов экипажа: {0}</legacyrestoration.crew.count>
+  <legacyrestoration.crew.dismiss>Отменено: {0} ({1})</legacyrestoration.crew.dismiss>
+  <legacyrestoration.crew.promote>Высший приоритет: {0} ({1})</legacyrestoration.crew.promote>
+  <legacyrestoration.crew.dismisscount>Отменено приказов: {0}</legacyrestoration.crew.dismisscount>
+  <legacyrestoration.crew.nodismiss>Нет приказов для отмены</legacyrestoration.crew.nodismiss>
+  <legacyrestoration.crew.choose>Выберите исполнителей нажатием на карточки, затем выберите приказ.</legacyrestoration.crew.choose>
+  <legacyrestoration.crew.single>Выбран: {0}. Нажмите на другие карточки для группового выбора.</legacyrestoration.crew.single>
+  <legacyrestoration.crew.multiple>Выбрано членов экипажа: {0}</legacyrestoration.crew.multiple>
+  <legacyrestoration.reactor.output>ВЫХОД: {0} кВт</legacyrestoration.reactor.output>
+  <legacyrestoration.reactor.load>НАГРУЗКА: {0} кВт</legacyrestoration.reactor.load>
+  <legacyrestoration.reactor.on>ПИТАНИЕ ВКЛ.</legacyrestoration.reactor.on>
+  <legacyrestoration.reactor.off>ПИТАНИЕ ВЫКЛ.</legacyrestoration.reactor.off>
+  <legacyrestoration.reactor.temp>ТЕМП.: {0} °C ({1}%)</legacyrestoration.reactor.temp>
+  <legacyrestoration.reactor.lowtemp>ХОЛОДНО</legacyrestoration.reactor.lowtemp>
+  <legacyrestoration.reactor.hot>ПЕРЕГРЕВ</legacyrestoration.reactor.hot>
+  <legacyrestoration.reactor.melt>РАСПЛАВ</legacyrestoration.reactor.melt>
+  <legacyrestoration.reactor.scram>АЗ</legacyrestoration.reactor.scram>
+  <legacyrestoration.reactor.lowout>МАЛО МОЩН.</legacyrestoration.reactor.lowout>
+  <legacyrestoration.reactor.highout>МНОГО МОЩН.</legacyrestoration.reactor.highout>
+  <legacyrestoration.reactor.lowfuel>МАЛО ТОПЛ.</legacyrestoration.reactor.lowfuel>
+  <legacyrestoration.reactor.nofuel>НЕТ ТОПЛ.</legacyrestoration.reactor.nofuel>
+  <legacyrestoration.reactor.fission>ДЕЛЕНИЕ: {0}% (цель {1}%)</legacyrestoration.reactor.fission>
+  <legacyrestoration.reactor.turbine>ТУРБИНА / ОХЛАЖД.: {0}% (цель {1}%)</legacyrestoration.reactor.turbine>
+  <legacyrestoration.graph.output>Вых. {0} кВт</legacyrestoration.graph.output>
+  <legacyrestoration.graph.load>Нагр. {0} кВт</legacyrestoration.graph.load>
+  <legacyrestoration.graph.fission>Дел. {0}%</legacyrestoration.graph.fission>
+  <legacyrestoration.graph.turbine>Турб. {0}%</legacyrestoration.graph.turbine>
+  <legacyrestoration.nav.error>СБОЙ</legacyrestoration.nav.error>
+  <legacyrestoration.nav.auto>АВТОПИЛОТ</legacyrestoration.nav.auto>
+  <legacyrestoration.nav.manual>РУЧНОЙ</legacyrestoration.nav.manual>
+  <legacyrestoration.nav.vx>СКОР. X: {0,5:0.0} {1}</legacyrestoration.nav.vx>
+  <legacyrestoration.nav.vy>СКОР. Y: {0,5:0.0} {1}</legacyrestoration.nav.vy>
+  <legacyrestoration.nav.depth>ГЛУБИНА: {0}</legacyrestoration.nav.depth>
+  <legacyrestoration.nav.mode>РЕЖИМ: {0}</legacyrestoration.nav.mode>
+  <legacyrestoration.nav.sonar>СОНАР</legacyrestoration.nav.sonar>
+  <legacyrestoration.nav.compartments>ОТСЕКИ (ВОДА / O2 / ОГОНЬ):</legacyrestoration.nav.compartments>
+  <legacyrestoration.nav.hull>Отсек</legacyrestoration.nav.hull>
+  <legacyrestoration.nav.equipment>СОСТОЯНИЕ ОБОРУДОВАНИЯ И СЕТИ:</legacyrestoration.nav.equipment>
+  <legacyrestoration.nav.fire>ОГОНЬ ({0})</legacyrestoration.nav.fire>
+  <legacyrestoration.settings.packages>{0} (модов: {1})</legacyrestoration.settings.packages>
+  <legacyrestoration.compat.multiple>Активно несколько медицинских модов.</legacyrestoration.compat.multiple>
+  <legacyrestoration.compat.archived>Архивная версия Neurotrauma на Lua не проверена.</legacyrestoration.compat.archived>
+  <legacyrestoration.compat.ntversion>Версия Neurotrauma CS {0} не проверена.</legacyrestoration.compat.ntversion>
+  <legacyrestoration.compat.medicalsync>Медицинский контент не синхронизирован.</legacyrestoration.compat.medicalsync>
+  <legacyrestoration.compat.medical>Препараты Classic действуют только на internaldamage, burn и bleeding. Хирургические состояния обрабатывает Neurotrauma.</legacyrestoration.compat.medical>
+  <legacyrestoration.compat.withheld> Общее лечение травм, ожогов и кровотечений Classic отключено.</legacyrestoration.compat.withheld>
+  <legacyrestoration.compat.health>Видимость значков состояний определяет Neurotrauma. Рамка и шкалы Classic работают рядом с хирургической панелью.</legacyrestoration.compat.health>
+  <legacyrestoration.compat.syringe>Ампулы и шприцы Classic расходуются, выстреливаются и вводят препарат штатным способом.</legacyrestoration.compat.syringe>
+  <legacyrestoration.compat.animation>Положение лёжа и коляска используют контроллер Neurotrauma. Обычным движением управляет Classic.</legacyrestoration.compat.animation>
+  <legacyrestoration.compat.competing>Конфликт адаптеров: </legacyrestoration.compat.competing>
+  <legacyrestoration.compat.package>Пакет {0} [{1}] {2}, сетевой контент={3}</legacyrestoration.compat.package>
+  <legacyrestoration.compat.adapters>Адаптеры: </legacyrestoration.compat.adapters>
+  <legacyrestoration.compat.none>нет</legacyrestoration.compat.none>
+  <legacyrestoration.compat.lua>Neurotrauma CS требует LuaCs из Workshop. Идентификатор LuaCs не найден. Проверьте среду исполнения.</legacyrestoration.compat.lua>
+  <legacyrestoration.compat.deversion>Проверен пакет версии 2.0.286.</legacyrestoration.compat.deversion>
+  <legacyrestoration.compat.deunknown>Сочетание или версия не проверены. Выбраны консервативные настройки.</legacyrestoration.compat.deunknown>
+  <legacyrestoration.compat.topology> Размер карты, врата, локации и прогрессию задаёт Dynamic Europa.</legacyrestoration.compat.topology>
+  <legacyrestoration.compat.mapdisplay>Рамка и подписи Classic сохраняются вместе с картой, значками, маршрутами, камерой и индикаторами мода.</legacyrestoration.compat.mapdisplay>
+  <legacyrestoration.compat.outpost>Карта доступна вручную в оформлении Classic. Услуги и события на станции доступны у персонажей.</legacyrestoration.compat.outpost>
+  <legacyrestoration.compat.crawler>Для DE-Wastecrawler нужен скелет Crawler, совместимый с его обликом. Основу выбирает порядок пакетов.</legacyrestoration.compat.crawler>
+  <legacyrestoration.compat.missions>Контракты Classic и условия их маршрутов остаются доступны.</legacyrestoration.compat.missions>
+  <legacyrestoration.compat.demission>Источником abandonedoutposthumans служит Dynamic Europa.</legacyrestoration.compat.demission>
+  <legacyrestoration.compat.btversion>Проверен исходный пакет версии 1.0.282.</legacyrestoration.compat.btversion>
+  <legacyrestoration.compat.btunknown>Сочетание или версия не проверены. Известные пересекающиеся замены отключены.</legacyrestoration.compat.btunknown>
+  <legacyrestoration.compat.species> Группы файлов передают пересекающиеся виды и зависимые варианты штатной системе. Сохраняются Husk Classic и три уникальных вида.</legacyrestoration.compat.species>
+  <legacyrestoration.compat.audio>Звуки внешнего пакета сохраняются даже при совпадении имён с заменами Classic.</legacyrestoration.compat.audio>
+  <legacyrestoration.compat.encounters>Barotraumatic управляет своими событиями и встречами. Дополнительные встречи и задания Classic доступны.</legacyrestoration.compat.encounters>
+  <legacyrestoration.compat.btmission>Источником abandonedoutposthumans служит Barotraumatic.</legacyrestoration.compat.btmission>
+  <legacyrestoration.compat.controls>Barotraumatic и Neurotrauma CS переопределяют invertcontrols. Определение выбирает порядок пакетов.</legacyrestoration.compat.controls>
+  <legacyrestoration.compat.groups>Для Workshop {0} выбраны разные файлы персонажей. Включите соответствующий пакет на клиенте и сервере, затем подключитесь снова.</legacyrestoration.compat.groups>
+  <legacyrestoration.compat.condition>Отсутствует состояние {0}.</legacyrestoration.compat.condition>
+  <legacyrestoration.compat.provider>Неожиданный источник или тип {0}: {1}/{2}.</legacyrestoration.compat.provider>
+  <legacyrestoration.compat.network>Сетевые определения персонажей: конфликт. </legacyrestoration.compat.network>
+  <legacyrestoration.compat.pinned>Правила игрового процесса зафиксированы до конца раунда.</legacyrestoration.compat.pinned>
+  <legacyrestoration.compat.lobby>Используются активные настройки лобби и пакетов.</legacyrestoration.compat.lobby>
+  <legacyrestoration.compat.pending>Смена пакетов со следующего раунда: </legacyrestoration.compat.pending>
+  <legacyrestoration.compat.nativefallback>MedicalReductions: конфликт. Штатный обработчик: </legacyrestoration.compat.nativefallback>
+  <legacyrestoration.compat.owner>Вид {0}: {1} ({2})</legacyrestoration.compat.owner>
+  <legacyrestoration.compat.unavailable>Вид {0}: префаб недоступен.</legacyrestoration.compat.unavailable>
+  <legacyrestoration.compat.registry>В реестрах Classic: заданий — {0}, наборов встреч — {1}.</legacyrestoration.compat.registry>
+  <legacyrestoration.notice.version>Barotrauma Classic отключена. Версия игры {0}, проверена {1}.</legacyrestoration.notice.version>
+  <legacyrestoration.notice.settings>Доступные настройки: </legacyrestoration.notice.settings>
+  <legacyrestoration.notice.onoff>Введите on или off.</legacyrestoration.notice.onoff>
+  <legacyrestoration.notice.denied>Клиент не может изменить «{0}».</legacyrestoration.notice.denied>
+  <legacyrestoration.notice.unknown>Неизвестная настройка Barotrauma Classic «{0}».</legacyrestoration.notice.unknown>
+  <legacyrestoration.notice.refresh>Модули Barotrauma Classic обновлены.</legacyrestoration.notice.refresh>
+  <legacyrestoration.notice.toggled>Настройка «{0}»: {1}.</legacyrestoration.notice.toggled>
+  <legacyrestoration.sign.diving>Водолазное снаряжение</legacyrestoration.sign.diving>
+  <legacyrestoration.sign.dock>Стыковка</legacyrestoration.sign.dock>
+  <legacyrestoration.sign.electronics>Электроника</legacyrestoration.sign.electronics>
+  <legacyrestoration.sign.floodlight>Прожектор</legacyrestoration.sign.floodlight>
+  <legacyrestoration.sign.hatch>Люк</legacyrestoration.sign.hatch>
+  <legacyrestoration.sign.reactoroverheat>Перегрев реактора</legacyrestoration.sign.reactoroverheat>
+  <legacyrestoration.sign.reactorshutdown>Остановка реактора</legacyrestoration.sign.reactorshutdown>
+  <legacyrestoration.sign.resetalarm>Сброс тревоги</legacyrestoration.sign.resetalarm>
+  <legacyrestoration.sign.tools>Инструменты</legacyrestoration.sign.tools>
+  <legacyrestoration.sign.undock>Расстыковка</legacyrestoration.sign.undock>
+  <legacyrestoration.sign.airlockpump>Насос шлюза</legacyrestoration.sign.airlockpump>
+  <legacyrestoration.sign.ballast>Балласт</legacyrestoration.sign.ballast>
+  <legacyrestoration.sign.bilgepump>Трюмный насос</legacyrestoration.sign.bilgepump>
+  <legacyrestoration.sign.reactorcritical>Реактор в критическом состоянии</legacyrestoration.sign.reactorcritical>
+  <legacyrestoration.sign.readytodock>Готов к стыковке</legacyrestoration.sign.readytodock>
+  <legacyrestoration.sign.keelcam>Камера киля</legacyrestoration.sign.keelcam>
+  <legacyrestoration.sign.sailcam>Камера рубки</legacyrestoration.sign.sailcam>
+  <legacyrestoration.sign.ballastdoors>Двери балласта</legacyrestoration.sign.ballastdoors>
+  <legacyrestoration.sign.divinggear>Водолазное снаряжение</legacyrestoration.sign.divinggear>
+  <legacyrestoration.sign.divingmasks>Водолазные маски</legacyrestoration.sign.divingmasks>
+  <legacyrestoration.notice.revolver>В этом раунде используется шестикаморный револьвер Classic. Перед входом обновите клиентский плагин до версии сервера и подтвердите его загрузку.</legacyrestoration.notice.revolver>
+  <legacyrestoration.compat.mapparams>Параметры карты: {0}, {1}×{2}, врата {3}.</legacyrestoration.compat.mapparams>
+  <legacyrestoration.compat.legend>Native — обычный режим. Yield — управление передано профильному моду. Merge — совместная работа. Conflict — пересечение или непроверенное сочетание.</legacyrestoration.compat.legend>
+  <legacyrestoration.art.profile>Профиль текстур</legacyrestoration.art.profile>
+  <legacyrestoration.art.gentle>Hybrid (мягкий)</legacyrestoration.art.gentle>
+  <entityname.classicshipcomputer>Бортовой компьютер</entityname.classicshipcomputer>
+  <entitydescription.classicshipcomputer>Выполняет сохранённую программу. Подключите питание, датчики и исполнительные устройства к клеммам.</entitydescription.classicshipcomputer>
+  <entityname.classiccontroller>Программируемый контроллер</entityname.classiccontroller>
+  <entitydescription.classiccontroller>Четыре входа и четыре выхода для программируемой автоматики. Требуется питание.</entitydescription.classiccontroller>
+  <entityname.classicbustx>Передатчик шины данных</entityname.classicbustx>
+  <entitydescription.classicbustx>Объединяет четыре именованных сигнала в одном проводе. Назначайте каналы командой alias.</entitydescription.classicbustx>
+  <entityname.classicbusrx>Приёмник шины данных</entityname.classicbusrx>
+  <entitydescription.classicbusrx>Распределяет именованные каналы с одного провода шины по выходным клеммам.</entitydescription.classicbusrx>
+  <entityname.classiccamera>Камера наблюдения</entityname.classiccamera>
+  <entitydescription.classiccamera>Проводная камера для наблюдения внутри и снаружи подлодки. Кнопки направления смещают область съёмки.</entitydescription.classiccamera>
+  <entityname.classicvideomonitor>Монитор видеонаблюдения</entityname.classicvideomonitor>
+  <entitydescription.classicvideomonitor>Показывает изображение с подключённой камеры. Подключите несколько камер для переключения обзора.</entitydescription.classicvideomonitor>
+  <classiceng.load>Загрузить</classiceng.load>
+  <classiceng.save>Сохранить</classiceng.save>
+  <classiceng.run>Пуск</classiceng.run>
+  <classiceng.stop>Стоп</classiceng.stop>
+  <classiceng.restart>Перезапуск</classiceng.restart>
+  <classiceng.next>Следующая камера</classiceng.next>
+  <classiceng.inspect>Обновить</classiceng.inspect>
+  <classiceng.nosignal>НЕТ СИГНАЛА</classiceng.nosignal>
+  <classiceng.offline>Нет питания или устройство недоступно</classiceng.offline>
+  <classiceng.ready>Готов</classiceng.ready>
+  <classiceng.saved>Программа сохранена</classiceng.saved>
+  <classiceng.running>Выполняется</classiceng.running>
+  <classiceng.stopped>Остановлен</classiceng.stopped>
+  <classiceng.autoon>Автозапуск включён</classiceng.autoon>
+  <classiceng.autooff>Автозапуск выключен</classiceng.autooff>
+  <classiceng.stale>Программа изменилась. Загрузите её перед сохранением.</classiceng.stale>
+  <classiceng.camerahelp>Выберите направление или введите direction 45, чтобы сместить кадр. Команда name задаёт имя камеры.</classiceng.camerahelp>
+  <classiceng.bushelp>Пример назначения канала командой alias — alias in1 temp или alias out1 temp.</classiceng.bushelp>
+  <classiceng.pin.bus_in>Вход шины</classiceng.pin.bus_in>
+  <classiceng.pin.bus_out>Выход шины</classiceng.pin.bus_out>
+  <classiceng.pin.video_in>Вход камер</classiceng.pin.video_in>
+  <classiceng.pin.video_out>Адрес камеры</classiceng.pin.video_out>
+  <classiceng.pin.select_in>Следующая камера (фронт сигнала)</classiceng.pin.select_in>
+  <classiceng.pin.in1>Вход 1</classiceng.pin.in1>
+  <classiceng.pin.out1>Выход 1</classiceng.pin.out1>
+  <classiceng.pin.in2>Вход 2</classiceng.pin.in2>
+  <classiceng.pin.out2>Выход 2</classiceng.pin.out2>
+  <classiceng.pin.in3>Вход 3</classiceng.pin.in3>
+  <classiceng.pin.out3>Выход 3</classiceng.pin.out3>
+  <classiceng.pin.in4>Вход 4</classiceng.pin.in4>
+  <classiceng.pin.out4>Выход 4</classiceng.pin.out4>
+  <classiceng.pin.in5>Вход 5</classiceng.pin.in5>
+  <classiceng.pin.out5>Выход 5</classiceng.pin.out5>
+  <classiceng.pin.in6>Вход 6</classiceng.pin.in6>
+  <classiceng.pin.out6>Выход 6</classiceng.pin.out6>
+  <legacyrestoration.setting.classic_programs>Программируемое оборудование</legacyrestoration.setting.classic_programs>
+  <legacyrestoration.setting.classic_programs.tooltip>Разрешает выполнение программ на подключённых компьютерах и контроллерах.</legacyrestoration.setting.classic_programs.tooltip>
+  <legacyrestoration.setting.classic_bus>Шина данных</legacyrestoration.setting.classic_bus>
+  <legacyrestoration.setting.classic_bus.tooltip>Включает проводные передатчики и приёмники шины.</legacyrestoration.setting.classic_bus.tooltip>
+  <legacyrestoration.setting.classic_cctv>Видеонаблюдение</legacyrestoration.setting.classic_cctv>
+  <legacyrestoration.setting.classic_cctv.tooltip>Включает камеры и мониторы с проводным подключением.</legacyrestoration.setting.classic_cctv.tooltip>
+  <classiceng.error.sourcelimit>Программа слишком длинная</classiceng.error.sourcelimit>
+  <classiceng.error.linelimit>Слишком много инструкций</classiceng.error.linelimit>
+  <classiceng.error.instructionbudget>Превышен лимит вычислений за тик</classiceng.error.instructionbudget>
+  <classiceng.error.recursionorcalldepth>Рекурсия или слишком глубокая цепочка вызовов</classiceng.error.recursionorcalldepth>
+  <classiceng.error.indentedblockrequired>Требуется блок с отступом</classiceng.error.indentedblockrequired>
+  <classiceng.error.unexpectedindentation>Лишний отступ</classiceng.error.unexpectedindentation>
+  <classiceng.error.indentationorlinesize>Проверьте отступ и длину строки</classiceng.error.indentationorlinesize>
+  <classiceng.error.unexpectedtoken>Неожиданный элемент выражения</classiceng.error.unexpectedtoken>
+  <classiceng.error.unexpectedcharacter>Недопустимый символ</classiceng.error.unexpectedcharacter>
+  <classiceng.error.invalidstring>Неверная запись строки</classiceng.error.invalidstring>
+  <classiceng.error.invalidescape>Неверная управляющая последовательность</classiceng.error.invalidescape>
+  <classiceng.error.numberrequired>Требуется число</classiceng.error.numberrequired>
+  <classiceng.error.numericrange>Число вне допустимого диапазона</classiceng.error.numericrange>
+  <classiceng.error.repeatrange>Количество повторений должно быть целым от 0 до 32</classiceng.error.repeatrange>
+  <classiceng.error.invalidchannelormemoryname>Неверное имя канала или ячейки памяти</classiceng.error.invalidchannelormemoryname>
+  <classiceng.error.invalidvariable>Неверное имя переменной</classiceng.error.invalidvariable>
+  <classiceng.error.invalidfunction>Ошибка в определении функции</classiceng.error.invalidfunction>
+  <classiceng.error.functionheader>Неверный заголовок функции</classiceng.error.functionheader>
+  <classiceng.error.returnoutsidefunction>return вне функции</classiceng.error.returnoutsidefunction>
+  <classiceng.error.expressionlimit>Выражение слишком сложное</classiceng.error.expressionlimit>
+  <classiceng.error.expectedvalue>Ожидается значение</classiceng.error.expectedvalue>
+  <classiceng.error.incompleteordeepexpression>Выражение не завершено или слишком глубоко вложено</classiceng.error.incompleteordeepexpression>
+  <classiceng.error.argumentlimit>Слишком много аргументов</classiceng.error.argumentlimit>
+  <classiceng.error.variablelimit>Слишком много переменных</classiceng.error.variablelimit>
+  <classiceng.error.entrylimit>Превышен предел числа записей</classiceng.error.entrylimit>
+  <classiceng.error.stringlimit>Слишком длинная строка</classiceng.error.stringlimit>
+  <classiceng.error.emptyprogram>Программа пуста</classiceng.error.emptyprogram>
+  <classiceng.error.unknowncommand>Неизвестная команда</classiceng.error.unknowncommand>
+  <classiceng.error.invalidtext>Недопустимый текст</classiceng.error.invalidtext>
+  <classiceng.error.namelimit>Недопустимое или слишком длинное имя</classiceng.error.namelimit>
+  <classiceng.error.duplicatechannel>Имя канала уже занято</classiceng.error.duplicatechannel>
+  <classiceng.error.angleindegrees>Введите конечное значение угла в градусах</classiceng.error.angleindegrees>
+  <classiceng.error.unknownoutput>Неизвестный выход</classiceng.error.unknownoutput>
+  <classiceng.error.unknown>Неизвестная переменная</classiceng.error.unknown>
+  <classiceng.error.functionorargumentcount>Неизвестная функция или неверное число аргументов</classiceng.error.functionorargumentcount>
+  <classiceng.error.line>Строка</classiceng.error.line>
+  <classiceng.panleft>Влево</classiceng.panleft>
+  <classiceng.panup>Вверх</classiceng.panup>
+  <classiceng.pancenter>Центр</classiceng.pancenter>
+  <classiceng.pandown>Вниз</classiceng.pandown>
+  <classiceng.panright>Вправо</classiceng.panright>
+  <classiceng.cameras>Камеры</classiceng.cameras>
+  <entityname.classicoredrill>Наружный роторный бур</entityname.classicoredrill>
+  <entitydescription.classicoredrill>Закрепите бур на внешней обшивке и подайте питание. Бурите рудные керны, ледяные завалы и стены пещер. Разгружайте бункер на шесть ячеек вручную.</entitydescription.classicoredrill>
+  <entityname.classicorewasher>Дробильно-сортировочная машина</entityname.classicorewasher>
+  <entitydescription.classicorewasher>Извлекает железо и медь из плотных рудных кернов. Оставьте в бункере место для металла.</entitydescription.classicorewasher>
+  <entityname.classicironcore>Железорудный керн</entityname.classicironcore>
+  <entitydescription.classicironcore>Плотный керн железной руды. Наружный бур извлекает его быстрее ручного резака.</entitydescription.classicironcore>
+  <entityname.classiccoppercore>Меднорудный керн</entityname.classiccoppercore>
+  <entitydescription.classiccoppercore>Твёрдый керн медной руды для промышленной переработки.</entitydescription.classiccoppercore>
+  <classicindustry.drive>Привод</classicindustry.drive>
+  <classicindustry.bearing>Направление бура (°)</classicindustry.bearing>
+  <classicindustry.set_state>Включить привод (0/1)</classicindustry.set_state>
+  <classicindustry.set_direction>Задать угол (°)</classicindustry.set_direction>
+  <classicindustry.active_out>Работа (0/1)</classicindustry.active_out>
+  <classicindustry.progress_out>Готовность (%)</classicindustry.progress_out>
+  <classicindustry.fill_out>Заполнение бункера (%)</classicindustry.fill_out>
+  <classicindustry.status.idle>Остановлено</classicindustry.status.idle>
+  <classicindustry.status.searching>Ожидание материала</classicindustry.status.searching>
+  <classicindustry.status.cutting>Бурение</classicindustry.status.cutting>
+  <classicindustry.status.full>Бункер заполнен</classicindustry.status.full>
+  <classicindustry.status.milling>Переработка руды</classicindustry.status.milling>
+  <classicindustry.status.salvaging>Сбор металлолома</classicindustry.status.salvaging>
+  <legacyrestoration.setting.classic_spatial_water>Движение воды в отсеках</legacyrestoration.setting.classic_spatial_water>
+  <legacyrestoration.setting.classic_spatial_water.tooltip>В одиночной игре вода реагирует на крен и ускорение, создаёт течение и влияет на дифферент.</legacyrestoration.setting.classic_spatial_water.tooltip>
+  <legacyrestoration.setting.classic_spatial_gas>Распространение дыма и пара</legacyrestoration.setting.classic_spatial_gas>
+  <legacyrestoration.setting.classic_spatial_gas.tooltip>В одиночной игре дым, тепло и пар распространяются через открытые проходы.</legacyrestoration.setting.classic_spatial_gas.tooltip>
+  <legacyrestoration.setting.classic_terrain_deformation>Бурение стен пещер</legacyrestoration.setting.classic_terrain_deformation>
+  <legacyrestoration.setting.classic_terrain_deformation.tooltip>В одиночной игре плазменный резак, бур и дисковая пила разрушают породу вне защитных зон. Вырезы сохраняются до выгрузки уровня.</legacyrestoration.setting.classic_terrain_deformation.tooltip>
+  <legacyrestoration.setting.classic_industry>Глубоководная промышленность</legacyrestoration.setting.classic_industry>
+  <legacyrestoration.setting.classic_industry.tooltip>Включает работу буров и дробилок. Содержимое остановленного оборудования можно забрать.</legacyrestoration.setting.classic_industry.tooltip>
+  <missionname.classiccoresurvey>Опробование железорудной жилы</missionname.classiccoresurvey>
+  <missiondescription.classiccoresurvey>Поднимите на борт три железорудных керна и доставьте целыми для осмотра. После регистрации образцы останутся у экипажа.</missiondescription.classiccoresurvey>
+  <missionheader0.classiccoresurvey>Координаты жилы</missionheader0.classiccoresurvey>
+  <missionmessage0.classiccoresurvey>Месторождение отмечено на сонаре. Верните все три образца на подлодку.</missionmessage0.classiccoresurvey>
+  <missionsuccess.classiccoresurvey>Геологи зарегистрировали керны. Теперь их можно переработать.</missionsuccess.classiccoresurvey>
+  <missionfailure.classiccoresurvey>Образцы не доставлены геологам.</missionfailure.classiccoresurvey>
+  <entityname.classicairvent>Вентиляционная установка</entityname.classicairvent>
+  <entityname.classicairpump>Газовый насос</entityname.classicairpump>
+  <entityname.classicairfilter>Очиститель воздуха</entityname.classicairfilter>
+  <entityname.classicairmanualvalve>Ручной газовый клапан</entityname.classicairmanualvalve>
+  <entityname.classicairelectricvalve>Электроприводной клапан</entityname.classicairelectricvalve>
+  <entityname.classicairtee>Трубный тройник</entityname.classicairtee>
+  <entityname.classicairgassensor>Газоанализатор</entityname.classicairgassensor>
+  <entityname.classicairbarometer>Датчик давления газа</entityname.classicairbarometer>
+  <entityname.classicairthermometer>Датчик температуры отсека</entityname.classicairthermometer>
+  <entityname.classicairheater>Обогреватель отсека</entityname.classicairheater>
+  <entityname.classicairsuppressor>Стационарная система пожаротушения</entityname.classicairsuppressor>
+  <entityname.classicairmonitor>Атмосферный монитор</entityname.classicairmonitor>
+  <entityname.classicairpipe>Газовая труба</entityname.classicairpipe>
+  <entitydescription.classicairvent>Обменивает воздух отсека с трубой. Разместите по установке на каждом конце вентиляционной линии.</entitydescription.classicairvent>
+  <entitydescription.classicairpump>Перекачивает газ от входа к выходу. Требует питания и останавливается при высоком противодавлении.</entitydescription.classicairpump>
+  <entitydescription.classicairfilter>Удаляет углекислоту и дым из проходящего газа. Заправьте углерод и замените его по мере расхода.</entitydescription.classicairfilter>
+  <entitydescription.classicairmanualvalve>Задайте открытие маховиком, чтобы ограничить или перекрыть поток.</entitydescription.classicairmanualvalve>
+  <entitydescription.classicairelectricvalve>Меняет открытие с панели или по сигналу. При потере питания перекрывает поток.</entitydescription.classicairelectricvalve>
+  <entitydescription.classicairtee>Соединяет до трёх труб в общий коллектор без питания.</entitydescription.classicairtee>
+  <entitydescription.classicairgassensor>Измеряет кислород, углекислый газ и дым. Подключите выход пробы к атмосферному монитору.</entitydescription.classicairgassensor>
+  <entitydescription.classicairbarometer>Передаёт давление газа в отсеке в кПа.</entitydescription.classicairbarometer>
+  <entitydescription.classicairthermometer>Передаёт температуру отсека в градусах Цельсия.</entitydescription.classicairthermometer>
+  <entitydescription.classicairheater>Обогревает отсек до заданной температуры.</entitydescription.classicairheater>
+  <entitydescription.classicairsuppressor>Вставьте огнетушитель. Включённая установка расходует его заряд при пожаре в отсеке.</entitydescription.classicairsuppressor>
+  <entitydescription.classicairmonitor>Показывает последнюю пробу подключённого по проводу газоанализатора.</entitydescription.classicairmonitor>
+  <entitydescription.classicairpipe>Проложите трубу отвёрткой между двумя газовыми портами. Повреждённая труба может травить газ через муфту.</entitydescription.classicairpipe>
+  <classicair.drive>Включить устройство</classicair.drive>
+  <classicair.armed>Готово к тушению</classicair.armed>
+  <classicair.standby>Ожидание / нет пробы</classicair.standby>
+  <classicair.pipe_in>Вход газа</classicair.pipe_in>
+  <classicair.pipe_out>Выход газа</classicair.pipe_out>
+  <classicair.pipe_branch>Отвод газа</classicair.pipe_branch>
+  <classicair.set_state>Включить (0/1)</classicair.set_state>
+  <classicair.set_valve>Задать открытие (%)</classicair.set_valve>
+  <classicair.set_temperature>Заданная температура (°C)</classicair.set_temperature>
+  <classicair.sample_in>Вход пробы</classicair.sample_in>
+  <classicair.sample_out>Проба атмосферы</classicair.sample_out>
+  <classicair.oxygen_out>Кислород (%)</classicair.oxygen_out>
+  <classicair.co2_out>Углекислый газ (%)</classicair.co2_out>
+  <classicair.smoke_out>Дым (%)</classicair.smoke_out>
+  <classicair.pressure_out>Давление газа (кПа)</classicair.pressure_out>
+  <classicair.temperature_out>Температура (°C)</classicair.temperature_out>
+  <classicair.flow_out>Расход газа (ед/с)</classicair.flow_out>
+  <classicair.valve_out>Открытие клапана (%)</classicair.valve_out>
+  <classicair.filter_out>Ресурс фильтра (%)</classicair.filter_out>
+  <classicair.alarm_out>Тревога атмосферы (0/1)</classicair.alarm_out>
+  <legacyrestoration.setting.classic_atmosphere>Расширенная атмосфера</legacyrestoration.setting.classic_atmosphere>
+  <legacyrestoration.setting.classic_atmosphere.tooltip>Моделирует состав и давление газа на судах с установленным атмосферным оборудованием.</legacyrestoration.setting.classic_atmosphere.tooltip>
+  <legacyrestoration.setting.classic_pipes>Газовые трубопроводы</legacyrestoration.setting.classic_pipes>
+  <legacyrestoration.setting.classic_pipes.tooltip>Разрешает перекачку газа между физически соединёнными устройствами.</legacyrestoration.setting.classic_pipes.tooltip>
+  <legacyrestoration.setting.classic_temperature>Температура отсеков</legacyrestoration.setting.classic_temperature>
+  <legacyrestoration.setting.classic_temperature.tooltip>Учитывает тепло машин, воды, вентиляции и пожаров.</legacyrestoration.setting.classic_temperature.tooltip>
+  <legacyrestoration.setting.classic_smoke>Дым и пожаротушение</legacyrestoration.setting.classic_smoke>
+  <legacyrestoration.setting.classic_smoke.tooltip>Включает распространение дыма и работу стационарных систем тушения.</legacyrestoration.setting.classic_smoke.tooltip>
+  <legacyrestoration.setting.classic_showpipes>Показывать трубы</legacyrestoration.setting.classic_showpipes>
+  <legacyrestoration.setting.classic_showpipes.tooltip>Показывает трассы газовых труб в мире. При редактировании трубы видны всегда.</legacyrestoration.setting.classic_showpipes.tooltip>
+  <legacyrestoration.setting.classic_hull_roll>Динамика подлодки</legacyrestoration.setting.classic_hull_roll>
+  <legacyrestoration.setting.classic_hull_roll.tooltip>Включает физический дифферент, распределённую плавучесть и инерцию в отсеках в одиночной игре.</legacyrestoration.setting.classic_hull_roll.tooltip>
+  <entityname.classiccurrentmeter>Датчик океанского течения</entityname.classiccurrentmeter>
+  <entitydescription.classiccurrentmeter>Измеряет внешнее течение Classic в м/с. Направление отсчитывается от востока к северу.</entitydescription.classiccurrentmeter>
+  <legacyrestoration.setting.classic_dynamic_ocean>Динамический океан</legacyrestoration.setting.classic_dynamic_ocean>
+  <legacyrestoration.setting.classic_dynamic_ocean.tooltip>Внешние течения действуют на отстыкованные суда, пловцов и свободные предметы в одиночной игре.</legacyrestoration.setting.classic_dynamic_ocean.tooltip>
+  <classicocean.velocity_x>Восточная составляющая (+X)</classicocean.velocity_x>
+  <classicocean.velocity_y>Северная составляющая (+Y)</classicocean.velocity_y>
+  <classicocean.speed_out>Скорость течения (м/с)</classicocean.speed_out>
+  <classicocean.direction_out>Направление течения (°)</classicocean.direction_out>
+  <legacyrestoration.setting.classic_rope_physics>Физика тросов</legacyrestoration.setting.classic_rope_physics>
+    <legacyrestoration.setting.classic_rope_physics.tooltip>Разрешает тросы в одиночной игре. При отключении активные тросы отсоединяются.</legacyrestoration.setting.classic_rope_physics.tooltip>
+    <legacyrestoration.setting.classic_wide_roll>Полный оборот</legacyrestoration.setting.classic_wide_roll>
+  <legacyrestoration.setting.classic_wide_roll.tooltip>Разрешает крен свыше 12° и полные обороты в одиночной игре.</legacyrestoration.setting.classic_wide_roll.tooltip>
+  <entityname.classicinclinometer>Инклинометр</entityname.classicinclinometer>
+  <entitydescription.classicinclinometer>Измеряет угол корпуса, угловую скорость и ускорение вдоль палубы и к потолку. Требует питания.</entitydescription.classicinclinometer>
+  <classicdynamics.angle_out>Угол корпуса (°)</classicdynamics.angle_out>
+  <classicdynamics.angular_velocity>Угловая скорость (°/с)</classicdynamics.angular_velocity>
+  <classicdynamics.acceleration_x>Продольное ускорение (м/с²)</classicdynamics.acceleration_x>
+  <classicdynamics.acceleration_y>Вертикальное ускорение (м/с²)</classicdynamics.acceleration_y>
+  <classicdynamics.dock.approach>Сближение. Выравнивание корпуса.</classicdynamics.dock.approach>
+  <classicdynamics.dock.ready>Совместите порты и нажмите «Стыковка».</classicdynamics.dock.ready>
+  <classicdynamics.dock.align>Запрос стыковки. Выравнивание корпуса.</classicdynamics.dock.align>
+  <classicdynamics.dock.blocked>Стыковка заблокирована. Отойдите от преграды.</classicdynamics.dock.blocked>
+  <classicdynamics.dock.expired>Стыковка отменена. Сблизьтесь снова.</classicdynamics.dock.expired>
+  <entityname.classicdiscsaw>Дисковая пила прежнего образца</entityname.classicdiscsaw>
+  <entitydescription.classicdiscsaw>Вставьте аккумулятор в приёмник ранее установленной пилы. Снятую пилу можно разобрать. Новые пилы устанавливают на аванпосте через меню вооружения.</entitydescription.classicdiscsaw>
+  <entityname.classiccaverock>Обломок породы</entityname.classiccaverock>
+  <entitydescription.classiccaverock>Недорогой обломок, добытый при разрушении стены пещеры.</entitydescription.classiccaverock>
+  <entityname.classiccaveice>Пещерный лёд</entityname.classiccaveice>
+  <entitydescription.classiccaveice>Кусок льда из ледяной пещеры.</entitydescription.classiccaveice>
+  <entityname.classicdiscsawturret>Промышленная дисковая турель</entityname.classicdiscsawturret>
+  <entitydescription.classicdiscsawturret>Закажите в меню вооружения на аванпосте. Вставьте аккумулятор в связанный загрузчик магнитной пушки и управляйте пилой через перископ. Перед заменой разгрузите приёмник.</entitydescription.classicdiscsawturret>
+  <classicindustry.rockwork>Разрушение породы</classicindustry.rockwork>
+  <entityname.classicsawpowerpack>Аккумулятор промышленной пилы</entityname.classicsawpowerpack>
+  <entitydescription.classicsawpowerpack>Тяжёлый сменный блок питания. Вставьте его в загрузчик магнитной пушки, связанный с пилой. Для зарядки используйте зарядную станцию с питанием.</entitydescription.classicsawpowerpack>
+  <classicindustry.packcharge>Заряд блока</classicindustry.packcharge>
+  <legacyrestoration.setting.classic_ocean_random>Случайные течения в каждом рейсе</legacyrestoration.setting.classic_ocean_random>
+  <legacyrestoration.setting.classic_ocean_random.tooltip>Новый сид океана при старте и повторе. Изменение действует со следующего раунда.</legacyrestoration.setting.classic_ocean_random.tooltip>
+  <legacyrestoration.setting.classic_ocean_strength>Сила течений</legacyrestoration.setting.classic_ocean_strength>
+  <legacyrestoration.setting.classic_ocean_strength.tooltip>Множитель скорости внешних течений. Норма 1,0.</legacyrestoration.setting.classic_ocean_strength.tooltip>
+  <legacyrestoration.setting.classic_ocean_rate>Изменчивость течений</legacyrestoration.setting.classic_ocean_rate>
+  <legacyrestoration.setting.classic_ocean_rate.tooltip>Скорость изменения потоков. При нуле поле замирает.</legacyrestoration.setting.classic_ocean_rate.tooltip>
+  <legacyrestoration.setting.classic_ocean_noise>Турбулентность</legacyrestoration.setting.classic_ocean_noise>
+  <legacyrestoration.setting.classic_ocean_noise.tooltip>Задаёт величину локальных колебаний скорости и направления.</legacyrestoration.setting.classic_ocean_noise.tooltip>
+  <legacyrestoration.setting.classic_ocean_vertical>Вертикальные течения</legacyrestoration.setting.classic_ocean_vertical>
+  <legacyrestoration.setting.classic_ocean_vertical.tooltip>Включает восходящие и нисходящие потоки за бортом.</legacyrestoration.setting.classic_ocean_vertical.tooltip>
+  <legacyrestoration.setting.classic_ocean_environment>Воздействие течений на окружение</legacyrestoration.setting.classic_ocean_environment>
+  <legacyrestoration.setting.classic_ocean_environment.tooltip>Влияет на пловцов и свободные предметы за бортом.</legacyrestoration.setting.classic_ocean_environment.tooltip>
+  <legacyrestoration.setting.classic_ocean_visual>Взвесь в воде</legacyrestoration.setting.classic_ocean_visual>
+  <legacyrestoration.setting.classic_ocean_visual.tooltip>Показывает движение воды рядом с водолазом за бортом.</legacyrestoration.setting.classic_ocean_visual.tooltip>
+  <entityname.classicsafetytether>Страховочный трос</entityname.classicsafetytether>
+  <entitydescription.classicsafetytether>16 м. Наведите на крепление, напарника или груз и нажмите применение. Уберите трос в слот пояса, чтобы освободить руки. J отсоединяет трос.</entitydescription.classicsafetytether>
+  <entityname.classicoxygenhose>Кислородный шланг</entityname.classicoxygenhose>
+  <entitydescription.classicoxygenhose>18 м. Наденьте скафандр и подключитесь к работающей станции. Держите в скафандре запасной баллон.</entitydescription.classicoxygenhose>
+  <entityname.classicutilityline>Комбинированный водолазный кабель</entityname.classicutilityline>
+  <entitydescription.classicutilityline>24 м. Страховка, кислород и до 60 кВт от станции. В руке включается рабочий свет на 12 кВт.</entitydescription.classicutilityline>
+  <entityname.classicdiveanchor>Страховочная точка крепления</entityname.classicdiveanchor>
+  <entitydescription.classicdiveanchor>Крепится к стене или обшивке. Чтобы оставить трос между двумя точками, закрепите его на второй. Снимите трос из её гнезда.</entitydescription.classicdiveanchor>
+  <entityname.classicdivereel>Ручная водолазная катушка</entityname.classicdivereel>
+  <entitydescription.classicdivereel>Удерживайте прицел и применение для намотки. Зажмите также бег для выпуска. При перегрузке муфта проскальзывает.</entitydescription.classicdivereel>
+  <entityname.classicdivestation>Станция жизнеобеспечения водолазов</entityname.classicdivestation>
+  <entitydescription.classicdivestation>Установите внутри судна и подключите питание. Подайте чистый воздух на pipe_in или вставьте баллон кислорода. Два гнезда. Потребление от 90 кВт.</entitydescription.classicdivestation>
+  <classicdive.on>Трос закреплён</classicdive.on>
+  <classicdive.off>Отсоединено</classicdive.off>
+  <classicdive.snap>Трос сорван перегрузкой</classicdive.snap>
+  <classicdive.pinch>Трос зажат и отсоединён</classicdive.pinch>
+  <classicdive.busy>Крепление занято</classicdive.busy>
+  <classicdive.blocked>Помеха на пути или не хватает длины</classicdive.blocked>
+  <classicdive.needstation>Наведите на установленную станцию</classicdive.needstation>
+  <classicdive.needsuit>Наденьте скафандр</classicdive.needsuit>
+  <classicdive.target>Наведите на крепление, водолаза или груз рядом</classicdive.target>
+  <classicdive.inactive>Нужны одиночная игра и физика тросов</classicdive.inactive>
+  <classicdive.wind>Прицел + применение — подтянуться. Держите Y для спуска.</classicdive.wind>
+  <classicdive.aim>Прицел + применение — закрепить или снять</classicdive.aim>
+  <classicdive.reserve>Нет подачи</classicdive.reserve>
+  <classicdive.drop>Отстегнуть</classicdive.drop>
+  <classicdive.pipe>Труба</classicdive.pipe>
+  <classicdive.nopower>Нет питания станции</classicdive.nopower>
+  <classicdive.divers_out>Подключено водолазов</classicdive.divers_out>
+  <classicdive.supply_out>Получают кислород</classicdive.supply_out>
+  <classicdive.oxygen_out>Доступен кислород</classicdive.oxygen_out>
+  <classicdive.load_out>Нагрузка (кВт)</classicdive.load_out>
+  <classicdive.tension_out>Макс. натяжение (Н)</classicdive.tension_out>
+  <classicdive.alarm_out>Сбой подачи кислорода</classicdive.alarm_out>
+  <entityname.classicrescuewinch>Спасательная лебёдка</entityname.classicrescuewinch>
+  <entitydescription.classicrescuewinch>12 м. Установите, подведите питание и закрепите трос. Для шланга соедините service_out станции и service_in лебёдки.</entitydescription.classicrescuewinch>
+  <entityname.classicindustrialwinch>Промышленная лебёдка</entityname.classicindustrialwinch>
+  <entitydescription.classicindustrialwinch>Барабан на 24 м. Закрепите трос на лебёдке, затем на свободном грузе. Для шланга нужна связь со станцией.</entitydescription.classicindustrialwinch>
+  <classicdive.first>Y — короткая страховка. Прицел + применение — полная длина.</classicdive.first>
+  <classicdive.second>Y — перецепиться или закрепить груз. J — отстегнуться.</classicdive.second>
+  <classicdive.place>Прицел + применение на стену или обшивку.</classicdive.place>
+  <classicdive.connect>Нет связи. Наденьте скафандр. Прицел + применение на станцию или связанную лебёдку.</classicdive.connect>
+  <classicdive.jumper>Соедините service_out станции с service_in лебёдки</classicdive.jumper>
+  <classicdive.consumption>Расход</classicdive.consumption>
+  <classicdive.consumer>Нет совместимого потребителя</classicdive.consumer>
+  <classicdive.damaged>Повреждение</classicdive.damaged>
+  <classicdive.reservehint>Проверьте баллон и питание станции. Свет включается с кабелем в руке.</classicdive.reservehint>
+  <classicdive.drum>Намотка на панели лебёдки. Прицел + применение на напарника передаёт конец.</classicdive.drum>
+  <classicdive.returnline>Примените ещё раз для сбора троса.</classicdive.returnline>
+  <classicdive.switchoff>Станция выключена</classicdive.switchoff>
+  <classicdive.wrongbottle>Проверьте тип баллона в скафандре</classicdive.wrongbottle>
+  <classicdive.dirty>Непригодная смесь. Вставьте баллон O₂</classicdive.dirty>
+  <classicdive.empty>Нет кислорода. Проверьте баллон и трубу</classicdive.empty>
+  <classicwinch.service_in>Связь со станцией</classicwinch.service_in>
+  <classicwinch.service_out>Связь с лебёдкой</classicwinch.service_out>
+  <classicwinch.set_mode>Режим</classicwinch.set_mode>
+  <classicwinch.set_length>Длина (м)</classicwinch.set_length>
+  <classicwinch.set_tension>Натяжение (Н)</classicwinch.set_tension>
+  <classicwinch.retract_in>Втягивание</classicwinch.retract_in>
+  <classicwinch.extend_in>Выпуск</classicwinch.extend_in>
+  <classicwinch.stop_in>Аварийный стоп</classicwinch.stop_in>
+  <classicwinch.release_in>Аварийный сброс</classicwinch.release_in>
+  <classicwinch.mode_out>Режим</classicwinch.mode_out>
+  <classicwinch.length_out>Длина (м)</classicwinch.length_out>
+  <classicwinch.tension_out>Усилие (Н)</classicwinch.tension_out>
+  <classicwinch.speed_out>Намотка (м/с)</classicwinch.speed_out>
+  <classicwinch.brake_out>Тормоз</classicwinch.brake_out>
+  <classicwinch.load_out>Расход (кВт)</classicwinch.load_out>
+  <classicwinch.connected_out>Трос подключён</classicwinch.connected_out>
+  <classicwinch.alarm_out>Тревога</classicwinch.alarm_out>
+  <classicwinch.line>Длина</classicwinch.line>
+  <classicwinch.goal>Цель</classicwinch.goal>
+  <classicwinch.force>Тяга / предел</classicwinch.force>
+  <classicwinch.speed>Намотка</classicwinch.speed>
+  <classicwinch.in>Втянуть</classicwinch.in>
+  <classicwinch.out>Выпустить</classicwinch.out>
+  <classicwinch.length>Длина</classicwinch.length>
+  <classicwinch.tension>Натяжение</classicwinch.tension>
+  <classicwinch.free>Своб. ход</classicwinch.free>
+  <classicwinch.rescue>Спасение</classicwinch.rescue>
+  <classicwinch.stop>Стоп</classicwinch.stop>
+  <classicwinch.release>Отцепить</classicwinch.release>
+  <classicwinch.empty>Закрепите трос</classicwinch.empty>
+  <classicwinch.braked>Тормоз вкл.</classicwinch.braked>
+  <classicwinch.running>Тормоз выкл.</classicwinch.running>
+  <classicwinch.off>Физика выкл.</classicwinch.off>
+  <classicwinch.estop>Аварийный стоп</classicwinch.estop>
+  <classicwinch.unpowered>Нет питания</classicwinch.unpowered>
+  <classicwinch.broken>Повреждение</classicwinch.broken>
+  <classicwinch.blocked>Нет пути</classicwinch.blocked>
+  <classicwinch.limit>Предел</classicwinch.limit>
+  <classicwinch.overload>Перегрузка</classicwinch.overload>
+  <classicwinch.pinch>Зажатие</classicwinch.pinch>
+  <classicwinch.released>Отцеплено</classicwinch.released>
+  <classicwinch.held>Удержание</classicwinch.held>
+  <classicwinch.none>Готово</classicwinch.none>
+  <entityname.classictowline>Усиленный буксировочный трос</entityname.classictowline>
+  <entityname.classictoweye>Буксировочный обух</entityname.classictoweye>
+  <entityname.classictowwinch>Промышленная буксировочная лебёдка</entityname.classictowwinch>
+  <entityname.classicliftbag>Малый подъёмный мешок</entityname.classicliftbag>
+  <entityname.classicheavyliftbag>Промышленный подъёмный мешок</entityname.classicheavyliftbag>
+  <entitydescription.classictowline>40 м · 72 кН. Прицельтесь и примените у лебёдки, затем у обуха другого свободного судна или груза.</entitydescription.classictowline>
+  <entitydescription.classictoweye>Установите снаружи на обшивке. Чтобы отсоединить трос, выньте его из гнезда.</entitydescription.classictoweye>
+  <entitydescription.classictowwinch>Барабан 40 м · 52 кН · 1,35 м/с. Подключите power_in. Держитесь в стороне от троса.</entitydescription.classictowwinch>
+  <entitydescription.classicliftbag>До 70 Н. Вставьте кислородный баллон или подойдите к работающей станции. Примените на свободном грузе. Для регулировки наведите на мешок.</entitydescription.classicliftbag>
+  <entitydescription.classicheavyliftbag>До 320 Н. На тяжёлом грузе можно закрепить несколько мешков. Вставьте баллон или наполните у станции. Для регулировки наведите на мешок.</entitydescription.classicheavyliftbag>
+  <classicdive.towfirst>Прицел + применение у буксировочной или промышленной лебёдки либо обуха</classicdive.towfirst>
+  <classicdive.towsecond>Примените на обухе второго судна или грузе · J для сброса</classicdive.towsecond>
+  <classicdive.towinvalid>Нужны два независимых подвижных судна. Сначала отстыкуйтесь.</classicdive.towinvalid>
+  <classicdive.liftselect>Прицел + применение на свободном грузе рядом</classicdive.liftselect>
+  <classicdive.liftvalve>Вверх - наполнить   Вниз - стравить</classicdive.liftvalve>
+  <classicdive.liftgas>Вставьте баллон O₂ или подойдите к работающей станции</classicdive.liftgas>
+  <classicdive.puncture>Разгерметизация · нужен ремонт</classicdive.puncture>
+  <legacyrestoration.setting.classic_crew_safety>Устойчивость экипажа</legacyrestoration.setting.classic_crew_safety>
+  <legacyrestoration.setting.classic_crew_safety.tooltip>Опора на наклонной поверхности, падение при ударах и захват поручней в одиночной игре.</legacyrestoration.setting.classic_crew_safety.tooltip>
+  <entityname.classichandrail>Горизонтальный поручень</entityname.classichandrail>
+  <entityname.classicverticalrail>Вертикальный поручень</entityname.classicverticalrail>
+  <entitydescription.classichandrail>Установите внутри на уровне груди. Освободите руку, наведите курсор и нажмите G. Повторное нажатие отпускает поручень.</entitydescription.classichandrail>
+  <entitydescription.classicverticalrail>Для установки рядом с проходом. G — взяться или отпустить. Движение вверх и вниз смещает хват.</entitydescription.classicverticalrail>
+  <classicdive.grip>G — взяться за поручень</classicdive.grip>
+  <classicdive.letgo>G — отпустить поручень</classicdive.letgo>
+  <classicdive.lashed>Груз закреплён. Для освобождения выньте трос из точки крепления.</classicdive.lashed>
+  <classicdive.manual>L + колесо или [ / ] · Выбрать слабину / выпустить</classicdive.manual>
+  <classicdive.manualblocked>Под нагрузкой. Для тяги нужна катушка или лебёдка.</classicdive.manualblocked>
+  <classicdive.quick>Y · Закрепить под курсором. На своей точке — короткая страховка.</classicdive.quick>
+  <legacyrestoration.setting.classic_stamina>Физическая выносливость</legacyrestoration.setting.classic_stamina>
+  <legacyrestoration.setting.classic_stamina.tooltip>Бег и тяжёлая работа расходуют силы. Перейдите на шаг или остановитесь для восстановления.</legacyrestoration.setting.classic_stamina.tooltip>
+  <legacyrestoration.setting.classic_stamina_always>Всегда показывать прежнюю полоску</legacyrestoration.setting.classic_stamina_always>
+  <legacyrestoration.setting.classic_stamina_always.tooltip>В режиме прежней полоски показывать её даже в покое.</legacyrestoration.setting.classic_stamina_always.tooltip>
+  <legacyrestoration.setting.classic_fatigue>Накопленная усталость</legacyrestoration.setting.classic_fatigue>
+  <legacyrestoration.setting.classic_fatigue.tooltip>Долгая нагрузка снижает запас сил и замедляет восстановление. Усталость видна в окне здоровья. Отдых на койке помогает быстрее.</legacyrestoration.setting.classic_fatigue.tooltip>
+  <legacyrestoration.setting.classic_effort_oxygen>Расход кислорода при нагрузке</legacyrestoration.setting.classic_effort_oxygen>
+  <legacyrestoration.setting.classic_effort_oxygen.tooltip>В одиночной игре тяжёлая работа повышает расход кислорода максимум на 16%.</legacyrestoration.setting.classic_effort_oxygen.tooltip>
+  <classicenergy.stamina>Выносливость</classicenergy.stamina>
+  <classicenergy.fatigue>Усталость</classicenergy.fatigue>
+  <legacyrestoration.setting.classic_limp>Хромота при травмах</legacyrestoration.setting.classic_limp>
+  <legacyrestoration.setting.classic_limp.tooltip>В одиночной игре походка и осанка Classic меняются при травмах ног и низком здоровье.</legacyrestoration.setting.classic_limp.tooltip>
+  <legacyrestoration.setting.classic_injury_effects>Здоровье и физические возможности</legacyrestoration.setting.classic_injury_effects>
+  <legacyrestoration.setting.classic_injury_effects.tooltip>В одиночной игре травмы влияют на выносливость, движение, равновесие, хват за поручень и ручную тягу.</legacyrestoration.setting.classic_injury_effects.tooltip>
+  <legacyrestoration.setting.classic_psychosis>Расширенный психоз</legacyrestoration.setting.classic_psychosis>
+  <legacyrestoration.setting.classic_psychosis.tooltip>Личные зрительные и звуковые галлюцинации при психозе в одиночной игре. При отключении сразу исчезают.</legacyrestoration.setting.classic_psychosis.tooltip>
+  <legacyrestoration.setting.classic_psych_instruments>Ложные показания приборов</legacyrestoration.setting.classic_psych_instruments>
+  <legacyrestoration.setting.classic_psych_instruments.tooltip>Иногда искажает показания ваших приборов и камер. По проводам всегда передаются реальные данные.</legacyrestoration.setting.classic_psych_instruments.tooltip>
+  <legacyrestoration.setting.classic_psych_fatigue>Усталость и психоз</legacyrestoration.setting.classic_psych_fatigue>
+  <legacyrestoration.setting.classic_psych_fatigue.tooltip>Усталость слегка усиливает уже имеющийся психоз. Сама по себе она его не вызывает.</legacyrestoration.setting.classic_psych_fatigue.tooltip>
+  <legacyrestoration.setting.classic_psych_gentle>Снизить мерцание</legacyrestoration.setting.classic_psych_gentle>
+  <legacyrestoration.setting.classic_psych_gentle.tooltip>Смягчает перепады яркости и убирает помехи камер при галлюцинациях.</legacyrestoration.setting.classic_psych_gentle.tooltip>
+  <legacyrestoration.setting.classic_psych_intensity>Интенсивность галлюцинаций</legacyrestoration.setting.classic_psych_intensity>
+  <legacyrestoration.setting.classic_psych_intensity.tooltip>Регулирует частоту и выраженность дополнительных эффектов. Обычное значение 1,0.</legacyrestoration.setting.classic_psych_intensity.tooltip>
+  <classicmind.bleed>Кровотечение</classicmind.bleed>
+  <classicmind.burn>Ожог</classicmind.burn>
+  <classicmind.breath>Мало кислорода</classicmind.breath>
+  <classicmind.weak>Состояние ухудшается</classicmind.weak>
+  <classicmind.floodalarm>Затопление</classicmind.floodalarm>
+  <classicmind.damage>Повреждение корпуса</classicmind.damage>
+  <classicmind.heat>Перегрев</classicmind.heat>
+  <classicmind.air>Опасный состав воздуха</classicmind.air>
+  <legacyrestoration.world.size>Размер мира</legacyrestoration.world.size>
+  <legacyrestoration.world.width>Ширина карты</legacyrestoration.world.width>
+  <legacyrestoration.world.height>Высота карты</legacyrestoration.world.height>
+  <legacyrestoration.world.density>Плотность локаций</legacyrestoration.world.density>
+  <legacyrestoration.world.outposts>Плотность станций</legacyrestoration.world.outposts>
+  <legacyrestoration.world.routes>Плотность маршрутов</legacyrestoration.world.routes>
+  <legacyrestoration.world.vanilla>Обычный</legacyrestoration.world.vanilla>
+  <legacyrestoration.world.classic>Classic</legacyrestoration.world.classic>
+  <legacyrestoration.world.large>Большой</legacyrestoration.world.large>
+  <legacyrestoration.world.custom>Свой</legacyrestoration.world.custom>
+  <legacyrestoration.world.conflict>Внешняя карта</legacyrestoration.world.conflict>
+  <legacyrestoration.setting.classic_sonar_currents>Течения на сонаре</legacyrestoration.setting.classic_sonar_currents>
+  <legacyrestoration.setting.classic_sonar_currents.tooltip>Активный импульс показывает местные течения. Только в одиночной игре.</legacyrestoration.setting.classic_sonar_currents.tooltip>
+  <legacyrestoration.setting.classic_stamina_display>Отображение выносливости</legacyrestoration.setting.classic_stamina_display>
+  <legacyrestoration.setting.classic_stamina_display.tooltip>Выберите способ индикации усталости. Скрытие не меняет расход и восстановление сил.</legacyrestoration.setting.classic_stamina_display.tooltip>
+  <classicexertion.mode.native>Штатное состояние</classicexertion.mode.native>
+  <classicexertion.mode.bar>Прежняя полоска</classicexertion.mode.bar>
+  <classicexertion.mode.hidden>Скрыто</classicexertion.mode.hidden>
+  <AfflictionName.classicexertion>Усталость</AfflictionName.classicexertion>
+  <AfflictionDescription.classicexertion>Остановитесь и переведите дух.</AfflictionDescription.classicexertion>
+  <classicexertion.light>Лёгкая усталость. Дыхание немного участилось.</classicexertion.light>
+  <classicexertion.moderate>Усталость. Поддерживать прежний темп всё труднее. Пора передохнуть.</classicexertion.moderate>
+  <classicexertion.heavy>Сильная усталость. Вы тяжело дышите, мышцы с трудом справляются с нагрузкой.</classicexertion.heavy>
+  <classicexertion.exhausted>Истощение. Сил почти не осталось. Остановитесь и восстановите дыхание.</classicexertion.exhausted>
+</infotexts>

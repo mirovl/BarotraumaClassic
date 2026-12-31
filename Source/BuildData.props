@@ -1,0 +1,85 @@
+<Project>
+  <PropertyGroup>
+    <ModName>BarotraumaLegacyRestoration</ModName>
+    <ModDisplayName>Barotrauma Classic</ModDisplayName>
+    <GameVersion>1.15.41.0</GameVersion>
+    <ModVersion>2.0.0</ModVersion>
+    <ModAuthors>Barotrauma Classic Project</ModAuthors>
+
+    <!-- Auto-detect Barotrauma installation when placed in LocalMods/BarotraumaLegacyRestoration/Source -->
+    <BarotraumaDir Condition="'$(BarotraumaDir)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\..\..'))</BarotraumaDir>
+    <ModRootDir Condition="'$(ModRootDir)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..'))</ModRootDir>
+    <TargetPlatformFolder Condition="'$(TargetPlatformFolder)' == ''">Windows</TargetPlatformFolder>
+    <MonoGamePlatformName Condition="'$(TargetPlatformFolder)' == 'Windows'">Windows</MonoGamePlatformName>
+    <MonoGamePlatformName Condition="'$(TargetPlatformFolder)' == 'Linux'">Linux</MonoGamePlatformName>
+    <MonoGamePlatformName Condition="'$(TargetPlatformFolder)' == 'Mac'">MacOS</MonoGamePlatformName>
+
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <ProduceReferenceAssembly>false</ProduceReferenceAssembly>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <OutputPath>$(ModRootDir)\$(TargetPlatformFolder)\net8.0\</OutputPath>
+
+    <PathMap>$(MSBuildThisFileDirectory)=/_/Source/</PathMap>
+    <Authors>$(ModAuthors)</Authors>
+    <Company>$(ModAuthors)</Company>
+    <Version>$(ModVersion)</Version>
+    <!-- Package identity comes solely from these properties, independent of Git checkout. -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <EnableSourceControlManagerQueries>false</EnableSourceControlManagerQueries>
+    <Deterministic>true</Deterministic>
+    <AssemblyVersion>$(ModVersion)</AssemblyVersion>
+    <FileVersion>$(ModVersion)</FileVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <AssemblyMetadata Include="GameVersion" Value="$(GameVersion)" />
+  </ItemGroup>
+
+  <!-- Shared non-copied references from official Barotrauma installation -->
+  <ItemGroup>
+    <Reference Include="BarotraumaCore">
+      <HintPath>$(BarotraumaDir)\BarotraumaCore.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="0Harmony">
+      <HintPath>$(BarotraumaDir)\0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="XNATypes">
+      <HintPath>$(BarotraumaDir)\XNATypes.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Farseer.NetStandard">
+      <HintPath>$(BarotraumaDir)\Farseer.NetStandard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Lidgren.NetStandard">
+      <HintPath>$(BarotraumaDir)\Lidgren.NetStandard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Collections.Immutable">
+      <HintPath>$(BarotraumaDir)\System.Collections.Immutable.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="System.Reflection.Metadata">
+      <HintPath>$(BarotraumaDir)\System.Reflection.Metadata.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <!-- Fail before compilation if a different installation is passed via BarotraumaDir. -->
+  <Target Name="CheckClassicGameReference" BeforeTargets="ResolveReferences">
+    <ItemGroup>
+      <_GameHost Include="$(BarotraumaDir)\Barotrauma.dll" Condition="'$(MSBuildProjectName)' == '$(ModName)Client'" />
+      <_GameHost Include="$(BarotraumaDir)\DedicatedServer.dll" Condition="'$(MSBuildProjectName)' == '$(ModName)Server'" />
+    </ItemGroup>
+    <GetAssemblyIdentity AssemblyFiles="@(_GameHost)">
+      <Output TaskParameter="Assemblies" ItemName="_GameIdentity" />
+    </GetAssemblyIdentity>
+    <Error Condition="'@(_GameIdentity->'%(Version)')' != '$(GameVersion)'" Text="Classic requires $(GameVersion). Check BarotraumaDir and the matching client/server installation." />
+  </Target>
+</Project>

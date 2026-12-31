@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginInfo notsyncedinmultiplayer="false">
+  <MainAssemblyInfo assemblypath="%ModDir%/Windows/net8.0/BarotraumaLegacyRestorationClient.dll" platforms="Windows" targets="Client" />
+  <MainAssemblyInfo assemblypath="%ModDir%/Windows/net8.0/BarotraumaLegacyRestorationServer.dll" platforms="Windows" targets="Server" />
+
+  <MainAssemblyInfo assemblypath="%ModDir%/Linux/net8.0/BarotraumaLegacyRestorationServer.dll" platforms="Linux" targets="Server" />
+
+  <MainAssemblyInfo assemblypath="%ModDir%/Mac/net8.0/BarotraumaLegacyRestorationServer.dll" platforms="Mac" targets="Server" />
+</PluginInfo>

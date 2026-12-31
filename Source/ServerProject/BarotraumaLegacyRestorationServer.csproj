@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Import Project="..\BuildData.props" />
+
+  <PropertyGroup>
+    <AssemblyName>BarotraumaLegacyRestorationServer</AssemblyName>
+    <RootNamespace>BarotraumaLegacyRestoration</RootNamespace>
+    <DefineConstants>$(DefineConstants);SERVER</DefineConstants>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="DedicatedServer">
+      <HintPath>$(BarotraumaDir)\DedicatedServer.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="..\SharedProject\**\*.cs" Link="Shared\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+
+  <!-- Server assembly has no platform-specific graphics dependencies, so mirror it to Linux/Mac server folders automatically -->
+  <Target Name="MirrorServerOutputCrossPlatform" AfterTargets="Build" Condition="'$(TargetPlatformFolder)' == 'Windows'">
+    <ItemGroup>
+      <_ServerOutputs Include="$(OutputPath)$(AssemblyName).dll;$(OutputPath)$(AssemblyName).pdb;$(OutputPath)$(AssemblyName).deps.json" />
+    </ItemGroup>
+    <MakeDir Directories="$(ModRootDir)\Linux\net8.0\;$(ModRootDir)\Mac\net8.0\" />
+    <Copy SourceFiles="@(_ServerOutputs)" DestinationFolder="$(ModRootDir)\Linux\net8.0\" SkipUnchangedFiles="true" />
+    <Copy SourceFiles="@(_ServerOutputs)" DestinationFolder="$(ModRootDir)\Mac\net8.0\" SkipUnchangedFiles="true" />
+  </Target>
+</Project>

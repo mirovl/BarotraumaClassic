@@ -1,0 +1,10 @@
+# Architecture and reading order
+
+1. **Build.** `build.py` reads `Source/BuildData.props`, validates manifests under `assets/` and stages files away from both input trees. The offline pipeline composes artwork, binds content and migrates a selected fleet. XML entries identify the package and plugin. The solution groups two projects. Both compile the shared code.
+2. **Load.** Start in `Source/SharedProject/Core/Plugin.cs`. Trace `Init`, version checks, package ownership, settings and component registration before any items instantiate. Then follow `OnContentLoaded` into `Source/ClientProject/Core/Plugin.Client.cs`. Only client code should touch the graphics device.
+3. **Integration.** Before altering a Harmony prefix, check whether it replaces the original. A postfix observes the result. Verify the patched signatures with the target game. Read `CompatibilityManager.RefreshPlan` and `BeginRound` before changing ownership of game behaviour. A visual change must leave selection, mission and save logic consistent.
+4. **Campaign and physics.** Read the shared campaign generator separately from client map drawing. The saved graph owns its edges. Dynamic Ocean samples a seeded field independently of the campaign. Hull roll brackets physics steps. The rope solver tracks load over time. Do not apply a second impulse in a rendering hook.
+5. **Persistence.** Inspect the revolver chamber conversion and engineering component Save/Load pairs before changing inventory layout. Scene state and serialized values have different lifetimes. Network support varies by subsystem. See [compatibility](COMPATIBILITY.md).
+6. **Shutdown.** Trace Dispose through individual restorers. Restore borrowed GUI references before releasing owned textures, detach events and remove only the mod's hooks. Visible UI restoration does not prove that the CLR has collected the assembly. Restart after changing C# packages.
+
+The [detailed source guide in Russian](CODE_REVIEW_GUIDE.md) lists the classes and methods for each step.

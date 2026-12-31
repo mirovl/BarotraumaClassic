@@ -1,0 +1,7534 @@
+{
+ "Content/ContentRestoration/Characters/Charybdis/Charybdis.xml": {
+  "inputs": [
+   "Content/Characters/Charybdis/Charybdis.xml",
+   "Content/Characters/LegacyCharybdis/LegacyCharybdis.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacycharybdis/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "set": {
+        "vitality": "1000.0",
+        "bleedingdecreasespeed": "0.2"
+       }
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "set": {
+        "enforceaggressivebehaviorformissions": "True",
+        "targetouterwalls": "True",
+        "stayinabyss": "True",
+        "avoidabyss": "False"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          10
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          11
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          12
+         ],
+         "set": {
+          "priority": "30"
+         }
+        },
+        {
+         "from": [
+          1,
+          13
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          14
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          15
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          16
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          17
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        31
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        35
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        35
+       ],
+       "children": [
+        {
+         "from": [
+          0,
+          32
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          33
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          42
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        55
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        57
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        59
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Charybdis/Original/charybdisattack.ogg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Charybdis/Ragdolls/CharybdisDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Charybdis/Ragdolls/CharybdisDefaultRagdoll.xml",
+   "Content/Characters/LegacyCharybdis/Ragdolls/LegacyCharybdisDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "charybdis",
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Charybdis/Original/charybdis.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      4
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "set": {
+        "damagerange": "250",
+        "structuredamage": "500"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          7
+         ],
+         "set": {
+          "strength": "500"
+         }
+        },
+        {
+         "from": [
+          1,
+          8
+         ],
+         "set": {
+          "strength": "50"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      9
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      11
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      13
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      15
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      17
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      18
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      19
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      20
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      21
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Crawler/ClassicCrawlerHatchlingBase.xml": {
+  "inputs": [
+   "Content/Characters/Crawler/Crawler.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "set": {
+    "speciesname": "ClassicCrawlerHatchlingBase"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "set": {
+      "folder": "Content/Characters/Crawler/Ragdolls"
+     }
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "folder": "Content/Characters/Crawler/Animations"
+     }
+    },
+    {
+     "from": [
+      0,
+      3
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      5
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      6
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      7
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      19
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      20
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      21
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      22
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      23
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      24
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      25
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      26
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      27
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      28
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      29
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      30
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      31
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      34
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      36
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      39
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      44
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Crawler/Crawler.xml": {
+  "inputs": [
+   "Content/Characters/Crawler/Crawler.xml",
+   "Content/Characters/LegacyCrawler/LegacyCrawler.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacycrawler/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "set": {
+        "vitality": "100"
+       }
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        10
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        23
+       ],
+       "children": [
+        {
+         "from": [
+          1,
+          16
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          17
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          18
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          19
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          20
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          21
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          22
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          67
+         ],
+         "children": [
+          {
+           "from": [
+            1,
+            15
+           ],
+           "whole": true
+          }
+         ]
+        },
+        {
+         "from": [
+          0,
+          64
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          65
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          66
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          70
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        31
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        34
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        36
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        39
+       ],
+       "whole": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Crawler/Crawler_hatchling.xml": {
+  "inputs": [
+   "Content/Characters/Variants/Crawler_hatchling/Crawler_hatchling.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "inherit": "ClassicCrawlerHatchlingBase"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        10
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        11
+       ],
+       "whole": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Crawler/Ragdolls/CrawlerDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Crawler/Ragdolls/CrawlerDefaultRagdoll.xml",
+   "Content/Characters/LegacyCrawler/Ragdolls/LegacyCrawlerDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "crawler",
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Crawler/crawler.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      6
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      10
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      14
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        15
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        16
+       ],
+       "set": {
+        "duration": "0.5",
+        "stun": "0.1",
+        "force": "5",
+        "applyforceonlimbs": "0"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          17
+         ],
+         "set": {
+          "strength": "3"
+         }
+        },
+        {
+         "from": [
+          1,
+          17
+         ],
+         "set": {
+          "identifier": "bitewounds"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      19
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      21
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      24
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      26
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      29
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      31
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      34
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      35
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      36
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      37
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      38
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      39
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      40
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      41
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      42
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Endworm/ClassicDoomwormBase.xml": {
+  "inputs": [
+   "Content/Characters/Endworm/Endworm.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "set": {
+    "speciesname": "ClassicDoomwormBase"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "set": {
+      "folder": "Content/Characters/Endworm/Ragdolls"
+     }
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "folder": "Content/Characters/Endworm/Animations"
+     }
+    },
+    {
+     "from": [
+      0,
+      3
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      5
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      6
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      7
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      12
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      13
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      14
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      15
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      16
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      17
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      18
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      19
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      20
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      21
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      22
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      23
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      25
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      25
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        24
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        30
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      31
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      33
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      43
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      43
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        46
+       ],
+       "whole": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Endworm/Doomworm.xml": {
+  "inputs": [
+   "Content/Characters/Variants/Doomworm.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "inherit": "ClassicDoomwormBase"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        3
+       ],
+       "whole": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Endworm/Endworm.xml": {
+  "inputs": [
+   "Content/Characters/Endworm/Endworm.xml",
+   "Content/Characters/LegacyEndworm/LegacyEndworm.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacyendworm/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        33
+       ],
+       "remove": [
+        "WallTargetingMethod",
+        "aggressioncumulation",
+        "aggressiongreed",
+        "aggressionhurt",
+        "aggressiveboarding",
+        "attackwhenprovoked",
+        "avoidgunfire",
+        "avoidtime",
+        "fleehealththreshold",
+        "maxaggression",
+        "minfleetime",
+        "randomattack",
+        "startaggression"
+       ],
+       "set": {
+        "sight": "0.1",
+        "hearing": "2.0"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          17
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          18
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          19
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          20
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          34
+         ],
+         "remove": [
+          "ignoreifnotinsamesub"
+         ],
+         "set": {
+          "tag": "weaker",
+          "priority": "0",
+          "state": "Idle"
+         }
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        23
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        25
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        25
+       ],
+       "children": [
+        {
+         "from": [
+          0,
+          24
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          30
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        31
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        43
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        43
+       ],
+       "children": [
+        {
+         "from": [
+          0,
+          46
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Endworm/Original/endwormidle.ogg",
+        "range": "8000"
+       }
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Endworm/Original/endwormattack1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Endworm/Original/endwormattack2.ogg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Endworm/Ragdolls/EndwormDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Endworm/Ragdolls/EndwormDefaultRagdoll.xml",
+   "Content/Characters/LegacyEndworm/Ragdolls/LegacyEndwormDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "endworm",
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Endworm/Original/endworm.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      4
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      6
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      8
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      10
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      12
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      14
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      16
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      18
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        19
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        20
+       ],
+       "set": {
+        "stun": "5.0"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          21
+         ],
+         "whole": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      23
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        19
+       ],
+       "set": {
+        "sourcerect": "892,552,132,470",
+        "origin": "0.62272727,0.5"
+       }
+      },
+      {
+       "from": [
+        1,
+        25
+       ],
+       "set": {
+        "stun": "5.0"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          21
+         ],
+         "whole": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      28
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      29
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      30
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      31
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      32
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      33
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      34
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      35
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      36
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Fractalguardian/Fractalguardian.xml": {
+  "inputs": [
+   "Content/Characters/Fractalguardian/Fractalguardian.xml",
+   "Content/Characters/LegacyFractalguardian/LegacyFractalguardian.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacyfractalguardian/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "set": {
+        "vitality": "500.0"
+       }
+      },
+      {
+       "from": [
+        0,
+        56
+       ],
+       "remove": [
+        "aggressioncumulation",
+        "aggressiongreed",
+        "aggressionhurt",
+        "aggressiveboarding",
+        "attackwhenprovoked",
+        "avoidgunfire",
+        "avoidtime",
+        "damagethreshold",
+        "fleehealththreshold",
+        "maxaggression",
+        "minfleetime",
+        "randomattack",
+        "startaggression",
+        "walltargetingmethod"
+       ],
+       "set": {
+        "combatstrength": "500",
+        "sight": "1.0",
+        "hearing": "2.0",
+        "attackcooldown": "1"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          21
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          22
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          23
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          60
+         ],
+         "set": {
+          "tag": "room",
+          "priority": "0",
+          "state": "Idle"
+         }
+        },
+        {
+         "from": [
+          0,
+          57
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          66
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          64
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          65
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        67
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        70
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          73
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        70
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          77
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        70
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          81
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        82
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian/Original/guardian1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian/Original/guardian2.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        16
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian/Original/Die1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        16
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian/Original/Die2.ogg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Fractalguardian/Ragdolls/FractalguardianDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Fractalguardian/Ragdolls/FractalguardianDefaultRagdoll.xml",
+   "Content/Characters/LegacyFractalguardian/Ragdolls/LegacyFractalguardianDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "fractalguardian",
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian/Original/fractalguardian.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "set": {
+        "force": "10",
+        "targetforce": "80",
+        "stun": "2"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          5
+         ],
+         "set": {
+          "identifier": "blunttrauma",
+          "strength": "50"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      6
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      8
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      10
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      12
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        13
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        14
+       ],
+       "set": {
+        "stun": "1.0"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          61
+         ],
+         "as": "Affliction",
+         "remove": [
+          "probability"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      17
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        18
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        19
+       ],
+       "set": {
+        "stun": "1.0"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          61
+         ],
+         "as": "Affliction",
+         "remove": [
+          "probability"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      22
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      23
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      24
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      25
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      26
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Fractalguardian2/ClassicArmedGuardianBase.xml": {
+  "inputs": [
+   "Content/Characters/Fractalguardian2/Fractalguardian2.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "set": {
+    "speciesname": "ClassicArmedGuardianBase"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "set": {
+      "folder": "Content/Characters/Fractalguardian2/Ragdolls"
+     }
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "folder": "Content/Characters/Fractalguardian2/Animations"
+     }
+    },
+    {
+     "from": [
+      0,
+      3
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      27
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      28
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      29
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      30
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      31
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      32
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      33
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      34
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      35
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      36
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      37
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      38
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      39
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      40
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      41
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      42
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      43
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      44
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      45
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      46
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      47
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      48
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      49
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      50
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      51
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      52
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      53
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      54
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      55
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      56
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      67
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      70
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      70
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        68
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        69
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        77
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      70
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        68
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        69
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        81
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      82
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Fractalguardian2/Fractalguardian2.xml": {
+  "inputs": [
+   "Content/Characters/Fractalguardian2/Fractalguardian2.xml",
+   "Content/Characters/LegacyFractalguardian2/LegacyFractalguardian2.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacyfractalguardian2/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "set": {
+        "vitality": "800.0"
+       }
+      },
+      {
+       "from": [
+        0,
+        56
+       ],
+       "remove": [
+        "aggressioncumulation",
+        "aggressiongreed",
+        "aggressionhurt",
+        "aggressiveboarding",
+        "attackwhenprovoked",
+        "avoidgunfire",
+        "avoidtime",
+        "damagethreshold",
+        "fleehealththreshold",
+        "maxaggression",
+        "minfleetime",
+        "randomattack",
+        "startaggression",
+        "walltargetingmethod"
+       ],
+       "set": {
+        "combatstrength": "500",
+        "sight": "1.0",
+        "hearing": "2.0",
+        "attackcooldown": "1"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          22
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          23
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          24
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          60
+         ],
+         "set": {
+          "tag": "room",
+          "priority": "0",
+          "state": "Idle"
+         }
+        },
+        {
+         "from": [
+          0,
+          57
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          66
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          64
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          65
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        67
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        70
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          73
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        70
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          77
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        70
+       ],
+       "set": {
+        "slots": "Any, Any, Any, Any, Any"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          68
+         ],
+         "remove": [
+          "slot"
+         ]
+        },
+        {
+         "from": [
+          0,
+          69
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          81
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        82
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/Original/guardian1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/Original/guardian2.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        18
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/Original/Die1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        18
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/Original/Die2.ogg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Fractalguardian2/Fractalguardian3.xml": {
+  "inputs": [
+   "Content/Characters/Variants/Fractalguardian3.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "inherit": "ClassicArmedGuardianBase"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "children": [
+        {
+         "from": [
+          0,
+          2
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          3
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          4
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          5
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          6
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          7
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          8
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          9
+         ],
+         "remove": [
+          "ignoreinside"
+         ]
+        },
+        {
+         "from": [
+          0,
+          10
+         ],
+         "remove": [
+          "ignoreinside"
+         ]
+        },
+        {
+         "from": [
+          0,
+          11
+         ],
+         "remove": [
+          "ignoreinside"
+         ]
+        },
+        {
+         "from": [
+          0,
+          12
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          13
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          14
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          15
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          16
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          17
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        18
+       ],
+       "whole": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Fractalguardian2/Ragdolls/Fractalguardian2DefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Fractalguardian2/Ragdolls/Fractalguardian2DefaultRagdoll.xml",
+   "Content/Characters/LegacyFractalguardian2/Ragdolls/LegacyFractalguardian2DefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "fractalguardian2",
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/Original/fractalguardian.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "set": {
+        "force": "10",
+        "targetforce": "100",
+        "stun": "2"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          5
+         ],
+         "set": {
+          "identifier": "blunttrauma",
+          "strength": "50"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      6
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      8
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        9
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        10
+       ],
+       "set": {
+        "stun": "1.0"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          59
+         ],
+         "as": "Affliction",
+         "remove": [
+          "probability"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      13
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      15
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        9
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        10
+       ],
+       "set": {
+        "torque": "-150",
+        "stun": "1.0"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          59
+         ],
+         "as": "Affliction",
+         "remove": [
+          "probability"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      20
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      21
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      22
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      23
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Husk/Husk.xml": {
+  "inputs": [
+   "Content/Characters/Husk/Husk.xml",
+   "Content/Characters/LegacyHusk/LegacyHusk.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "true",
+      "needsair": "false"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacyhusk/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        39
+       ],
+       "remove": [
+        "aggressioncumulation",
+        "aggressiongreed",
+        "aggressionhurt",
+        "attackwhenprovoked",
+        "avoidgunfire",
+        "avoidtime",
+        "fleehealththreshold",
+        "maxaggression",
+        "minfleetime",
+        "randomattack",
+        "startaggression"
+       ],
+       "set": {
+        "combatstrength": "100",
+        "hearing": "1.0",
+        "aggressiveboarding": "true",
+        "attackcooldown": "1.0"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          11
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          12
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          13
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          14
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          15
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          16
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          17
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          18
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        53
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        55
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        58
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        62
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/Husk1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/Husk2.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/Husk3.ogg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Husk/Ragdolls/HuskDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Husk/Ragdolls/HuskDefaultRagdoll.xml",
+   "Content/Characters/LegacyHusk/Ragdolls/LegacyHuskDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "husk"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      3
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        4
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      5
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        6
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "set": {
+        "stun": "0.5"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          9
+         ],
+         "children": [
+          {
+           "from": [
+            1,
+            9
+           ],
+           "whole": true
+          }
+         ]
+        },
+        {
+         "from": [
+          1,
+          11
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          10
+         ],
+         "set": {
+          "identifier": "bitewounds"
+         }
+        },
+        {
+         "from": [
+          1,
+          10
+         ],
+         "set": {
+          "strength": "0.5"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      13
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        14
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      15
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        16
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      17
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        18
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      19
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        20
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      21
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        22
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      23
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        24
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      25
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        26
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      27
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        28
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      29
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        30
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/legs.png"
+       }
+      },
+      {
+       "from": [
+        1,
+        31
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      32
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        33
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      34
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        35
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/DivingSuit.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      36
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        37
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Husk/Original/legs.png"
+       }
+      },
+      {
+       "from": [
+        1,
+        31
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      39
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      40
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      41
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      42
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      43
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      44
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      45
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      46
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      47
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      48
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      49
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      50
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      51
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Moloch/Moloch.xml": {
+  "inputs": [
+   "Content/Characters/Moloch/Moloch.xml",
+   "Content/Characters/LegacyMoloch/LegacyMoloch.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacymoloch/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "set": {
+        "sight": "0.5",
+        "attackcooldown": "15.0",
+        "enforceaggressivebehaviorformissions": "true",
+        "targetouterwalls": "true"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          10
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          11
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          12
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          13
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          14
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          15
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          57
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        31
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        35
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        35
+       ],
+       "children": [
+        {
+         "from": [
+          0,
+          32
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          33
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          43
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          34
+         ],
+         "whole": true
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Moloch/Ragdolls/MolochDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Moloch/Ragdolls/MolochDefaultRagdoll.xml",
+   "Content/Characters/LegacyMoloch/Ragdolls/LegacyMolochDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "moloch",
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Moloch/moloch.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "set": {
+        "damagerange": "350",
+        "duration": "0.05",
+        "force": "20"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          5
+         ],
+         "set": {
+          "identifier": "blunttrauma"
+         }
+        },
+        {
+         "from": [
+          1,
+          6
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      9
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      11
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      13
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      15
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      17
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      19
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      21
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      23
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      25
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      27
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      28
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      29
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      30
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      31
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      32
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      33
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      34
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      35
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Tigerthresher/ClassicTigerthresherHatchlingBase.xml": {
+  "inputs": [
+   "Content/Characters/Tigerthresher/Tigerthresher.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "set": {
+    "speciesname": "ClassicTigerthresherHatchlingBase"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "set": {
+      "folder": "Content/Characters/Tigerthresher/Ragdolls"
+     }
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "folder": "Content/Characters/Tigerthresher/Animations"
+     }
+    },
+    {
+     "from": [
+      0,
+      3
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      28
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      29
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      30
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      31
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      32
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      33
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      34
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      35
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      36
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      38
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      38
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        37
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        43
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      44
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      49
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      50
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      51
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      52
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      53
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Tigerthresher/Ragdolls/TigerthresherDefaultRagdoll.xml",
+   "Content/Characters/LegacyTigerthresher/Ragdolls/LegacyTigerthresherDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/tigerthresher.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      5
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "set": {
+        "structuredamage": "30"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          10
+         ],
+         "set": {
+          "strength": "150"
+         }
+        },
+        {
+         "from": [
+          1,
+          11
+         ],
+         "set": {
+          "strength": "10"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      12
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        13
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        15
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      16
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        17
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        19
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      20
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        21
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        23
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      24
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        25
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        27
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      28
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        29
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        31
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      32
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        33
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        35
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      36
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        37
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        39
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/damagedtigerthresher.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      40
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      41
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      42
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      43
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      44
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      45
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      46
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      47
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Tigerthresher/Tigerthresher.xml": {
+  "inputs": [
+   "Content/Characters/Tigerthresher/Tigerthresher.xml",
+   "Content/Characters/LegacyTigerthresher/LegacyTigerthresher.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        1,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacytigerthresher/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "set": {
+        "vitality": "300.0",
+        "bleedingdecreasespeed": "0.1"
+       }
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "set": {
+        "sight": "0.5",
+        "enforceaggressivebehaviorformissions": "True",
+        "targetouterwalls": "False"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          12
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          13
+         ],
+         "set": {
+          "priority": "30"
+         }
+        },
+        {
+         "from": [
+          1,
+          14
+         ],
+         "set": {
+          "priority": "100"
+         }
+        },
+        {
+         "from": [
+          1,
+          15
+         ],
+         "set": {
+          "priority": "40"
+         }
+        },
+        {
+         "from": [
+          1,
+          16
+         ],
+         "set": {
+          "priority": "45"
+         }
+        },
+        {
+         "from": [
+          1,
+          17
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          18
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          16
+         ],
+         "set": {
+          "tag": "room"
+         }
+        },
+        {
+         "from": [
+          0,
+          24
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        36
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        38
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        38
+       ],
+       "children": [
+        {
+         "from": [
+          0,
+          37
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          43
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        44
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/thresherattack1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/thresheridle1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        9
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Original/thresheridle2.ogg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Tigerthresher/Tigerthresher_hatchling.xml": {
+  "inputs": [
+   "Content/Characters/Variants/Tigerthresher_hatchling/Tigerthresher_hatchling.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "inherit": "ClassicTigerthresherHatchlingBase"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        6
+       ],
+       "whole": true
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Watcher/Ragdolls/WatcherDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Watcher/Ragdolls/WatcherDefaultRagdoll.xml",
+   "Content/Characters/LegacyWatcher/Ragdolls/LegacyWatcherDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    1,
+    0
+   ],
+   "set": {
+    "type": "watcher",
+    "texture": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watcher.png"
+   },
+   "children": [
+    {
+     "from": [
+      1,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      2
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "set": {
+        "stun": "5"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          5
+         ],
+         "set": {
+          "identifier": "blunttrauma"
+         }
+        }
+       ]
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      9
+     ],
+     "children": [
+      {
+       "from": [
+        1,
+        10
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "children": [
+        {
+         "from": [
+          1,
+          12
+         ],
+         "set": {
+          "texture": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watcher.png"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      1,
+      13
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      15
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      1,
+      16
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/ContentRestoration/Characters/Watcher/Watcher.xml": {
+  "inputs": [
+   "Content/Characters/Watcher/Watcher.xml",
+   "Content/Characters/LegacyWatcher/LegacyWatcher.xml"
+  ],
+  "root": {
+   "as": "Override",
+   "children": [
+    {
+     "from": [
+      0,
+      0
+     ],
+     "set": {
+      "humanoid": "false"
+     },
+     "children": [
+      {
+       "from": [
+        1,
+        1
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        2
+       ],
+       "set": {
+        "folder": "Content/Characters/Legacywatcher/Animations"
+       }
+      },
+      {
+       "from": [
+        1,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        7
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        17
+       ],
+       "set": {
+        "enforceaggressivebehaviorformissions": "False",
+        "targetouterwalls": "True"
+       },
+       "children": [
+        {
+         "from": [
+          1,
+          18
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          49
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          20
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          47
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          0,
+          46
+         ],
+         "whole": true
+        },
+        {
+         "from": [
+          1,
+          21
+         ],
+         "set": {
+          "tag": "room",
+          "priority": "0"
+         }
+        },
+        {
+         "from": [
+          0,
+          48
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        37
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        40
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        51
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        54
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        56
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        58
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        60
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        73
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        86
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        99
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        112
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/attack1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/attack2.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        8
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/attack3.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watch1.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watch2.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watch3.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watch4.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watch5.ogg"
+       }
+      },
+      {
+       "from": [
+        1,
+        11
+       ],
+       "set": {
+        "file": "%ModDir%/Content/ContentRestoration/Characters/Watcher/Original/watch6.ogg"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCarrier/Animations/LegacyCarrierSwimFast.xml": {
+  "inputs": [
+   "Content/Characters/Carrier/Animations/CarrierSwimFast.xml"
+  ],
+  "root": {
+   "as": "LegacyCarrierSwimFast",
+   "set": {
+    "movementspeed": "5.2",
+    "waveamplitude": "0",
+    "wavelength": "0",
+    "steertorque": "28",
+    "flip": "True",
+    "mirror": "True",
+    "rotatetowardsmovement": "False",
+    "footangle": "NaN",
+    "headangle": "-90",
+    "torsoangle": "NaN",
+    "animationtype": "SwimFast",
+    "torsotorque": "25",
+    "headtorque": "50",
+    "foottorque": "25",
+    "tailtorque": "50",
+    "footangles": "",
+    "cyclespeed": "1"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCarrier/Animations/LegacyCarrierSwimSlow.xml": {
+  "inputs": [
+   "Content/Characters/Carrier/Animations/CarrierSwimSlow.xml"
+  ],
+  "root": {
+   "as": "LegacyCarrierSwimSlow",
+   "set": {
+    "movementspeed": "3.0",
+    "waveamplitude": "0",
+    "wavelength": "0",
+    "steertorque": "22",
+    "flip": "True",
+    "mirror": "True",
+    "rotatetowardsmovement": "False",
+    "footangle": "NaN",
+    "headangle": "-90",
+    "torsoangle": "NaN",
+    "animationtype": "SwimSlow",
+    "torsotorque": "20",
+    "headtorque": "45",
+    "foottorque": "20",
+    "tailtorque": "40",
+    "footangles": "",
+    "cyclespeed": "1"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCarrier/LegacyCarrier.xml": {
+  "inputs": [
+   "Content/Characters/Carrier/Carrier.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "remove": [
+    "humanoid",
+    "speciesname"
+   ],
+   "set": {
+    "SpeciesName": "LegacyCarrier",
+    "Group": "carrier",
+    "Humanoid": "False",
+    "HasInfo": "False",
+    "CanInteract": "False",
+    "CanClimb": "False",
+    "Husk": "False",
+    "NeedsAir": "False",
+    "NeedsWater": "True",
+    "CanSpeak": "False",
+    "UseBossHealthBar": "False",
+    "Noise": "180",
+    "Visibility": "180",
+    "BloodDecal": "",
+    "BleedParticleAir": "",
+    "BleedParticleWater": ""
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "set": {
+      "folder": "%ModDir%/Content/UniqueLegacy/Characters/LegacyCarrier/Ragdolls/"
+     }
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "folder": "%ModDir%/Content/UniqueLegacy/Characters/LegacyCarrier/Animations/"
+     }
+    },
+    {
+     "from": [
+      0,
+      3
+     ],
+     "set": {
+      "particleamount": "45",
+      "velocitymin": "60"
+     }
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "remove": [
+      "doesbleed",
+      "vitality"
+     ],
+     "set": {
+      "Vitality": "1000",
+      "DoesBleed": "False",
+      "CrushDepth": "Infinity",
+      "UseHealthWindow": "False",
+      "BleedingReduction": "1.0",
+      "BurnReduction": "0.5",
+      "ConstantHealthRegeneration": "0"
+     }
+    },
+    {
+     "from": [
+      0,
+      5
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Carrier/alarm1.ogg",
+      "range": "2600",
+      "volume": "1.0"
+     }
+    },
+    {
+     "from": [
+      0,
+      5
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Carrier/carrier1.ogg",
+      "range": "2600",
+      "volume": "1.0"
+     }
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Carrier/carrier2.ogg",
+      "range": "3200",
+      "volume": "0.9"
+     }
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Carrier/carrier3.ogg",
+      "range": "4000",
+      "volume": "0.9"
+     }
+    },
+    {
+     "from": [
+      0,
+      12
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Carrier/ping.ogg",
+      "range": "3500",
+      "volume": "1.0"
+     }
+    },
+    {
+     "as": "inventory",
+     "set": {
+      "Slots": "Any, Any, Any",
+      "AccessibleWhenAlive": "False",
+      "Commonness": "1"
+     },
+     "children": [
+      {
+       "as": "Item",
+       "set": {
+        "identifier": "fulgurium",
+        "probability": "0.6"
+       }
+      },
+      {
+       "as": "Item",
+       "set": {
+        "identifier": "legacy_sulphuriteshard",
+        "probability": "0.5"
+       }
+      },
+      {
+       "as": "Item",
+       "set": {
+        "identifier": "physicorium",
+        "probability": "0.35"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      13
+     ],
+     "remove": [
+      "combatstrength",
+      "hearing",
+      "sight"
+     ],
+     "set": {
+      "CombatStrength": "1000",
+      "Sight": "0.5",
+      "Hearing": "1.0",
+      "AggressionHurt": "200",
+      "AggressionGreed": "10",
+      "FleeHealthThreshold": "0",
+      "AttackWhenProvoked": "True"
+     },
+     "children": [
+      {
+       "as": "target",
+       "set": {
+        "tag": "decoy",
+        "state": "Attack",
+        "priority": "500",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "human",
+        "state": "Attack",
+        "priority": "100",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "sonar",
+        "state": "Attack",
+        "priority": "85",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "room",
+        "state": "Attack",
+        "priority": "65",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "stronger",
+        "state": "Escape",
+        "priority": "60",
+        "reactdistance": "1400",
+        "attackdistance": "0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCarrier/Ragdolls/LegacyCarrierDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Carrier/Ragdolls/CarrierDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "set": {
+    "type": "LegacyCarrier",
+    "texture": "%ModDir%/Content/Legacy/Characters/Carrier/carrier.png"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        3
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/Legacy/Characters/Carrier/carrier.png"
+       }
+      },
+      {
+       "from": [
+        0,
+        4
+       ],
+       "set": {
+        "color": "178,204,255,255"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          5
+         ],
+         "set": {
+          "texture": "%ModDir%/Content/Legacy/Characters/Carrier/carrier.png",
+          "origin": "0.5,0.45"
+         }
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        6
+       ],
+       "set": {
+        "armorsector": "0.0,180.0",
+        "damagemultiplier": "0.1",
+        "bleedingmultiplier": "0.0"
+       }
+      },
+      {
+       "from": [
+        0,
+        6
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        7
+       ],
+       "set": {
+        "cooldown": "12",
+        "structuredamage": "120"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          8
+         ],
+         "set": {
+          "identifier": "blunttrauma"
+         }
+        },
+        {
+         "from": [
+          0,
+          9
+         ],
+         "whole": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      10
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        11
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/Legacy/Characters/Carrier/carrier.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      12
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        11
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/Legacy/Characters/Carrier/carrier.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      14
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        15
+       ],
+       "set": {
+        "texture": "%ModDir%/Content/Legacy/Characters/Carrier/carrier.png"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      16
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        17
+       ],
+       "set": {
+        "range": "450.0",
+        "color": "178,204,255,255"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          18
+         ],
+         "set": {
+          "origin": "0.0,0.5"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      19
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      20
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      21
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      22
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCoelanth/Animations/LegacyCoelanthSwimFast.xml": {
+  "inputs": [
+   "Content/Characters/Coelanth/Animations/CoelanthSwimFast.xml"
+  ],
+  "root": {
+   "as": "LegacyCoelanthSwimFast",
+   "set": {
+    "waveamplitude": "0.85",
+    "wavelength": "20",
+    "steertorque": "350",
+    "movementspeed": "5.8",
+    "flip": "True",
+    "mirror": "False",
+    "rotatetowardsmovement": "True",
+    "torsotorque": "85",
+    "headtorque": "28",
+    "foottorque": "25",
+    "tailtorque": "55",
+    "footangles": "",
+    "cyclespeed": "1.1",
+    "headangle": "0",
+    "torsoangle": "0",
+    "animationtype": "SwimFast"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCoelanth/Animations/LegacyCoelanthSwimSlow.xml": {
+  "inputs": [
+   "Content/Characters/Coelanth/Animations/CoelanthSwimSlow.xml"
+  ],
+  "root": {
+   "as": "LegacyCoelanthSwimSlow",
+   "set": {
+    "waveamplitude": "0.55",
+    "wavelength": "22",
+    "steertorque": "260",
+    "movementspeed": "3.2",
+    "flip": "True",
+    "mirror": "False",
+    "rotatetowardsmovement": "True",
+    "torsotorque": "70",
+    "headtorque": "22",
+    "foottorque": "20",
+    "tailtorque": "40",
+    "footangles": "",
+    "cyclespeed": "0.8",
+    "headangle": "0",
+    "torsoangle": "0",
+    "animationtype": "SwimSlow"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCoelanth/LegacyCoelanth.xml": {
+  "inputs": [
+   "Content/Characters/Coelanth/Coelanth.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "remove": [
+    "humanoid",
+    "speciesname"
+   ],
+   "set": {
+    "SpeciesName": "LegacyCoelanth",
+    "Group": "coelanth",
+    "Humanoid": "False",
+    "HasInfo": "False",
+    "CanInteract": "False",
+    "CanClimb": "False",
+    "Husk": "False",
+    "NeedsAir": "False",
+    "NeedsWater": "True",
+    "CanSpeak": "False",
+    "UseBossHealthBar": "False",
+    "Noise": "140",
+    "Visibility": "140",
+    "BloodDecal": "blood",
+    "BleedParticleAir": "blooddrop",
+    "BleedParticleWater": "waterblood"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "set": {
+      "folder": "%ModDir%/Content/UniqueLegacy/Characters/LegacyCoelanth/Ragdolls/"
+     }
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "folder": "%ModDir%/Content/UniqueLegacy/Characters/LegacyCoelanth/Animations/"
+     }
+    },
+    {
+     "from": [
+      0,
+      3
+     ],
+     "set": {
+      "particleamount": "2"
+     }
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      5
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      6
+     ],
+     "remove": [
+      "doesbleed",
+      "vitality"
+     ],
+     "set": {
+      "Vitality": "320",
+      "DoesBleed": "True",
+      "CrushDepth": "Infinity",
+      "UseHealthWindow": "False",
+      "BleedingReduction": "0.1",
+      "BurnReduction": "0.075",
+      "ConstantHealthRegeneration": "0"
+     }
+    },
+    {
+     "from": [
+      0,
+      7
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Coelanth/attack1.ogg",
+      "range": "2500",
+      "volume": "1.0"
+     }
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Coelanth/idle1.ogg",
+      "range": "2000",
+      "volume": "0.85"
+     }
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Coelanth/idle2.ogg",
+      "range": "2000",
+      "volume": "0.85"
+     }
+    },
+    {
+     "as": "inventory",
+     "set": {
+      "Slots": "Any, Any",
+      "AccessibleWhenAlive": "False",
+      "Commonness": "1"
+     },
+     "children": [
+      {
+       "as": "Item",
+       "set": {
+        "identifier": "alienblood",
+        "probability": "0.7"
+       }
+      },
+      {
+       "as": "Item",
+       "set": {
+        "identifier": "swimbladder",
+        "probability": "0.5"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      10
+     ],
+     "remove": [
+      "combatstrength",
+      "hearing",
+      "sight"
+     ],
+     "set": {
+      "CombatStrength": "400",
+      "Sight": "0.15",
+      "Hearing": "1.0",
+      "AggressionHurt": "200",
+      "AggressionGreed": "10",
+      "FleeHealthThreshold": "0",
+      "AttackWhenProvoked": "True",
+      "AvoidGunfire": "True"
+     },
+     "children": [
+      {
+       "as": "target",
+       "set": {
+        "tag": "decoy",
+        "state": "Attack",
+        "priority": "500",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "provocative",
+        "state": "Attack",
+        "priority": "120",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "human",
+        "state": "Attack",
+        "priority": "100",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "room",
+        "state": "Attack",
+        "priority": "65",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "sonar",
+        "state": "Attack",
+        "priority": "55",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "weaker",
+        "state": "Attack",
+        "priority": "50",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "dead",
+        "state": "Eat",
+        "priority": "40",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "nasonov",
+        "state": "Attack",
+        "priority": "35",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "stronger",
+        "state": "Escape",
+        "priority": "90",
+        "reactdistance": "1200",
+        "attackdistance": "0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyCoelanth/Ragdolls/LegacyCoelanthDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Coelanth/Ragdolls/CoelanthDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "set": {
+    "type": "LegacyCoelanth",
+    "texture": "%ModDir%/Content/Legacy/Characters/Coelanth/coelanth.png"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "mouthpos": "50,75"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        3
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "children": [
+      {
+       "from": [
+        0,
+        5
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        6
+       ],
+       "set": {
+        "cooldown": "2.2"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          7
+         ],
+         "set": {
+          "strength": "200"
+         }
+        },
+        {
+         "from": [
+          0,
+          8
+         ],
+         "whole": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      9
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      11
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      13
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      15
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      17
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      18
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      19
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      20
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      21
+     ],
+     "whole": true
+    }
+   ]
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyMantisClassic/Animations/LegacyMantisClassicRun.xml": {
+  "inputs": [
+   "Content/Characters/Legacymantis/Animations/LegacymantisRun.xml"
+  ],
+  "root": {
+   "as": "LegacyMantisClassicRun",
+   "set": {
+    "movementspeed": "6",
+    "stepsize": "0.25,0.4",
+    "legtorque": "10",
+    "colliderstandangle": "0",
+    "footangle": "180",
+    "flip": "True",
+    "headposition": "1.1",
+    "headangle": "-120",
+    "headmoveforce": "10",
+    "torsomoveforce": "10",
+    "footmoveforce": "8",
+    "headtorque": "50",
+    "torsotorque": "50",
+    "foottorque": "25",
+    "footangles": "8: 0,10: 0",
+    "torsoposition": "NaN",
+    "backwardsmovementmultiplier": "0.75",
+    "cyclespeed": "5",
+    "torsoangle": "NaN",
+    "animationtype": "Run",
+    "tailtorque": "50",
+    "tailangle": "NaN"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyMantisClassic/Animations/LegacyMantisClassicSwimFast.xml": {
+  "inputs": [
+   "Content/Characters/Legacymantis/Animations/LegacymantisSwimFast.xml"
+  ],
+  "root": {
+   "as": "LegacyMantisClassicSwimFast",
+   "set": {
+    "movementspeed": "6",
+    "waveamplitude": "1",
+    "wavelength": "20",
+    "steertorque": "25",
+    "flip": "True",
+    "mirror": "True",
+    "rotatetowardsmovement": "True",
+    "headangle": "114.8558",
+    "torsotorque": "25",
+    "headtorque": "30",
+    "foottorque": "25",
+    "tailtorque": "50",
+    "footangles": "8: -3.098032,10: 0.3156534",
+    "cyclespeed": "1",
+    "torsoangle": "NaN",
+    "animationtype": "SwimFast",
+    "usesinemovement": "False",
+    "tailangle": "NaN"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyMantisClassic/Animations/LegacyMantisClassicSwimSlow.xml": {
+  "inputs": [
+   "Content/Characters/Legacymantis/Animations/LegacymantisSwimSlow.xml"
+  ],
+  "root": {
+   "as": "LegacyMantisClassicSwimSlow",
+   "set": {
+    "movementspeed": "3.5",
+    "waveamplitude": "0.3",
+    "wavelength": "25",
+    "steertorque": "25",
+    "flip": "True",
+    "mirror": "True",
+    "rotatetowardsmovement": "True",
+    "headangle": "42.43602",
+    "torsotorque": "25",
+    "headtorque": "50",
+    "foottorque": "25",
+    "tailtorque": "50",
+    "footangles": "8: -2.92749,10: 0.3396946",
+    "cyclespeed": "1",
+    "torsoangle": "NaN",
+    "animationtype": "SwimSlow",
+    "usesinemovement": "False",
+    "tailangle": "NaN"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyMantisClassic/Animations/LegacyMantisClassicWalk.xml": {
+  "inputs": [
+   "Content/Characters/Legacymantis/Animations/LegacymantisWalk.xml"
+  ],
+  "root": {
+   "as": "LegacyMantisClassicWalk",
+   "set": {
+    "movementspeed": "2",
+    "stepsize": "0.1281207,0.1795029",
+    "legtorque": "0",
+    "colliderstandangle": "0",
+    "footangle": "180",
+    "flip": "True",
+    "headposition": "1.1",
+    "headangle": "-90",
+    "headmoveforce": "10",
+    "torsomoveforce": "10",
+    "footmoveforce": "20",
+    "headtorque": "50",
+    "torsotorque": "50",
+    "foottorque": "100",
+    "footangles": "8: -2.726755,10: 2.945091",
+    "torsoposition": "NaN",
+    "backwardsmovementmultiplier": "0.75",
+    "cyclespeed": "5.690165",
+    "torsoangle": "NaN",
+    "animationtype": "Walk",
+    "tailtorque": "50",
+    "tailangle": "NaN"
+   }
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyMantisClassic/LegacyMantisClassic.xml": {
+  "inputs": [
+   "Content/Characters/Legacymantis/Legacymantis.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "remove": [
+    "blooddecal",
+    "humanoid",
+    "speciesname"
+   ],
+   "set": {
+    "SpeciesName": "LegacyMantisClassic",
+    "Humanoid": "False",
+    "HasInfo": "False",
+    "CanInteract": "False",
+    "CanClimb": "False",
+    "Husk": "False",
+    "NeedsAir": "False",
+    "NeedsWater": "False",
+    "CanSpeak": "False",
+    "ShowHealthBar": "True",
+    "UseBossHealthBar": "False",
+    "Noise": "100",
+    "Visibility": "100",
+    "BloodDecal": "blood",
+    "BleedParticleAir": "blooddrop",
+    "BleedParticleWater": "waterblood",
+    "CanEat": "True",
+    "EatingSpeed": "10",
+    "UsePathFinding": "True",
+    "PathFinderPriority": "1",
+    "SoundInterval": "10"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "set": {
+      "folder": "%ModDir%/Content/UniqueLegacy/Characters/LegacyMantisClassic/Ragdolls/"
+     }
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "set": {
+      "folder": "%ModDir%/Content/UniqueLegacy/Characters/LegacyMantisClassic/Animations/"
+     }
+    },
+    {
+     "as": "damageemitter",
+     "set": {
+      "Particle": "gib",
+      "AngleMin": "0",
+      "AngleMax": "360",
+      "ScaleMin": "0.15",
+      "ScaleMax": "0.2",
+      "VelocityMin": "200",
+      "VelocityMax": "300",
+      "ParticleAmount": "10"
+     }
+    },
+    {
+     "as": "bloodemitter",
+     "set": {
+      "Particle": "blood",
+      "ParticleAmount": "1",
+      "ScaleMin": "1",
+      "ScaleMax": "1"
+     }
+    },
+    {
+     "as": "bloodemitter",
+     "set": {
+      "Particle": "waterblood",
+      "ParticleAmount": "1",
+      "ScaleMin": "1",
+      "ScaleMax": "1"
+     }
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "remove": [
+      "anglemax",
+      "anglemin",
+      "particle",
+      "particleamount",
+      "velocitymax",
+      "velocitymin"
+     ],
+     "set": {
+      "Particle": "gib",
+      "AngleMin": "0",
+      "AngleMax": "360",
+      "ScaleMin": "0.25",
+      "ScaleMax": "0.5",
+      "VelocityMin": "200",
+      "VelocityMax": "700",
+      "ParticleAmount": "20"
+     }
+    },
+    {
+     "from": [
+      0,
+      4
+     ],
+     "remove": [
+      "anglemax",
+      "anglemin",
+      "particle",
+      "particleamount",
+      "velocitymax",
+      "velocitymin"
+     ],
+     "set": {
+      "Particle": "heavygib",
+      "AngleMin": "0",
+      "AngleMax": "360",
+      "ScaleMin": "0.3",
+      "ScaleMax": "0.5",
+      "VelocityMin": "50",
+      "VelocityMax": "500",
+      "ParticleAmount": "10"
+     }
+    },
+    {
+     "from": [
+      0,
+      3
+     ],
+     "remove": [
+      "doesbleed",
+      "vitality"
+     ],
+     "set": {
+      "Vitality": "200",
+      "DoesBleed": "False",
+      "CrushDepth": "Infinity",
+      "UseHealthWindow": "False",
+      "BleedingReduction": "0",
+      "BurnReduction": "0",
+      "ConstantHealthRegeneration": "0",
+      "HealthRegenerationWhenEating": "1"
+     }
+    },
+    {
+     "from": [
+      0,
+      6
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Mantis/attack1.ogg",
+      "range": "1500",
+      "volume": "1.0"
+     }
+    },
+    {
+     "from": [
+      0,
+      6
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Mantis/attack2.ogg",
+      "range": "1500",
+      "volume": "1.0"
+     }
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Mantis/idle1.ogg",
+      "range": "1200",
+      "volume": "0.9"
+     }
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Mantis/idle2.ogg",
+      "range": "1200",
+      "volume": "0.9"
+     }
+    },
+    {
+     "from": [
+      0,
+      8
+     ],
+     "set": {
+      "file": "%ModDir%/Content/Legacy/Characters/Mantis/idle3.ogg",
+      "range": "1200",
+      "volume": "0.9"
+     }
+    },
+    {
+     "from": [
+      0,
+      11
+     ],
+     "remove": [
+      "accessiblewhenalive",
+      "slots"
+     ],
+     "set": {
+      "Slots": "Any, Any",
+      "AccessibleWhenAlive": "False",
+      "Commonness": "2"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        12
+       ],
+       "remove": [
+        "identifier"
+       ],
+       "set": {
+        "Identifier": "swimbladder"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      11
+     ],
+     "remove": [
+      "accessiblewhenalive",
+      "slots"
+     ],
+     "set": {
+      "Slots": "Any, Any",
+      "AccessibleWhenAlive": "False",
+      "Commonness": "1"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        12
+       ],
+       "remove": [
+        "identifier"
+       ],
+       "set": {
+        "Identifier": "swimbladder"
+       }
+      },
+      {
+       "from": [
+        0,
+        12
+       ],
+       "remove": [
+        "identifier"
+       ],
+       "set": {
+        "Identifier": "alienblood"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      13
+     ],
+     "remove": [
+      "aggressiveboarding",
+      "combatstrength",
+      "fleehealththreshold",
+      "hearing",
+      "sight"
+     ],
+     "set": {
+      "CombatStrength": "250",
+      "Sight": "0.5",
+      "Hearing": "1.0",
+      "AggressionHurt": "100",
+      "AggressionGreed": "10",
+      "FleeHealthThreshold": "20",
+      "AttackWhenProvoked": "True",
+      "AvoidGunfire": "False",
+      "AggressiveBoarding": "True",
+      "EnforceAggressiveBehaviorForMissions": "True",
+      "TargetOuterWalls": "True",
+      "AvoidAbyss": "True"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        14
+       ],
+       "remove": [
+        "attachtowalls"
+       ],
+       "set": {
+        "AttachToWalls": "true"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "decoy",
+        "state": "Attack",
+        "priority": "600",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "stronger",
+        "state": "Escape",
+        "priority": "100",
+        "reactdistance": "1000",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "provocative",
+        "state": "Attack",
+        "priority": "100",
+        "ignoreifnotinsamesub": "True"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "dead",
+        "state": "Eat",
+        "priority": "90",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "human",
+        "state": "Attack",
+        "priority": "80",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "door",
+        "state": "Attack",
+        "priority": "65",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "weaker",
+        "state": "Attack",
+        "priority": "60",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "sonar",
+        "state": "Attack",
+        "priority": "50",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "room",
+        "state": "Attack",
+        "priority": "50",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      },
+      {
+       "as": "target",
+       "set": {
+        "tag": "nasonov",
+        "state": "Attack",
+        "priority": "50",
+        "reactdistance": "0",
+        "attackdistance": "0"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "Content/UniqueLegacy/Characters/LegacyMantisClassic/Ragdolls/LegacyMantisClassicDefaultRagdoll.xml": {
+  "inputs": [
+   "Content/Characters/Legacymantis/Ragdolls/LegacymantisDefaultRagdoll.xml"
+  ],
+  "root": {
+   "from": [
+    0,
+    0
+   ],
+   "set": {
+    "type": "LegacyMantisClassic",
+    "minscale": "0.85",
+    "maxscale": "1.15",
+    "texture": "%ModDir%/Content/Legacy/Characters/Mantis/mantis.png"
+   },
+   "children": [
+    {
+     "from": [
+      0,
+      1
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      2
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "stepoffset",
+      "width"
+     ],
+     "set": {
+      "name": "Head"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        3
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        5
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      6
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "radius",
+      "steerforce",
+      "stepoffset"
+     ],
+     "set": {
+      "name": "Carapace"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        7
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        4
+       ],
+       "set": {
+        "damagemultiplier": "0.25"
+       }
+      },
+      {
+       "from": [
+        0,
+        5
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      10
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "radius",
+      "steerforce",
+      "stepoffset"
+     ],
+     "set": {
+      "name": "TailMid"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        11
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        5
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      14
+     ],
+     "remove": [
+      "height",
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "steerforce",
+      "stepoffset",
+      "width"
+     ],
+     "set": {
+      "name": "Tail"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        15
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        4
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        5
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      18
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "radius",
+      "steerforce",
+      "stepoffset"
+     ],
+     "set": {
+      "name": "ArmUpper"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        19
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      20
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "radius",
+      "steerforce",
+      "stepoffset"
+     ],
+     "set": {
+      "name": "ArmMid"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        21
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        32
+       ],
+       "set": {
+        "tag": "footstep_armor"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      22
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "radius",
+      "steerforce",
+      "stepoffset"
+     ],
+     "set": {
+      "name": "Claw"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        23
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        24
+       ],
+       "set": {
+        "cooldown": "1.0",
+        "structuredamage": "20",
+        "itemdamage": "15",
+        "applyforceonlimbs": "0,1,6"
+       },
+       "children": [
+        {
+         "from": [
+          0,
+          26
+         ],
+         "set": {
+          "identifier": "lacerations"
+         }
+        },
+        {
+         "from": [
+          0,
+          26
+         ],
+         "set": {
+          "strength": "5"
+         }
+        },
+        {
+         "from": [
+          0,
+          27
+         ],
+         "whole": true
+        }
+       ]
+      },
+      {
+       "from": [
+        0,
+        32
+       ],
+       "set": {
+        "tag": "footstep_armor"
+       }
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      28
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "radius",
+      "steerforce",
+      "stepoffset"
+     ],
+     "set": {
+      "name": "LeftLeg"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        29
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      30
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "radius",
+      "steerforce"
+     ],
+     "set": {
+      "pullpos": "8.78,36.88",
+      "name": "LeftFoot"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        31
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        32
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      33
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "pullpos",
+      "radius",
+      "steerforce",
+      "stepoffset"
+     ],
+     "set": {
+      "name": "RightLeg"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        34
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      35
+     ],
+     "remove": [
+      "ignorecollisions",
+      "notes",
+      "radius",
+      "steerforce"
+     ],
+     "set": {
+      "pullpos": "-12.6,51.94",
+      "name": "RightFoot"
+     },
+     "children": [
+      {
+       "from": [
+        0,
+        36
+       ],
+       "whole": true
+      },
+      {
+       "from": [
+        0,
+        32
+       ],
+       "whole": true
+      }
+     ]
+    },
+    {
+     "from": [
+      0,
+      38
+     ],
+     "set": {
+      "limb1anchor": "-12.25,-62.18"
+     }
+    },
+    {
+     "from": [
+      0,
+      39
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      40
+     ],
+     "whole": true
+    },
+    {
+     "from": [
+      0,
+      41
+     ],
+     "set": {
+      "limb2anchor": "-2.88,-23.0"
+     }
+    },
+    {
+     "from": [
+      0,
+      42
+     ],
+     "set": {
+      "limb1anchor": "-2,24.01",
+      "limb2anchor": "-2.97,-23.84"
+     }
+    },
+    {
+     "from": [
+      0,
+      43
+     ],
+     "set": {
+      "limb1anchor": "-4.7,27.36",
+      "limb2anchor": "0,-32.91"
+     }
+    },
+    {
+     "from": [
+      0,
+      44
+     ],
+     "set": {
+      "limb1anchor": "54.46,-35.92",
+      "limb2anchor": "1.05,-24.88"
+     }
+    },
+    {
+     "from": [
+      0,
+      45
+     ],
+     "set": {
+      "limb2anchor": "1.91,-35.91"
+     }
+    },
+    {
+     "from": [
+      0,
+      46
+     ],
+     "set": {
+      "limb1anchor": "43.8,-74.39",
+      "limb2anchor": "3.24,27.27",
+      "lowerlimit": "-18.68",
+      "upperlimit": "66.29"
+     }
+    },
+    {
+     "from": [
+      0,
+      47
+     ],
+     "set": {
+      "limb2anchor": "-8.98,-51.05",
+      "lowerlimit": "218.48",
+      "upperlimit": "260.22"
+     }
+    }
+   ]
+  }
+ }
+}

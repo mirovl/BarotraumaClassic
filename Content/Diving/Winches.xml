@@ -1,0 +1,140 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Items>
+  <Item name="" identifier="classicrescuewinch" category="Diving,Equipment" tags="mediumitem,classicengineering,classicwinch" scale="0.56" health="150" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Winches.png" sourcerect="400,4,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Winches.png" sourcerect="0,0,132,92" origin="0.5,0.5" depth="0.68" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Winches.png" sourcerect="192,0,132,92" origin="0.5,0.5" depth="0.68" maxcondition="48" fadein="true" />
+    <Price baseprice="560">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="2" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="28">
+      <RequiredSkill identifier="electrical" level="28" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+      <RequiredItem identifier="plastic" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="126" height="86" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="520,410" maxsize="640,510" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="service_in" displayname="classicwinch.service_in" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="set_mode" displayname="classicwinch.set_mode" />
+      <input name="set_length" displayname="classicwinch.set_length" />
+      <input name="set_tension" displayname="classicwinch.set_tension" />
+      <input name="retract_in" displayname="classicwinch.retract_in" />
+      <input name="extend_in" displayname="classicwinch.extend_in" />
+      <input name="stop_in" displayname="classicwinch.stop_in" />
+      <input name="release_in" displayname="classicwinch.release_in" />
+      <output name="mode_out" displayname="classicwinch.mode_out" />
+      <output name="length_out" displayname="classicwinch.length_out" />
+      <output name="tension_out" displayname="classicwinch.tension_out" />
+      <output name="speed_out" displayname="classicwinch.speed_out" />
+      <output name="brake_out" displayname="classicwinch.brake_out" />
+      <output name="load_out" displayname="classicwinch.load_out" />
+      <output name="connected_out" displayname="classicwinch.connected_out" />
+      <output name="alarm_out" displayname="classicwinch.alarm_out" />
+    </ConnectionPanel>
+    <ClassicWinch powerconsumption="8" minvoltage="0.8" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.35,0.42" minsize="440,326" maxsize="620,484" anchor="Center" relativeoffset="0,-0.09" style="ItemUI" />
+      <sound file="%ModDir%/Content/Diving/drum.ogg" type="OnUse" range="520" loop="true" volume="0.4" />
+      <sound file="%ModDir%/Content/Diving/brake.ogg" type="OnSecondaryUse" range="520" loop="false" volume="0.4" />
+      <sound file="%ModDir%/Content/Diving/clutch.ogg" type="OnFailure" range="520" loop="false" volume="0.4" />
+    </ClassicWinch>
+  </Item>
+  <Item name="" identifier="classicindustrialwinch" category="Diving,Equipment" tags="mediumitem,classicengineering,classicwinch" scale="0.68" health="220" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Winches.png" sourcerect="400,134,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Winches.png" sourcerect="0,130,188,128" origin="0.5,0.5" depth="0.68" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Winches.png" sourcerect="192,130,188,128" origin="0.5,0.5" depth="0.68" maxcondition="48" fadein="true" />
+    <Price baseprice="1460">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="2" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="51">
+      <RequiredSkill identifier="electrical" level="55" />
+      <RequiredItem identifier="steel" amount="4" />
+      <RequiredItem identifier="copper" amount="2" />
+      <RequiredItem identifier="rubber" amount="1" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="titanium" amount="2" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="182" height="122" density="20" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="520,410" maxsize="640,510" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="service_in" displayname="classicwinch.service_in" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="set_mode" displayname="classicwinch.set_mode" />
+      <input name="set_length" displayname="classicwinch.set_length" />
+      <input name="set_tension" displayname="classicwinch.set_tension" />
+      <input name="retract_in" displayname="classicwinch.retract_in" />
+      <input name="extend_in" displayname="classicwinch.extend_in" />
+      <input name="stop_in" displayname="classicwinch.stop_in" />
+      <input name="release_in" displayname="classicwinch.release_in" />
+      <output name="mode_out" displayname="classicwinch.mode_out" />
+      <output name="length_out" displayname="classicwinch.length_out" />
+      <output name="tension_out" displayname="classicwinch.tension_out" />
+      <output name="speed_out" displayname="classicwinch.speed_out" />
+      <output name="brake_out" displayname="classicwinch.brake_out" />
+      <output name="load_out" displayname="classicwinch.load_out" />
+      <output name="connected_out" displayname="classicwinch.connected_out" />
+      <output name="alarm_out" displayname="classicwinch.alarm_out" />
+    </ConnectionPanel>
+    <ClassicWinch powerconsumption="18" minvoltage="0.8" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.35,0.42" minsize="440,326" maxsize="620,484" anchor="Center" relativeoffset="0,-0.09" style="ItemUI" />
+      <sound file="%ModDir%/Content/Diving/drum.ogg" type="OnUse" range="520" loop="true" volume="0.4" />
+      <sound file="%ModDir%/Content/Diving/brake.ogg" type="OnSecondaryUse" range="520" loop="false" volume="0.4" />
+      <sound file="%ModDir%/Content/Diving/clutch.ogg" type="OnFailure" range="520" loop="false" volume="0.4" />
+    </ClassicWinch>
+  </Item>
+</Items>

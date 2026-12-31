@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <!-- Restored Barotrauma Legacy (2017-2018) deleted medical compounds (unique identifiers, non-conflicting with vanilla/Neurotrauma) -->
+
+  <!-- 1. Corrigodone (Legacy trauma compound: Stabilozine + Chloral Hydrate) -->
+  <Item name="" identifier="legacy_corrigodone" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,legacy_injectable" description="" useinhealthinterface="true" scale="0.7" impactsoundtag="impact_metal_light" spritecolor="204,26,26,255" inventoryiconcolor="204,26,26,255">
+    <PreferredContainer primary="medcab" secondary="medcontainer" />
+    <PreferredContainer secondary="outpostmedcab,wreckmedcab" amount="1" spawnprobability="0.25" />
+    <Price baseprice="110" minavailable="4">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" />
+      <Price storeidentifier="merchantresearch" multiplier="0.95" />
+      <Price storeidentifier="merchantmedical" multiplier="0.85" />
+    </Price>
+    <SuitableTreatment type="damage" suitability="48" />
+    <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
+      <RequiredSkill identifier="medical" level="25" />
+      <RequiredItem identifier="stabilozine" />
+      <RequiredItem identifier="chloralhydrate" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="stabilozine" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" depth="0.6" origin="0.5,0.5" />
+    <Body width="10" height="20" density="20" />
+    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+      <RequiredSkill identifier="medical" level="35" />
+      <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="10">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" selectionmode="All" />
+        <ReduceAffliction type="damage" amount="3.5" />
+        <ReduceAffliction type="burn" amount="0.5" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="10">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" selectionmode="All" />
+        <ReduceAffliction type="damage" amount="1.8" />
+        <Affliction identifier="nausea" amount="1.5" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </MeleeWeapon>
+  </Item>
+
+  <!-- 2. Erythrozine (Legacy oxygenation compound: Stabilozine + Iron) -->
+  <Item name="" identifier="legacy_erythrozine" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,legacy_injectable" description="" useinhealthinterface="true" scale="0.7" impactsoundtag="impact_metal_light" spritecolor="128,136,245,255" inventoryiconcolor="128,136,245,255">
+    <PreferredContainer primary="medcab" secondary="medcontainer" />
+    <PreferredContainer secondary="outpostmedcab,wreckmedcab" amount="1" spawnprobability="0.25" />
+    <Price baseprice="90" minavailable="4">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" />
+      <Price storeidentifier="merchantresearch" multiplier="0.95" />
+      <Price storeidentifier="merchantmedical" multiplier="0.85" />
+    </Price>
+    <SuitableTreatment identifier="oxygenlow" suitability="55" />
+    <SuitableTreatment identifier="bloodloss" suitability="20" />
+    <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
+      <RequiredSkill identifier="medical" level="20" />
+      <RequiredItem identifier="stabilozine" />
+      <RequiredItem identifier="iron" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="stabilozine" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" depth="0.6" origin="0.5,0.5" />
+    <Body width="10" height="20" density="20" />
+    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+      <RequiredSkill identifier="medical" level="30" />
+      <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="10">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="oxygenlow" amount="6.0" />
+        <ReduceAffliction identifier="bloodloss" amount="1.5" />
+        <Affliction identifier="internaldamage" amount="0.3" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="10">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="oxygenlow" amount="3.0" />
+        <Affliction identifier="internaldamage" amount="0.8" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </MeleeWeapon>
+  </Item>
+
+  <!-- 3. Fibrinozine (Legacy hemostatic coagulant: Stabilozine + Phosphorus) -->
+  <Item name="" identifier="legacy_fibrinozine" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,legacy_injectable" description="" useinhealthinterface="true" scale="0.7" impactsoundtag="impact_metal_light" spritecolor="164,110,60,255" inventoryiconcolor="164,110,60,255">
+    <PreferredContainer primary="medcab" secondary="medcontainer" />
+    <PreferredContainer secondary="outpostmedcab,wreckmedcab" amount="1" spawnprobability="0.25" />
+    <Price baseprice="95" minavailable="4">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" />
+      <Price storeidentifier="merchantmedical" multiplier="0.85" />
+    </Price>
+    <SuitableTreatment identifier="bleeding" suitability="65" />
+    <Fabricate suitablefabricators="medicalfabricator" requiredtime="20">
+      <RequiredSkill identifier="medical" level="20" />
+      <RequiredItem identifier="stabilozine" />
+      <RequiredItem identifier="phosphorus" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="stabilozine" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" depth="0.6" origin="0.5,0.5" />
+    <Body width="10" height="20" density="20" />
+    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+      <RequiredSkill identifier="medical" level="25" />
+      <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="6">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="bleeding" amount="8.5" />
+        <ReduceAffliction type="damage" amount="1.0" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="6">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="bleeding" amount="4.0" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </MeleeWeapon>
+  </Item>
+
+  <!-- 4. Chloromydride (Legacy critical-care synaptic & cardiostimulant) -->
+  <Item name="" identifier="legacy_chloromydride" category="Medical" maxstacksize="32" maxstacksizecharacterinventory="8" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,legacy_injectable" description="" useinhealthinterface="true" scale="0.7" impactsoundtag="impact_metal_light" spritecolor="178,228,255,255" inventoryiconcolor="178,228,255,255">
+    <PreferredContainer primary="medcab" secondary="medcontainer" />
+    <Price baseprice="160" minavailable="3">
+      <Price storeidentifier="merchantresearch" multiplier="0.9" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmedical" multiplier="0.85" />
+    </Price>
+    <SuitableTreatment identifier="oxygenlow" suitability="45" />
+    <SuitableTreatment identifier="bleeding" suitability="35" />
+    <SuitableTreatment type="damage" suitability="35" />
+    <Fabricate suitablefabricators="medicalfabricator" requiredtime="25">
+      <RequiredSkill identifier="medical" level="40" />
+      <RequiredItem identifier="stabilozine" />
+      <RequiredItem identifier="legacy_erythrozine" />
+      <RequiredItem identifier="chloralhydrate" />
+    </Fabricate>
+    <Deconstruct time="15">
+      <Item identifier="stabilozine" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="15,15,8,17" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="15,15,8,17" depth="0.6" origin="0.5,0.5" />
+    <Body width="10" height="20" density="20" />
+    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+      <RequiredSkill identifier="medical" level="45" />
+      <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="25" stackable="false">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction type="damage" amount="1.6" />
+        <ReduceAffliction identifier="bleeding" amount="3.0" />
+        <ReduceAffliction identifier="oxygenlow" amount="4.5" />
+        <ReduceAffliction identifier="stun" amount="2.5" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="15" stackable="false">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="oxygenlow" amount="2.0" />
+        <Affliction identifier="nausea" amount="2.0" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </MeleeWeapon>
+  </Item>
+
+  <!-- 5. Auxiliorizine (Legacy top-tier Corrigodone-based regenerative stimulant) -->
+  <Item name="" identifier="legacy_auxiliorizine" category="Medical" maxstacksize="16" maxstacksizecharacterinventory="4" cargocontaineridentifier="mediccrate" Tags="smallitem,chem,medical,legacy_injectable" description="" useinhealthinterface="true" scale="0.7" impactsoundtag="impact_metal_light" spritecolor="245,232,68,255" inventoryiconcolor="245,232,68,255">
+    <PreferredContainer primary="medcab" secondary="medcontainer" />
+    <Price baseprice="260" minavailable="2">
+      <Price storeidentifier="merchantresearch" multiplier="0.9" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmedical" multiplier="0.9" />
+    </Price>
+    <SuitableTreatment type="damage" suitability="60" />
+    <SuitableTreatment identifier="oxygenlow" suitability="40" />
+    <SuitableTreatment identifier="bleeding" suitability="30" />
+    <Fabricate suitablefabricators="medicalfabricator" requiredtime="30">
+      <RequiredSkill identifier="medical" level="55" />
+      <RequiredItem identifier="legacy_corrigodone" />
+      <RequiredItem identifier="legacy_erythrozine" />
+      <RequiredItem identifier="flashpowder" />
+    </Fabricate>
+    <Deconstruct time="20">
+      <Item identifier="legacy_corrigodone" />
+    </Deconstruct>
+    <InventoryIcon texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="24,16,8,16" depth="0.6" origin="0.5,0.5" />
+    <Body width="10" height="20" density="20" />
+    <MeleeWeapon canBeCombined="true" removeOnCombined="true" slots="Any,RightHand,LeftHand" aimpos="40,5" handle1="0,0" holdangle="220" reload="1.0" msg="ItemMsgPickUpSelect" HitOnlyCharacters="true">
+      <RequiredSkill identifier="medical" level="55" />
+      <StatusEffect type="OnSuccess" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect type="OnFailure" target="This" Condition="-100.0" setvalue="true" />
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="45" stackable="false">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction type="damage" amount="1.2" />
+        <ReduceAffliction identifier="oxygenlow" amount="2.0" />
+        <ReduceAffliction identifier="bleeding" amount="1.2" />
+        <Affliction identifier="haste" amount="1.2" />
+        <Affliction identifier="strengthen" amount="1.0" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="20" stackable="false">
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction type="damage" amount="0.6" />
+        <Affliction identifier="nausea" amount="2.5" />
+      </StatusEffect>
+      <StatusEffect type="OnBroken" target="This">
+        <Remove />
+      </StatusEffect>
+    </MeleeWeapon>
+  </Item>
+  <Item identifier="legacy_medicalsyringe" category="Medical" tags="smallitem,medical,syringe" useinhealthinterface="true" maxstacksize="1" RequireAimToUse="true" cargocontaineridentifier="mediccrate">
+    <Price baseprice="50" minavailable="2">
+      <Price storeidentifier="merchantmedical" />
+    </Price>
+    <Fabricate suitablefabricators="medicalfabricator" requiredtime="5">
+      <RequiredItem identifier="plastic" />
+    </Fabricate>
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Medical/med.png" sourcerect="0,0,25,5" depth="0.6" />
+    <Body width="25" height="5" density="20" />
+    <MeleeWeapon slots="Any,RightHand,LeftHand" aimpos="5,0" handle1="-5,0" holdangle="10" reload="1.0" HitOnlyCharacters="true">
+      <RequiredSkill identifier="medical" level="35" />
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="10">
+        <RequiredItem items="legacy_corrigodone" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" selectionmode="All" />
+        <ReduceAffliction type="damage" amount="3.5" />
+        <ReduceAffliction type="burn" amount="0.5" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="10">
+        <RequiredItem items="legacy_corrigodone" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" selectionmode="All" />
+        <ReduceAffliction type="damage" amount="1.8" />
+        <Affliction identifier="nausea" amount="1.5" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="10">
+        <RequiredItem items="legacy_erythrozine" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="oxygenlow" amount="6.0" />
+        <ReduceAffliction identifier="bloodloss" amount="1.5" />
+        <Affliction identifier="internaldamage" amount="0.3" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="10">
+        <RequiredItem items="legacy_erythrozine" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="oxygenlow" amount="3.0" />
+        <Affliction identifier="internaldamage" amount="0.8" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="6">
+        <RequiredItem items="legacy_fibrinozine" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="bleeding" amount="8.5" />
+        <ReduceAffliction type="damage" amount="1.0" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="6">
+        <RequiredItem items="legacy_fibrinozine" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="bleeding" amount="4.0" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="25" stackable="false">
+        <RequiredItem items="legacy_chloromydride" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction type="damage" amount="1.6" />
+        <ReduceAffliction identifier="bleeding" amount="3.0" />
+        <ReduceAffliction identifier="oxygenlow" amount="4.5" />
+        <ReduceAffliction identifier="stun" amount="2.5" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="15" stackable="false">
+        <RequiredItem items="legacy_chloromydride" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction identifier="oxygenlow" amount="2.0" />
+        <Affliction identifier="nausea" amount="2.0" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnSuccess" target="UseTarget" duration="45" stackable="false">
+        <RequiredItem items="legacy_auxiliorizine" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction type="damage" amount="1.2" />
+        <ReduceAffliction identifier="oxygenlow" amount="2.0" />
+        <ReduceAffliction identifier="bleeding" amount="1.2" />
+        <Affliction identifier="haste" amount="1.2" />
+        <Affliction identifier="strengthen" amount="1.0" />
+      </StatusEffect>
+      <StatusEffect statuseffecttags="medical" type="OnFailure" target="UseTarget" duration="20" stackable="false">
+        <RequiredItem items="legacy_auxiliorizine" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Medical/syringe.ogg" range="500" />
+        <ReduceAffliction type="damage" amount="0.6" />
+        <Affliction identifier="nausea" amount="2.5" />
+      </StatusEffect>
+      <StatusEffect type="OnSuccess" target="Contained,UseTarget" Condition="0" setvalue="true" disabledeltatime="true">
+        <RequiredItem items="legacy_injectable" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+      </StatusEffect>
+      <StatusEffect type="OnFailure" target="Contained,UseTarget" Condition="0" setvalue="true" disabledeltatime="true">
+        <RequiredItem items="legacy_injectable" type="Contained" excludebroken="true" />
+        <Conditional entitytype="eq Character" />
+      </StatusEffect>
+    </MeleeWeapon>
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="true" drawinventory="true">
+      <Containable items="legacy_injectable" />
+    </ItemContainer>
+    <Projectile characterusable="false" launchimpulse="20" sticktocharacters="true" inheritstatuseffectsfrom="MeleeWeapon" inheritrequiredskillsfrom="MeleeWeapon" />
+  </Item>
+</Items>

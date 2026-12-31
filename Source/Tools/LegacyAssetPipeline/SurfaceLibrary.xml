@@ -1,0 +1,135 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MaterialTransfer revision="transfer-1">
+  <Donor id="steel" atlas="Map/testroom.png" rect="617,130,103,143" pitch="30" unit="1.3" label="Потёртый лист внутренней переборки" method="D" strength="0.78" micro="14" />
+  <Donor id="tube" atlas="Map/testroom.png" rect="209,352,223,45" pitch="33" unit="1.5" label="Сталь продольного профиля и шов" method="D" strength="0.78" micro="14" />
+  <Donor id="cast" atlas="Items/Reactor/reactor.png" rect="109,12,100,23" pitch="24" unit="1.85" label="Литой кожух оригинального реактора" method="D" strength="0.64" micro="14" />
+  <Donor id="paint" atlas="Map/testroom.png" rect="580,808,102,57" pitch="30" unit="1.14" label="Краска и сколы на кромке панели" method="D" strength="0.83" micro="14" />
+  <Donor id="enamel" atlas="Items/Containers/locker.png" rect="25,10,35,90" pitch="27" unit="1.25" label="Старая светлая эмаль шкафа" method="D" strength="0.7" micro="14" />
+  <Donor id="oxidized" atlas="Items/Weapons/railgunbase.png" rect="152,153,44,32" pitch="18" unit="1.45" label="Потемневший металл направляющей" method="C" strength="0.71" micro="14" />
+  <Donor id="patina" atlas="Items/Engine/engine.png" rect="119,4,14,100" pitch="18" unit="1.8" label="Бурая кромка рамы двигателя" method="C" strength="0.83" micro="10" />
+  <Donor id="rubber" atlas="Items/Pump/pump.png" rect="21,23,36,24" pitch="14" unit="0.85" label="Тёмная муфта насоса, аналог резины" method="D" strength="0.6" micro="14" />
+  <Donor id="polymer" atlas="Items/machines.png" rect="68,57,51,22" pitch="11" unit="0.62" label="Светлое покрытие панели, аналог полимера" method="D" strength="0.53" micro="10" />
+  <Donor id="flesh" atlas="Characters/Crawler/crawler.png" rect="7,42,27,42" pitch="14" unit="0.9" label="Складки и жилки корпуса Crawler" method="C" strength="0.78" micro="14" />
+  <Donor id="hide" atlas="Characters/Crawler/crawler.png" rect="61,20,25,26" pitch="13" unit="0.82" label="Тёмная кожа Crawler" method="C" strength="0.72" micro="14" />
+  <Donor id="ice" atlas="Map/iceWall.png" rect="114,39,170,102" pitch="40" unit="1.5" label="Сколотая поверхность ледяной стены" method="C" strength="0.81" micro="14" />
+  <Donor id="stone" atlas="Map/iceSurface.png" rect="240,580,256,256" pitch="38" unit="1.4" label="Мелкие грани поверхности льда" method="C" strength="0.84" micro="14" />
+  <Cell group="outpostreactor" rect="38,336,575,849" ratio="0.52">
+    <Region donor="cast" shape="polygon" points="95,60 164,34 190,35 200,12 233,1 334,1 368,17 386,36 422,37 468,64 478,147 89,147" unit="1.6" />
+    <Region donor="tube" shape="stroke" points="112,98 115,171 112,263 112,543 102,562 67,588 49,626" width="35" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="175,100 164,147 163,251 164,540 157,560 113,590 95,625" width="35" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="252,99 236,146 234,261 235,512 241,562" width="35" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="333,98 342,147 341,236 342,516 333,565" width="35" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="404,100 417,145 416,263 416,540 428,562 458,589 484,624" width="35" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="463,103 481,145 479,262 479,408 464,437" width="35" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="49,687 49,811" width="33" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="94,687 94,811" width="33" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="484,687 484,811" width="33" angle="90" unit="1.65" />
+    <Region donor="tube" shape="stroke" points="531,687 531,811" width="33" angle="90" unit="1.65" />
+    <Region donor="steel" shape="box" points="205,245,65,129" unit="1.38" />
+    <Region donor="steel" shape="box" points="311,357,62,126" unit="1.38" />
+    <Region donor="paint" shape="box" points="205,245,65,20" />
+    <Region donor="paint" shape="box" points="311,356,62,21" />
+    <Region donor="rubber" shape="stroke" points="482,453 465,475 439,479" width="13" angle="76" />
+    <Region donor="rubber" shape="stroke" points="72,429 73,457 82,474 95,478" width="13" angle="76" />
+    <Preserve shape="box" points="240,683,87,125" />
+    <Preserve shape="box" points="229,650,112,29" />
+  </Cell>
+  <Cell group="steelcabinetwrecked" rect="1022,1025,364,373" ratio="0.58">
+    <Region donor="enamel" shape="box" points="10,5,337,43" unit="1.8" gate="painted" />
+    <Region donor="patina" shape="box" points="10,5,337,43" gate="rust" unit="1.25" angle="88" />
+    <Region donor="enamel" shape="box" points="26,68,99,252" unit="1.8" gate="painted" />
+    <Region donor="patina" shape="box" points="26,68,99,252" gate="rust" unit="1.25" angle="88" />
+    <Region donor="enamel" shape="box" points="146,58,79,265" unit="1.8" gate="painted" />
+    <Region donor="patina" shape="box" points="146,58,79,265" gate="rust" unit="1.25" angle="88" />
+    <Region donor="enamel" shape="box" points="246,62,82,265" unit="1.8" gate="painted" />
+    <Region donor="patina" shape="box" points="246,62,82,265" gate="rust" unit="1.25" angle="88" />
+    <Region donor="enamel" shape="box" points="27,340,306,25" unit="1.8" gate="painted" />
+    <Region donor="patina" shape="box" points="27,340,306,25" gate="rust" unit="1.25" angle="88" />
+    <Region donor="oxidized" shape="box" points="127,10,13,310" angle="0" />
+    <Region donor="oxidized" shape="box" points="229,15,12,308" />
+    <Region donor="oxidized" shape="box" points="15,327,320,11" angle="90" />
+    <Preserve shape="box" points="58,278,57,41" />
+    <Preserve shape="box" points="256,280,56,40" />
+    <Preserve shape="ellipse" points="259,105,47,78" />
+    <Preserve shape="box" points="145,182,19,32" />
+  </Cell>
+  <Cell group="fabricator" rect="908,301,116,87" ratio="0.58">
+    <Region donor="cast" shape="box" points="0,0,116,87" unit=".72" />
+    <Region donor="oxidized" shape="polygon" points="4,36 69,12 103,18 98,30 21,51" unit=".9" />
+    <Preserve shape="ellipse" points="3,0,29,25" />
+    <Preserve shape="ellipse" points="47,32,31,29" />
+  </Cell>
+  <Cell group="fabricator" rect="825,395,114,83" ratio="0.55">
+    <Region donor="steel" shape="box" points="3,3,109,76" unit="1.1" />
+    <Region donor="paint" shape="box" points="4,65,104,11" unit=".7" />
+    <Preserve shape="box" points="65,44,43,29" />
+  </Cell>
+  <Cell group="fabricator" rect="944,395,74,74" ratio="0.66">
+    <Region donor="cast" shape="ellipse" points="2,2,70,70" unit=".75" />
+    <Region donor="oxidized" shape="ellipse" points="17,17,40,40" unit=".8" />
+    <Preserve shape="ellipse" points="33,33,8,8" />
+  </Cell>
+  <Cell group="fabricator" rect="805,537,54,54" ratio="0.66">
+    <Region donor="cast" shape="ellipse" points="2,2,50,50" unit=".75" />
+    <Region donor="oxidized" shape="ellipse" points="12,12,29,29" unit=".8" />
+    <Preserve shape="ellipse" points="23,23,8,8" />
+  </Cell>
+  <Cell group="rifle" rect="254,2,200,55" ratio="0.67">
+    <Region donor="rubber" shape="polygon" points="1,21 55,16 48,26 15,49 7,51" unit=".48" />
+    <Region donor="cast" shape="polygon" points="53,15 74,6 122,7 124,17 66,26 48,23" unit=".55" />
+    <Region donor="tube" shape="box" points="120,8,66,8" unit=".55" />
+    <Region donor="polymer" shape="polygon" points="22,22 43,19 37,26 25,33" unit=".5" />
+    <Preserve shape="box" points="29,17,17,4" />
+    <Preserve shape="box" points="71,2,48,5" />
+    <Preserve shape="box" points="183,5,16,14" />
+  </Cell>
+  <Cell group="balloondefaultragdoll0" rect="416,414,77,94" ratio="0.65">
+    <Region donor="flesh" shape="box" points="0,0,77,94" unit="1.05" />
+    <Region donor="hide" shape="polygon" points="60,16 69,25 74,35 70,64 62,79 53,82 56,70 45,50 49,39" unit=".72" />
+    <Preserve shape="ellipse" points="30,0,32,12" />
+    <Preserve shape="box" points="63,30,9,8" />
+  </Cell>
+  <Cell group="ridgetransition" rect="0,0,1024,1024" ratio="0.43">
+    <Region donor="ice" shape="box" points="0,0,1024,1024" gate="outcrop" unit="2.1" />
+    <Region donor="stone" shape="box" points="0,0,1024,1024" gate="crevice" unit="1.4" />
+  </Cell>
+  <Study group="fabricator" rect="0,624,336,400" ratio=".54">
+    <Region donor="cast" shape="polygon" points="8,53 22,27 47,10 76,2 173,2 192,8 219,22 245,52" unit="1.3" />
+    <Region donor="tube" shape="box" points="7,153,13,31" unit=".95" />
+    <Region donor="steel" shape="box" points="46,195,212,51" unit="1.27" />
+    <Region donor="enamel" shape="box" points="48,264,105,68" unit=".82" />
+    <Region donor="enamel" shape="box" points="166,265,105,68" unit=".82" />
+    <Region donor="rubber" shape="box" points="10,266,23,70" unit=".9" />
+    <Region donor="rubber" shape="box" points="298,264,23,71" unit=".9" />
+    <Region donor="cast" shape="box" points="282,195,43,51" unit=".8" />
+    <Region donor="paint" shape="box" points="4,346,322,9" unit="1.1" />
+    <Preserve shape="box" points="10,61,110,81" />
+    <Preserve shape="box" points="132,62,107,81" />
+    <Preserve shape="box" points="218,222,35,23" />
+    <Preserve shape="box" points="51,267,54,30" />
+    <Preserve shape="box" points="84,252,31,16" />
+    <Preserve shape="box" points="202,252,32,28" />
+    <Preserve shape="box" points="74,289,20,2" />
+    <Preserve shape="box" points="74,295,20,2" />
+    <Preserve shape="box" points="74,301,20,2" />
+    <Preserve shape="box" points="74,307,20,2" />
+    <Preserve shape="box" points="100,289,20,2" />
+    <Preserve shape="box" points="100,295,20,2" />
+    <Preserve shape="box" points="100,301,20,2" />
+    <Preserve shape="box" points="100,307,20,2" />
+    <Preserve shape="box" points="193,289,20,2" />
+    <Preserve shape="box" points="193,295,20,2" />
+    <Preserve shape="box" points="193,301,20,2" />
+    <Preserve shape="box" points="193,307,20,2" />
+    <Preserve shape="box" points="222,289,20,2" />
+    <Preserve shape="box" points="222,295,20,2" />
+    <Preserve shape="box" points="222,301,20,2" />
+    <Preserve shape="box" points="222,307,20,2" />
+  </Study>
+  <Donor id="cloth" atlas="Items/Jobgear/captainLegs.png" rect="32,2,18,29" pitch="14" unit="1.1" method="D" strength="0.57" micro="10" label="Ткань брюк капитана без канта и знаков различия" />
+  <Donor id="shell" atlas="Characters/Moloch/moloch.png" rect="100,130,150,200" pitch="14" unit="1.1" method="C" strength="0.84" micro="14" label="Крапчатый наружный панцирь Moloch" />
+  <Donor id="ruin" atlas="Map/ruins.png" rect="725,120,128,172" pitch="14" unit="1.1" method="C" strength="0.75" micro="14" label="Кладка руин без надписей" />
+  <Donor id="clean" atlas="Map/testroom.png" rect="617,130,103,143" pitch="14" unit="1.1" method="D" strength="0.69" micro="14" label="Ровная часть панели, аналог гладкой стали" />
+  <Donor id="industrial" atlas="Map/structures2.png" rect="56,20,56,48" pitch="14" unit="1.1" method="C" strength="0.76" micro="14" label="Непрозрачная часть стального профиля" />
+  <Donor id="glass" atlas="Items/Diving/DivingSuit.png" rect="62,10,14,10" pitch="14" unit="1.1" method="D" strength="0.34" micro="5" label="Тонированное смотровое стекло шлема, аналог стекла" />
+</MaterialTransfer>

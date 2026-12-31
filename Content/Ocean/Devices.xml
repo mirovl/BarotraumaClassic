@@ -1,0 +1,106 @@
+<Items>
+  <Item name="" identifier="classiccurrentmeter" category="Electrical" tags="mediumitem,classicengineering" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,504,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,504,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,504,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="165">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="18">
+      <RequiredSkill identifier="electrical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="velocity_x" displayname="classicocean.velocity_x" />
+      <output name="velocity_y" displayname="classicocean.velocity_y" />
+      <output name="speed_out" displayname="classicocean.speed_out" />
+      <output name="direction_out" displayname="classicocean.direction_out" />
+    </ConnectionPanel>
+    <ClassicCurrentMeter powerconsumption="5" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicCurrentMeter>
+  </Item>
+  <Item name="" identifier="classicinclinometer" category="Electrical" tags="mediumitem,classicengineering" scale="0.70" cargocontaineridentifier="metalcrate" health="90" impactSoundTag="impact_metal_light" isshootable="true" pickdistance="165">
+    <InventoryIcon texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="192,504,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="0,504,58,46" origin="0.5,0.5" depth="0.70" />
+    <BrokenSprite texture="%ModDir%/Content/Atmospherics/Atmospherics.png" sourcerect="96,504,58,46" origin="0.5,0.5" depth="0.70" maxcondition="45" fadein="true" />
+    <Price baseprice="185">
+      <Price storeidentifier="merchantoutpost" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" />
+      <Price storeidentifier="merchantmilitary" />
+      <Price storeidentifier="merchantmine" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="18">
+      <RequiredSkill identifier="electrical" level="25" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="fpgacircuit" amount="1" />
+    </Fabricate>
+    <Deconstruct time="12">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="52" height="40" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <output name="angle_out" displayname="classicdynamics.angle_out" />
+      <output name="angular_velocity" displayname="classicdynamics.angular_velocity" />
+      <output name="acceleration_x" displayname="classicdynamics.acceleration_x" />
+      <output name="acceleration_y" displayname="classicdynamics.acceleration_y" />
+    </ConnectionPanel>
+    <ClassicInclinometer powerconsumption="5" minvoltage="0.5" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.24,0.17" minsize="230,108" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicInclinometer>
+  </Item>
+</Items>

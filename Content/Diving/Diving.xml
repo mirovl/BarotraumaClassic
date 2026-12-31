@@ -1,0 +1,225 @@
+<Items>
+  <Item name="" identifier="classicsafetytether" category="Diving,Equipment" tags="smallitem,classicdiving" scale="0.44" health="100" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light" requireaimtouse="true">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Diving.png" sourcerect="260,4,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="0,0,78,68" origin="0.5,0.5" depth="0.55" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="128,0,78,68" origin="0.5,0.5" depth="0.55" maxcondition="48" fadein="true" />
+    <Price baseprice="95">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="11">
+      <RequiredSkill identifier="mechanical" level="10" />
+      <RequiredItem identifier="rubber" amount="1" />
+      <RequiredItem identifier="steel" amount="1" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="7">
+      <RequiredItem identifier="classicsafetytether" mincondition="0" maxcondition="0.99" usecondition="false" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="rubber" />
+    </Deconstruct>
+    <Body width="72" height="62" density="9" />
+    <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimable="true" aimpos="47,0" holdpos="24,-13" handle1="-4,2" msg="ItemMsgPickUpSelect" />
+    <ClassicDivingGear />
+  </Item>
+  <Item name="" identifier="classicoxygenhose" category="Diving,Equipment" tags="smallitem,classicdiving" scale="0.46" health="100" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light" requireaimtouse="true">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Diving.png" sourcerect="260,100,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="0,96,78,68" origin="0.5,0.5" depth="0.55" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="128,96,78,68" origin="0.5,0.5" depth="0.55" maxcondition="48" fadein="true" />
+    <Price baseprice="185">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="15">
+      <RequiredSkill identifier="mechanical" level="25" />
+      <RequiredItem identifier="rubber" amount="1" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="7">
+      <RequiredItem identifier="classicoxygenhose" mincondition="0" maxcondition="0.99" usecondition="false" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="rubber" />
+    </Deconstruct>
+    <Body width="72" height="62" density="9" />
+    <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimable="true" aimpos="47,0" holdpos="24,-13" handle1="-4,2" msg="ItemMsgPickUpSelect" />
+    <ClassicDivingGear />
+  </Item>
+  <Item name="" identifier="classicutilityline" category="Diving,Equipment" tags="smallitem,classicdiving" scale="0.5" health="100" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light" requireaimtouse="true">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Diving.png" sourcerect="260,196,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="0,192,78,68" origin="0.5,0.5" depth="0.55" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="128,192,78,68" origin="0.5,0.5" depth="0.55" maxcondition="48" fadein="true" />
+    <Price baseprice="445">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="2" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="25">
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem identifier="rubber" amount="1" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="copper" amount="1" />
+      <RequiredItem identifier="titanium" amount="1" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="7">
+      <RequiredItem identifier="classicutilityline" mincondition="0" maxcondition="0.99" usecondition="false" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="rubber" />
+    </Deconstruct>
+    <Body width="72" height="62" density="9" />
+    <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimable="true" aimpos="47,0" holdpos="24,-13" handle1="-4,2" msg="ItemMsgPickUpSelect" />
+    <ClassicDivingGear />
+    <LightComponent ison="false" powerconsumption="0" lightcolor="166,201,187,115" range="280" canbeselected="false" />
+  </Item>
+  <Item name="" identifier="classicdiveanchor" category="Diving,Equipment" tags="smallitem,classicengineering" scale="0.54" health="135" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Diving.png" sourcerect="260,292,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="0,288,56,54" origin="0.5,0.5" depth="0.68" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="128,288,56,54" origin="0.5,0.5" depth="0.68" maxcondition="48" fadein="true" />
+    <Price baseprice="110">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="12">
+      <RequiredSkill identifier="mechanical" level="15" />
+      <RequiredItem identifier="steel" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Body width="50" height="48" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="Any,RightHand,LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="0,0" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.12,0.12" anchor="Center" relativeoffset="0.17,0" style="ItemUI" />
+      <Containable items="classicsafetytether" />
+    </ItemContainer>
+    <ClassicDivingGear />
+  </Item>
+  <Item name="" identifier="classicdivereel" category="Diving,Equipment" tags="smallitem,classicdiving" scale="0.46" health="100" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light" requireaimtouse="true">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Diving.png" sourcerect="260,388,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="0,384,78,68" origin="0.5,0.5" depth="0.55" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="128,384,78,68" origin="0.5,0.5" depth="0.55" maxcondition="48" fadein="true" />
+    <Price baseprice="210">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="5" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="5" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="16">
+      <RequiredSkill identifier="mechanical" level="20" />
+      <RequiredItem identifier="steel" amount="1" />
+      <RequiredItem identifier="plastic" amount="1" />
+      <RequiredItem identifier="aluminium" amount="1" />
+    </Fabricate>
+    <Fabricate suitablefabricators="fabricator" requiredtime="7">
+      <RequiredItem identifier="classicdivereel" mincondition="0" maxcondition="0.99" usecondition="false" />
+      <RequiredItem identifier="rubber" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="steel" />
+    </Deconstruct>
+    <Body width="72" height="62" density="9" />
+    <Holdable slots="Any,RightHand,LeftHand" controlpose="true" aimable="true" aimpos="47,0" holdpos="24,-13" handle1="-4,2" msg="ItemMsgPickUpSelect" />
+    <ClassicDivingGear />
+  </Item>
+  <Item name="" identifier="classicdivestation" category="Diving,Equipment" tags="mediumitem,classicengineering,classicairdevice" scale="0.72" health="135" cargocontaineridentifier="metalcrate" pickdistance="170" maxstacksize="1" impactSoundTag="impact_metal_light">
+    <InventoryIcon texture="%ModDir%/Content/Diving/Diving.png" sourcerect="260,484,56,56" origin="0.5,0.5" />
+    <Sprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="0,480,124,86" origin="0.5,0.5" depth="0.68" />
+    <BrokenSprite texture="%ModDir%/Content/Diving/Diving.png" sourcerect="128,480,124,86" origin="0.5,0.5" depth="0.68" maxcondition="48" fadein="true" />
+    <Price baseprice="740">
+      <Price storeidentifier="merchantoutpost" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantcity" multiplier="0.9" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantresearch" multiplier="1.25" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmilitary" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantmine" minavailable="1" maxavailable="2" />
+      <Price storeidentifier="merchantengineering" multiplier="0.9" minavailable="1" maxavailable="2" />
+    </Price>
+    <Fabricate suitablefabricators="fabricator" requiredtime="37">
+      <RequiredSkill identifier="electrical" level="45" />
+      <RequiredItem identifier="steel" amount="2" />
+      <RequiredItem identifier="copper" amount="2" />
+      <RequiredItem identifier="titanium" amount="1" />
+      <RequiredItem identifier="rubber" amount="1" />
+      <RequiredItem identifier="plastic" amount="1" />
+    </Fabricate>
+    <Deconstruct time="6">
+      <Item identifier="copper" />
+    </Deconstruct>
+    <Body width="118" height="80" density="16" />
+    <ClassicMount selectkey="Select" pickkey="Use" slots="RightHand+LeftHand" msg="ItemMsgDetachWrench" MsgWhenDropped="ItemMsgPickupSelect" PickingTime="5.0" aimpos="65,-10" handle1="-15,-4" attachable="true" AllowInGameSpriteDepthEditing="true" aimable="true" attachedbydefault="false" allowattachinsidedoors="false" disallowattachingovertags="door,ladder,dockingport,classicengineering" allowattachinginotherteamssubs="false" handle2="15,-4">
+      <RequiredItem items="wrench,deattachtool" excludeditems="multitool" type="Equipped" />
+    </ClassicMount>
+    <Repairable selectkey="Action" header="electricalrepairsheader" deteriorationspeed="0.025" mindeteriorationdelay="180" maxdeteriorationdelay="720" mindeteriorationcondition="0" RepairThreshold="80" fixDurationHighSkill="5" fixDurationLowSkill="25" msg="ItemMsgRepairScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.16" minsize="400,180" maxsize="480,280" anchor="Center" relativeoffset="0.0,0.27" style="ItemUI" />
+      <RequiredSkill identifier="electrical" level="40" />
+      <RequiredItem items="screwdriver" type="equipped" />
+      <ParticleEmitter particle="damagebubbles" particlespersecond="2" scalemin="0.5" scalemax="1.5" anglemax="360" velocitymin="-10" velocitymax="10" mincondition="0.0" maxcondition="50.0" />
+      <ParticleEmitter particle="spark" particlespersecond="5" anglemax="360" distancemax="20" velocitymin="100" velocitymax="500" scalemin="0.5" scalemax="1" mincondition="0.0" maxcondition="15.0" />
+      <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" mincondition="0.0" maxcondition="50.0" />
+      <StatusEffect type="OnFailure" target="Character" targetlimbs="LeftHand,RightHand" AllowWhenBroken="true">
+        <Sound file="Content/Sounds/Damage/Electrocution1.ogg" range="1000" />
+        <Explosion range="100.0" force="1.0" flames="false" shockwave="false" sparks="true" underwaterbubble="false" />
+        <Affliction identifier="stun" strength="4" />
+        <Affliction identifier="burn" strength="5" />
+      </StatusEffect>
+    </Repairable>
+    <ItemContainer capacity="1" maxstacksize="1" canbeselected="true" hideitems="true" msg="ItemMsgInteractSelect">
+      <GuiFrame relativesize="0.12,0.12" anchor="Center" relativeoffset="0.17,0" style="ItemUI" />
+      <Containable items="oxygentank" />
+    </ItemContainer>
+    <ConnectionPanel selectkey="Action" canbeselected="true" msg="ItemMsgRewireScrewdriver" hudpriority="10">
+      <GuiFrame relativesize="0.2,0.32" minsize="400,350" maxsize="480,420" anchor="Center" style="ConnectionPanel" />
+      <RequiredItem identifier="screwdriver" type="Equipped" />
+      <input name="power_in" displayname="connection.powerin" />
+      <input name="pipe_in" displayname="classicair.pipe_in" maxwires="1" maxplayerconnectablewires="1" />
+      <input name="set_state" displayname="classicair.set_state" />
+      <output name="divers_out" displayname="classicdive.divers_out" />
+      <output name="supply_out" displayname="classicdive.supply_out" />
+      <output name="oxygen_out" displayname="classicdive.oxygen_out" />
+      <output name="load_out" displayname="classicdive.load_out" />
+      <output name="tension_out" displayname="classicdive.tension_out" />
+      <output name="alarm_out" displayname="classicdive.alarm_out" />
+      <output name="service_out" displayname="classicwinch.service_out" maxwires="2" maxplayerconnectablewires="2" />
+    </ConnectionPanel>
+    <ClassicAirDevice powerconsumption="90" minvoltage="0.8" canbeselected="true" msg="ItemMsgInteractSelect" hudpriority="1">
+      <GuiFrame relativesize="0.27,0.20" minsize="320,134" anchor="Center" relativeoffset="0,-0.21" style="ItemUI" />
+    </ClassicAirDevice>
+  </Item>
+</Items>

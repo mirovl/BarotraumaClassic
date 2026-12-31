@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Missions>
+  <!-- Bounties and investigation contracts use the campaign mission board. -->
+  <MonsterMission
+    identifier="legacy_killcoelanth"
+    tags="killmonster,killmonster_set2"
+    type="Monster"
+    difficulty="2"
+    commonness="35"
+    reward="2200"
+    maxsonarmarkerdistance="10000">
+    <LocationType from="Any" to="Any" />
+    <monster character="LegacyCoelanth" min="1" max="2" />
+    <Reputation identifier="location" amount="2" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,768,256,256" color="135,178,210" />
+    <message header="missionheader0.legacy_killcoelanth" text="missionmessage0.legacy_killcoelanth" />
+  </MonsterMission>
+
+  <MonsterMission
+    identifier="legacy_killcarrier"
+    tags="killmonster,killmonster_set3"
+    type="Monster"
+    difficulty="3"
+    commonness="25"
+    reward="3200"
+    maxsonarmarkerdistance="10000">
+    <LocationType from="Any" to="Any" />
+    <monster character="LegacyCarrier" min="1" max="1" />
+    <Reputation identifier="location" amount="3" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,768,256,256" color="165,120,120" />
+    <message header="missionheader0.legacy_killcarrier" text="missionmessage0.legacy_killcarrier" />
+  </MonsterMission>
+
+  <MonsterMission
+    identifier="legacy_killmantis"
+    tags="killmonster,killmonster_set1"
+    type="Monster"
+    difficulty="1"
+    commonness="35"
+    reward="1800"
+    maxsonarmarkerdistance="10000">
+    <LocationType from="Any" to="Any" />
+    <monster character="LegacyMantisClassic" min="1" max="3" />
+    <Reputation identifier="location" amount="2" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,768,256,256" color="215,155,75" />
+    <message header="missionheader0.legacy_killmantis" text="missionmessage0.legacy_killmantis" />
+  </MonsterMission>
+  <MonsterMission identifier="legacy_infrasonicsignal" tags="salvage" type="Monster" difficulty="3" commonness="5" reward="1000" maxsonarmarkerdistance="10000" failIfMonstersNotKilled="true" displaytargethudicons="false" sonaricon="artifact">
+    <LocationType from="Any" to="Any" />
+    <monster character="Moloch" min="1" max="1" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="90,148,200" />
+  </MonsterMission>
+  <MonsterMission identifier="legacy_missingfreighter" tags="salvage" type="Monster" difficulty="3" commonness="10" reward="1000" maxsonarmarkerdistance="10000" failIfMonstersNotKilled="true" displaytargethudicons="false" sonaricon="default">
+    <LocationType from="Any" to="Any" />
+    <monster character="LegacyCarrier" min="1" max="1" />
+    <Icon texture="Content/UI/MissionIcons2.png" sourcerect="512,0,256,256" color="90,148,200" />
+  </MonsterMission>
+</Missions>

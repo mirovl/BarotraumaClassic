@@ -1,0 +1,651 @@
+<infotexts language="English" nowhitespace="false" translatedname="English">
+  <legacyrestoration.packagetitle>Barotrauma Classic</legacyrestoration.packagetitle>
+  <legacyrestoration.setting.legacy_menu>Legacy Menu</legacyrestoration.setting.legacy_menu>
+  <legacyrestoration.setting.legacy_menu.tooltip>Restores the animated Barotrauma Legacy underwater main menu with the swimming mudraptor, water distortion shader, and emerging Legacy logo. Also uses the original Legacy window icon on supported systems.</legacyrestoration.setting.legacy_menu.tooltip>
+  <legacyrestoration.setting.legacy_sprites>Legacy Sprites</legacyrestoration.setting.legacy_sprites>
+  <legacyrestoration.setting.legacy_sprites.tooltip>Restores Legacy character, creature, clothing, weapon, tool, item, and turret sprites adapted for modern Barotrauma.</legacyrestoration.setting.legacy_sprites.tooltip>
+  <legacyrestoration.setting.legacy_environment>Legacy Environment</legacyrestoration.setting.legacy_environment>
+  <legacyrestoration.setting.legacy_environment.tooltip>Restores Legacy submarine interiors, walls, doors, structures, ruins, level backgrounds, ice walls, and floating dust.</legacyrestoration.setting.legacy_environment.tooltip>
+  <legacyrestoration.setting.legacy_ui>Legacy UI</legacyrestoration.setting.legacy_ui>
+  <legacyrestoration.setting.legacy_ui.tooltip>Restores Legacy cold industrial steel-blue UI styling, UI_Atlas frames, buttons, Exo2 fonts, cursor, and device panels.</legacyrestoration.setting.legacy_ui.tooltip>
+  <legacyrestoration.setting.legacy_hud>Legacy HUD</legacyrestoration.setting.legacy_hud>
+  <legacyrestoration.setting.legacy_hud.tooltip>Restores Legacy health/oxygen/bleeding/pressure HUD, hypoxia static noise, damage overlay, and industrial inventory styling.</legacyrestoration.setting.legacy_hud.tooltip>
+  <legacyrestoration.setting.legacy_campaign_map>Legacy Campaign Map</legacyrestoration.setting.legacy_campaign_map>
+  <legacyrestoration.setting.legacy_campaign_map.tooltip>Restores Legacy Europa ice surface, red fracture connections, orange/green/white location markers, and framed map labels.</legacyrestoration.setting.legacy_campaign_map.tooltip>
+  <legacyrestoration.setting.legacy_music>Legacy Music</legacyrestoration.setting.legacy_music>
+  <legacyrestoration.setting.legacy_music.tooltip>Restores the original Legacy soundtrack and stark single-track Legacy music selection logic (reactor off, flood, monsters, depth, ruins).</legacyrestoration.setting.legacy_music.tooltip>
+  <legacyrestoration.setting.legacy_sounds>Legacy Sounds</legacyrestoration.setting.legacy_sounds>
+  <legacyrestoration.setting.legacy_sounds.tooltip>Restores Legacy startup drone, water ambience, distant pods, glacial creaks, footsteps, damage, weapon, item, creature, and UI audio. UI, damage and ambience sounds switch immediately; item, machine and character sounds switch from the next round.</legacyrestoration.setting.legacy_sounds.tooltip>
+  <legacyrestoration.setting.legacy_lighting>Legacy Lighting</legacyrestoration.setting.legacy_lighting>
+  <legacyrestoration.setting.legacy_lighting.tooltip>Restores Legacy cold dark ambient lighting, room-to-room hull light flood-fill, darker unlit compartments, and Legacy player halo.</legacyrestoration.setting.legacy_lighting.tooltip>
+  <legacyrestoration.setting.legacy_rendering>Legacy Rendering</legacyrestoration.setting.legacy_rendering>
+  <legacyrestoration.setting.legacy_rendering.tooltip>Restores Legacy crisp line-of-sight, cold steel-blue water refraction, Legacy camera zoom, and disables modern chromatic aberration/film grain.</legacyrestoration.setting.legacy_rendering.tooltip>
+  <legacyrestoration.setting.legacy_animations>Legacy Animations [Server]</legacyrestoration.setting.legacy_animations>
+  <legacyrestoration.setting.legacy_animations.tooltip>Replaces modern human standing, walking, running, crouching, swimming, climbing, and HandIK algorithms with the ported Barotrauma Legacy animation engine on both client and server.</legacyrestoration.setting.legacy_animations.tooltip>
+  <legacyrestoration.setting.legacy_turret_mechanics>Legacy Turret Mechanics [Server]</legacyrestoration.setting.legacy_turret_mechanics>
+  <legacyrestoration.setting.legacy_turret_mechanics.tooltip>Restores Legacy hold-RMB periscope turret control, direct proportional turret rotation (no spring wobble/bounce), and Legacy top-center charge/ammo HUD with single-cursor crosshair. Synced in multiplayer.</legacyrestoration.setting.legacy_turret_mechanics.tooltip>
+  <legacyrestoration.setting.legacy_gameplay>Legacy Gameplay [Server]</legacyrestoration.setting.legacy_gameplay>
+  <legacyrestoration.setting.legacy_gameplay.tooltip>Restores selected Legacy gameplay feel refinements (periscope responsiveness, camera feel, reactor/hull responsiveness) synchronized in multiplayer.</legacyrestoration.setting.legacy_gameplay.tooltip>
+  <legacyrestoration.setting.legacy_submarines>Legacy Submarines [Server]</legacyrestoration.setting.legacy_submarines>
+  <legacyrestoration.setting.legacy_submarines.tooltip>Adds the migrated original 2017-2018 Barotrauma Legacy submarines (Vellamo, Aegir Mark III, Nehalennia, The Blind Carp, The Nibbler) to the selectable and purchasable fleet without removing modern submarines.</legacyrestoration.setting.legacy_submarines.tooltip>
+  <legacyrestoration.setting.legacy_campaign_generation>Classic Campaign Map</legacyrestoration.setting.legacy_campaign_generation>
+  <legacyrestoration.setting.legacy_campaign_generation.tooltip>Use regional routes for new single-player campaigns. Set world size in the new campaign settings. Existing maps are retained.</legacyrestoration.setting.legacy_campaign_generation.tooltip>
+  <legacyrestoration.setting.legacy_styled_modern_content>Legacy Styled Modern Content</legacyrestoration.setting.legacy_styled_modern_content>
+  <legacyrestoration.setting.legacy_styled_modern_content.tooltip>Applies Legacy cold steel-blue desaturated tonal and contrast styling to modern-only items, structures, and creatures for visual cohesion.</legacyrestoration.setting.legacy_styled_modern_content.tooltip>
+  <legacyrestoration.setting.legacy_outpost_menu>Legacy Outpost Menu</legacyrestoration.setting.legacy_outpost_menu>
+  <legacyrestoration.setting.legacy_outpost_menu.tooltip>Provides a Legacy-styled unified outpost hub (Stores, Crew Hiring, Missions, Upgrades &amp; Repairs, Submarines, Medical Clinic, Route Map) connected directly to modern game systems while keeping physical outposts fully explorable.</legacyrestoration.setting.legacy_outpost_menu.tooltip>
+  <legacyrestoration.setting.legacy_navigation>Legacy Navigation Terminal</legacyrestoration.setting.legacy_navigation>
+  <legacyrestoration.setting.legacy_navigation.tooltip>Restores the original Barotrauma Legacy Navigation Terminal layout with compact top-left autopilot checkboxes, green velocity/depth readouts, direct steering vector reticle, and integrated modern docking/sonar controls.</legacyrestoration.setting.legacy_navigation.tooltip>
+  <legacyrestoration.setting.legacy_autopilot>Legacy Piloting &amp; Autopilot [Server]</legacyrestoration.setting.legacy_autopilot>
+  <legacyrestoration.setting.legacy_autopilot.tooltip>Restores immediate Legacy manual steering responsiveness, full-speed autopilot routing, tighter position holding, and wall avoidance while preserving modern engines, ballast, docking, and wiring. Synced in multiplayer.</legacyrestoration.setting.legacy_autopilot.tooltip>
+  <legacyrestoration.setting.legacy_sonar>Legacy Sonar</legacyrestoration.setting.legacy_sonar>
+  <legacyrestoration.setting.legacy_sonar.tooltip>Restores authentic Barotrauma Legacy sonar optics (pingCircle, radarOverlay, radarBlip), classic phosphor echo persistence, crisp submarine wireframe, and radarPing audio across navigation terminals, sonar monitors, and handheld sonars. The ping sound switches from the next round; visuals switch immediately.</legacyrestoration.setting.legacy_sonar.tooltip>
+  <legacyrestoration.setting.legacy_reactor_ui>Legacy Reactor UI</legacyrestoration.setting.legacy_reactor_ui>
+  <legacyrestoration.setting.legacy_reactor_ui.tooltip>Restores the original Barotrauma Legacy Reactor control panel with combined Red/Yellow Output &amp; Load oscilloscope graph, Orange Fission and LightBlue Cooling graphs, and +/- controls alongside fuel rod slots.</legacyrestoration.setting.legacy_reactor_ui.tooltip>
+  <legacyrestoration.setting.legacy_reactor_mechanics>Legacy Reactor Mechanics [Server]</legacyrestoration.setting.legacy_reactor_mechanics>
+  <legacyrestoration.setting.legacy_reactor_mechanics.tooltip>Restores proportional Legacy reactor thermal dynamics, predictive AutoTemp stabilization, and sharper overheat/meltdown cadence while keeping modern electrical grids, fuel rods, and wiring fully compatible. Synced in multiplayer.</legacyrestoration.setting.legacy_reactor_mechanics.tooltip>
+  <legacyrestoration.outpost.openmenu>Outpost Menu</legacyrestoration.outpost.openmenu>
+  <legacyrestoration.outpost.explore>Explore Outpost</legacyrestoration.outpost.explore>
+  <legacyrestoration.outpost.tab.map>Map &amp; Missions</legacyrestoration.outpost.tab.map>
+  <legacyrestoration.outpost.tab.store>Store</legacyrestoration.outpost.tab.store>
+  <legacyrestoration.outpost.tab.crew>Crew</legacyrestoration.outpost.tab.crew>
+  <legacyrestoration.outpost.tab.upgrade>Upgrades &amp; Repair</legacyrestoration.outpost.tab.upgrade>
+  <legacyrestoration.outpost.tab.subs>Submarines</legacyrestoration.outpost.tab.subs>
+  <legacyrestoration.outpost.tab.medical>Medical</legacyrestoration.outpost.tab.medical>
+  <legacyrestoration.outpost.unavailable>Service unavailable at this outpost</legacyrestoration.outpost.unavailable>
+  <legacyrestoration.outpost.hostile>Unavailable (hostile faction reputation)</legacyrestoration.outpost.hostile>
+  <legacyrestoration.outpost.physicalnpcs>Station NPCs to meet: [count]</legacyrestoration.outpost.physicalnpcs>
+  <legacyrestoration.periscope.holdaimhint>Hold [[aim]] to operate turret  |  [[release] / A / D] Step away</legacyrestoration.periscope.holdaimhint>
+  <entityname.legacy_corrigodone>Corrigodone</entityname.legacy_corrigodone>
+  <entitydescription.legacy_corrigodone>Classic Europa Coalition trauma compound (Legacy formula). Rapidly treats physical injuries without opiate addiction.</entitydescription.legacy_corrigodone>
+  <entityname.legacy_erythrozine>Erythrozine</entityname.legacy_erythrozine>
+  <entitydescription.legacy_erythrozine>Classic Legacy oxygenation compound used to counter acute hypoxia and minor blood loss.</entitydescription.legacy_erythrozine>
+  <entityname.legacy_fibrinozine>Fibrinozine</entityname.legacy_fibrinozine>
+  <entitydescription.legacy_fibrinozine>Classic Legacy hemostatic coagulant that rapidly stops severe bleeding.</entitydescription.legacy_fibrinozine>
+  <entityname.legacy_chloromydride>Chloromydride</entityname.legacy_chloromydride>
+  <entitydescription.legacy_chloromydride>Classic Legacy synaptic and cardiostimulant administered to stabilize crew in critical condition.</entitydescription.legacy_chloromydride>
+  <entityname.legacy_auxiliorizine>Auxiliorizine</entityname.legacy_auxiliorizine>
+  <entitydescription.legacy_auxiliorizine>Potent Corrigodone-based regenerative stimulant from the early Europa expeditions.</entitydescription.legacy_auxiliorizine>
+  <entityname.legacy_ancientweapon>Ancient Weapon</entityname.legacy_ancientweapon>
+  <entitydescription.legacy_ancientweapon>Recovered Barotrauma Legacy alien plasma emitter. Projects a devastating continuous plasma stream with heavy recoil when fueled with welding fuel, oxygen, or oxygenite shards.</entitydescription.legacy_ancientweapon>
+  <entityname.legacy_sulphuriteshard>Sulphurite Shard</entityname.legacy_sulphuriteshard>
+  <entitydescription.legacy_sulphuriteshard>Volatile crimson crystalline shard from early Europa ruins. Shatters in an acidic blast on impact or deconstructs into concentrated sulphuric acid.</entitydescription.legacy_sulphuriteshard>
+  <character.legacycoelanth>Coelanth</character.legacycoelanth>
+  <character.legacycarrier>Carrier</character.legacycarrier>
+  <character.legacymantisclassic>Legacy Mantis</character.legacymantisclassic>
+  <missionname.legacy_killcoelanth>Coelanth Sighting</missionname.legacy_killcoelanth>
+  <missiondescription.legacy_killcoelanth>Long-range sonar between [location1] and [location2] has detected a deep-water Coelanth hunting along the route. Eliminate the creature for a bounty of [reward].</missiondescription.legacy_killcoelanth>
+  <missionsuccess.legacy_killcoelanth>The Coelanth has been eliminated.</missionsuccess.legacy_killcoelanth>
+  <missionfailure.legacy_killcoelanth>Failed to eliminate the Coelanth.</missionfailure.legacy_killcoelanth>
+  <missionheader0.legacy_killcoelanth>Target Terminated</missionheader0.legacy_killcoelanth>
+  <missionmessage0.legacy_killcoelanth>The Coelanth is dead. Navigate the submarine to the destination outpost to claim the reward.</missionmessage0.legacy_killcoelanth>
+  <missionsonarlabel.legacy_killcoelanth>Coelanth</missionsonarlabel.legacy_killcoelanth>
+  <missionname.legacy_killcarrier>Carrier Anomaly</missionname.legacy_killcarrier>
+  <missiondescription.legacy_killcarrier>An erratic biomechanical Carrier has been sighted near the passages between [location1] and [location2]. Destroy it before it threatens local convoys. Reward: [reward].</missiondescription.legacy_killcarrier>
+  <missionsuccess.legacy_killcarrier>The Carrier has been destroyed.</missionsuccess.legacy_killcarrier>
+  <missionfailure.legacy_killcarrier>Failed to destroy the Carrier.</missionfailure.legacy_killcarrier>
+  <missionheader0.legacy_killcarrier>Target Terminated</missionheader0.legacy_killcarrier>
+  <missionmessage0.legacy_killcarrier>The Carrier is destroyed. Reach the destination outpost to collect your reward.</missionmessage0.legacy_killcarrier>
+  <missionsonarlabel.legacy_killcarrier>Carrier</missionsonarlabel.legacy_killcarrier>
+  <missionname.legacy_killmantis>Mantis Swarm</missionname.legacy_killmantis>
+  <missiondescription.legacy_killmantis>Aggressive golden-carapace Mantis predators have been ambushing vessels between [location1] and [location2]. Eliminate the swarm for a bounty of [reward].</missiondescription.legacy_killmantis>
+  <missionsuccess.legacy_killmantis>The Legacy Mantis swarm has been eliminated.</missionsuccess.legacy_killmantis>
+  <missionfailure.legacy_killmantis>Failed to eliminate the Legacy Mantis swarm.</missionfailure.legacy_killmantis>
+  <missionheader0.legacy_killmantis>Swarm Eliminated</missionheader0.legacy_killmantis>
+  <missionmessage0.legacy_killmantis>The Legacy Mantises are dead. Navigate to the destination outpost to collect your reward.</missionmessage0.legacy_killmantis>
+  <missionsonarlabel.legacy_killmantis>Legacy Mantis</missionsonarlabel.legacy_killmantis>
+  <entityname.legacy_medicalsyringe>Medical syringe</entityname.legacy_medicalsyringe>
+  <missionname.legacy_infrasonicsignal>Salvaging an artifact</missionname.legacy_infrasonicsignal>
+  <missiondescription.legacy_infrasonicsignal>Researchers of [location1] have picked up an infrasonic signal highly similar to those emitted by alien artifacts previously discovered on Europa. Investigate the signal and retrieve the potential artifact.</missiondescription.legacy_infrasonicsignal>
+  <missionsonarlabel.legacy_infrasonicsignal>Infrasonic signal</missionsonarlabel.legacy_infrasonicsignal>
+  <missionsuccess.legacy_infrasonicsignal>It turns out the signal was emitted by a Moloch. The researchers of [location1] have agreed to pay you the reward nevertheless for getting rid of the Moloch.</missionsuccess.legacy_infrasonicsignal>
+  <missionheader0.legacy_infrasonicsignal>Salvaging an artifact</missionheader0.legacy_infrasonicsignal>
+  <missionmessage0.legacy_infrasonicsignal>It turns out the signal was emitted by a Moloch. The researchers of [location1] have agreed to pay you the reward nevertheless for getting rid of the Moloch.</missionmessage0.legacy_infrasonicsignal>
+  <missionname.legacy_missingfreighter>Salvaging a Derelict</missionname.legacy_missingfreighter>
+  <missiondescription.legacy_missingfreighter>A small cargo vessel went missing approximately two months ago when transporting xenomaterials from [location1] to [location2]. The vessel was presumed to be taken by the abyss, but now its emergency beacon seems to have been activated near [location2]. Find the vessel and recover the cargo.</missiondescription.legacy_missingfreighter>
+  <missionsonarlabel.legacy_missingfreighter>Emergency Signal</missionsonarlabel.legacy_missingfreighter>
+  <missionsuccess.legacy_missingfreighter>The researchers of [location2] are eager to know all the details of the encounter, but seem hesitant to answer any questions regarding the vessel. They do however offer you 1000 credits as "reimbursement for your troubles".</missionsuccess.legacy_missingfreighter>
+  <missionheader0.legacy_missingfreighter>Salvaging a Derelict</missionheader0.legacy_missingfreighter>
+  <missionmessage0.legacy_missingfreighter>The researchers of [location2] are eager to know all the details of the encounter, but seem hesitant to answer any questions regarding the vessel. They do however offer you 1000 credits as "reimbursement for your troubles".</missionmessage0.legacy_missingfreighter>
+  <legacyrestoration.shipdescription.vellamo>A medium-sized ship with a simple layout and long, non-compartmentalized hallways.</legacyrestoration.shipdescription.vellamo>
+  <legacyrestoration.shipdescription.aegirmarkiii>A bulky, old submarine that has been gradually modernized during the decades it has served the fleet.</legacyrestoration.shipdescription.aegirmarkiii>
+  <legacyrestoration.shipdescription.nehalennia>A fast and compact vessel with two front-mounted railguns.</legacyrestoration.shipdescription.nehalennia>
+  <legacyrestoration.shipdescription.theblindcarp>A small and fast transport vessel. Named after its peculiar shape and lack of windows.</legacyrestoration.shipdescription.theblindcarp>
+  <legacyrestoration.shipdescription.thenibbler>A small unarmed vessel mostly used for person transport.</legacyrestoration.shipdescription.thenibbler>
+  <entitydescription.legacy_medicalsyringe>Place a vial in the syringe. Use it by hand or load it into a syringe gun.</entitydescription.legacy_medicalsyringe>
+  <legacyrestoration.crew.all>All Crew</legacyrestoration.crew.all>
+  <legacyrestoration.crew.empty>No crew available</legacyrestoration.crew.empty>
+  <legacyrestoration.crew.idle>No active orders</legacyrestoration.crew.idle>
+  <legacyrestoration.crew.categoryempty>No orders in this category</legacyrestoration.crew.categoryempty>
+  <legacyrestoration.crew.select>Select at least one crew member</legacyrestoration.crew.select>
+  <legacyrestoration.crew.count>{0} crew</legacyrestoration.crew.count>
+  <legacyrestoration.crew.dismiss>Dismissed {0} ({1})</legacyrestoration.crew.dismiss>
+  <legacyrestoration.crew.promote>Priority #1: {0} ({1})</legacyrestoration.crew.promote>
+  <legacyrestoration.crew.dismisscount>Dismissed {0} active order(s)</legacyrestoration.crew.dismisscount>
+  <legacyrestoration.crew.nodismiss>No active orders to dismiss</legacyrestoration.crew.nodismiss>
+  <legacyrestoration.crew.choose>Click crew cards to select recipients, then choose an order.</legacyrestoration.crew.choose>
+  <legacyrestoration.crew.single>Selected: {0}  (Click more cards for multi-select)</legacyrestoration.crew.single>
+  <legacyrestoration.crew.multiple>Selected: {0} crew members</legacyrestoration.crew.multiple>
+  <legacyrestoration.reactor.output>OUTPUT: {0} kW</legacyrestoration.reactor.output>
+  <legacyrestoration.reactor.load>LOAD: {0} kW</legacyrestoration.reactor.load>
+  <legacyrestoration.reactor.on>POWER ON</legacyrestoration.reactor.on>
+  <legacyrestoration.reactor.off>POWER OFF</legacyrestoration.reactor.off>
+  <legacyrestoration.reactor.temp>TEMP: {0} C  ({1}%)</legacyrestoration.reactor.temp>
+  <legacyrestoration.reactor.lowtemp>LOW TEMP</legacyrestoration.reactor.lowtemp>
+  <legacyrestoration.reactor.hot>OVERHEAT</legacyrestoration.reactor.hot>
+  <legacyrestoration.reactor.melt>MELTDOWN</legacyrestoration.reactor.melt>
+  <legacyrestoration.reactor.scram>SCRAM</legacyrestoration.reactor.scram>
+  <legacyrestoration.reactor.lowout>LOW OUT</legacyrestoration.reactor.lowout>
+  <legacyrestoration.reactor.highout>HIGH OUT</legacyrestoration.reactor.highout>
+  <legacyrestoration.reactor.lowfuel>LOW FUEL</legacyrestoration.reactor.lowfuel>
+  <legacyrestoration.reactor.nofuel>NO FUEL</legacyrestoration.reactor.nofuel>
+  <legacyrestoration.reactor.fission>FISSION RATE: {0}%  (TGT {1}%)</legacyrestoration.reactor.fission>
+  <legacyrestoration.reactor.turbine>TURBINE / COOLING: {0}%  (TGT {1}%)</legacyrestoration.reactor.turbine>
+  <legacyrestoration.graph.output>OUT {0} kW</legacyrestoration.graph.output>
+  <legacyrestoration.graph.load>LOAD {0} kW</legacyrestoration.graph.load>
+  <legacyrestoration.graph.fission>FIS {0}%</legacyrestoration.graph.fission>
+  <legacyrestoration.graph.turbine>TURB {0}%</legacyrestoration.graph.turbine>
+  <legacyrestoration.nav.error>ERROR</legacyrestoration.nav.error>
+  <legacyrestoration.nav.auto>AUTOPILOT</legacyrestoration.nav.auto>
+  <legacyrestoration.nav.manual>MANUAL</legacyrestoration.nav.manual>
+  <legacyrestoration.nav.vx>VEL X: {0,5:0.0} {1}</legacyrestoration.nav.vx>
+  <legacyrestoration.nav.vy>VEL Y: {0,5:0.0} {1}</legacyrestoration.nav.vy>
+  <legacyrestoration.nav.depth>DEPTH: {0}</legacyrestoration.nav.depth>
+  <legacyrestoration.nav.mode>MODE: {0}</legacyrestoration.nav.mode>
+  <legacyrestoration.nav.sonar>SONAR</legacyrestoration.nav.sonar>
+  <legacyrestoration.nav.compartments>COMPARTMENTS (WATER / O2 / FIRE):</legacyrestoration.nav.compartments>
+  <legacyrestoration.nav.hull>Hull</legacyrestoration.nav.hull>
+  <legacyrestoration.nav.equipment>EQUIPMENT &amp; POWER CONDITION:</legacyrestoration.nav.equipment>
+  <legacyrestoration.nav.fire>FIRE({0})</legacyrestoration.nav.fire>
+  <legacyrestoration.settings.packages>{0} (+{1} mods)</legacyrestoration.settings.packages>
+  <legacyrestoration.compat.multiple>Multiple medical providers are active.</legacyrestoration.compat.multiple>
+  <legacyrestoration.compat.archived>Archived Lua Neurotrauma is unverified.</legacyrestoration.compat.archived>
+  <legacyrestoration.compat.ntversion>Unverified Neurotrauma CS version {0}.</legacyrestoration.compat.ntversion>
+  <legacyrestoration.compat.medicalsync>Medical content is not synchronized.</legacyrestoration.compat.medicalsync>
+  <legacyrestoration.compat.medical>Classic trauma, burns and hemostasis affect only internaldamage, burn and bleeding. Surgical conditions belong to Neurotrauma.</legacyrestoration.compat.medical>
+  <legacyrestoration.compat.withheld> Broad Classic trauma, burn and bleeding reductions are withheld.</legacyrestoration.compat.withheld>
+  <legacyrestoration.compat.health>Classic yields affliction icon visibility. The Classic frame and health bars coexist with the separate Neurotrauma surgery panel.</legacyrestoration.compat.health>
+  <legacyrestoration.compat.syringe>Classic vials and filled syringes retain native consumption, projectile and treatment delivery.</legacyrestoration.compat.syringe>
+  <legacyrestoration.compat.animation>Neurotrauma prone and wheelchair animations use its controller. Ordinary locomotion stays with Classic.</legacyrestoration.compat.animation>
+  <legacyrestoration.compat.competing>Competing adapters: </legacyrestoration.compat.competing>
+  <legacyrestoration.compat.package>Package {0} [{1}] {2}, multiplayer content={3}</legacyrestoration.compat.package>
+  <legacyrestoration.compat.adapters>Adapters: </legacyrestoration.compat.adapters>
+  <legacyrestoration.compat.none>none</legacyrestoration.compat.none>
+  <legacyrestoration.compat.lua>Neurotrauma CS declares LuaCs as a Workshop dependency. LuaCs package ID was not found. Check the external runtime.</legacyrestoration.compat.lua>
+  <legacyrestoration.compat.deversion>Inspected package version 2.0.286.</legacyrestoration.compat.deversion>
+  <legacyrestoration.compat.deunknown>Unverified package combination/version; conservative policy.</legacyrestoration.compat.deunknown>
+  <legacyrestoration.compat.topology> Dynamic Europa supplies map dimensions, gates, locations and progression.</legacyrestoration.compat.topology>
+  <legacyrestoration.compat.mapdisplay>Keep Classic frame and labels; preserve specialist map tiles, icons, routes, camera limits and indicators.</legacyrestoration.compat.mapdisplay>
+  <legacyrestoration.compat.outpost>Keep manual map access and Classic framing. Station services and scripted encounters use physical NPCs.</legacyrestoration.compat.outpost>
+  <legacyrestoration.compat.crawler>DE-Wastecrawler requires a Crawler rig compatible with its own skin. Native package priority selects the base.</legacyrestoration.compat.crawler>
+  <legacyrestoration.compat.missions>Classic contracts and their route predicates remain registered.</legacyrestoration.compat.missions>
+  <legacyrestoration.compat.demission>Dynamic Europa supplies abandonedoutposthumans.</legacyrestoration.compat.demission>
+  <legacyrestoration.compat.btversion>Inspected source package version 1.0.282.</legacyrestoration.compat.btversion>
+  <legacyrestoration.compat.btunknown>Unverified package combination/version; known overlap is withheld.</legacyrestoration.compat.btunknown>
+  <legacyrestoration.compat.species> Native file groups yield overlapping species and release dependent vanilla variants. Classic Husk and three unique species stay registered.</legacyrestoration.compat.species>
+  <legacyrestoration.compat.audio>Keep package-owned sounds even when their basenames match Classic redirects.</legacyrestoration.compat.audio>
+  <legacyrestoration.compat.encounters>Barotraumatic owns its event settings and encounters. Additive Classic species encounters and missions remain available.</legacyrestoration.compat.encounters>
+  <legacyrestoration.compat.btmission>Barotraumatic supplies abandonedoutposthumans.</legacyrestoration.compat.btmission>
+  <legacyrestoration.compat.controls>Barotraumatic and Neurotrauma CS both override invertcontrols. Native package priority selects the definition.</legacyrestoration.compat.controls>
+  <legacyrestoration.compat.groups>Different character files selected for Workshop {0}. Enable the matching Workshop package on client and server, then reconnect.</legacyrestoration.compat.groups>
+  <legacyrestoration.compat.condition>Missing condition {0}.</legacyrestoration.compat.condition>
+  <legacyrestoration.compat.provider>Unexpected {0} provider/type: {1}/{2}.</legacyrestoration.compat.provider>
+  <legacyrestoration.compat.network>Network character definitions: Conflict. </legacyrestoration.compat.network>
+  <legacyrestoration.compat.pinned>Gameplay policy pinned for the current round.</legacyrestoration.compat.pinned>
+  <legacyrestoration.compat.lobby>Using the active lobby/content configuration.</legacyrestoration.compat.lobby>
+  <legacyrestoration.compat.pending>Pending package change for the next round: </legacyrestoration.compat.pending>
+  <legacyrestoration.compat.nativefallback>MedicalReductions: Conflict. Native fallback: </legacyrestoration.compat.nativefallback>
+  <legacyrestoration.compat.owner>Species {0}: {1} ({2})</legacyrestoration.compat.owner>
+  <legacyrestoration.compat.unavailable>Species {0}: prefab unavailable.</legacyrestoration.compat.unavailable>
+  <legacyrestoration.compat.registry>Classic content in active registries: {0} missions, {1} encounter sets.</legacyrestoration.compat.registry>
+  <legacyrestoration.notice.version>Barotrauma Classic disabled: game {0}; verified version {1}.</legacyrestoration.notice.version>
+  <legacyrestoration.notice.settings>Available settings: </legacyrestoration.notice.settings>
+  <legacyrestoration.notice.onoff>Expected on or off.</legacyrestoration.notice.onoff>
+  <legacyrestoration.notice.denied>This client cannot change '{0}'.</legacyrestoration.notice.denied>
+  <legacyrestoration.notice.unknown>Unknown Barotrauma Classic setting '{0}'.</legacyrestoration.notice.unknown>
+  <legacyrestoration.notice.refresh>Barotrauma Classic modules refreshed.</legacyrestoration.notice.refresh>
+  <legacyrestoration.notice.toggled>Toggled '{0}' -&gt; {1}.</legacyrestoration.notice.toggled>
+  <legacyrestoration.sign.diving>Diving</legacyrestoration.sign.diving>
+  <legacyrestoration.sign.dock>Dock</legacyrestoration.sign.dock>
+  <legacyrestoration.sign.electronics>Electronics</legacyrestoration.sign.electronics>
+  <legacyrestoration.sign.floodlight>Floodlight</legacyrestoration.sign.floodlight>
+  <legacyrestoration.sign.hatch>Hatch</legacyrestoration.sign.hatch>
+  <legacyrestoration.sign.reactoroverheat>Reactor Overheat</legacyrestoration.sign.reactoroverheat>
+  <legacyrestoration.sign.reactorshutdown>Reactor Shutdown</legacyrestoration.sign.reactorshutdown>
+  <legacyrestoration.sign.resetalarm>Reset Alarm</legacyrestoration.sign.resetalarm>
+  <legacyrestoration.sign.tools>Tools</legacyrestoration.sign.tools>
+  <legacyrestoration.sign.undock>Undock</legacyrestoration.sign.undock>
+  <legacyrestoration.sign.airlockpump>Airlock Pump</legacyrestoration.sign.airlockpump>
+  <legacyrestoration.sign.ballast>Ballast</legacyrestoration.sign.ballast>
+  <legacyrestoration.sign.bilgepump>Bilge Pump</legacyrestoration.sign.bilgepump>
+  <legacyrestoration.sign.reactorcritical>Reactor critical</legacyrestoration.sign.reactorcritical>
+  <legacyrestoration.sign.readytodock>Ready to dock</legacyrestoration.sign.readytodock>
+  <legacyrestoration.sign.keelcam>Keel cam</legacyrestoration.sign.keelcam>
+  <legacyrestoration.sign.sailcam>Sail cam</legacyrestoration.sign.sailcam>
+  <legacyrestoration.sign.ballastdoors>Ballast Doors</legacyrestoration.sign.ballastdoors>
+  <legacyrestoration.sign.divinggear>Diving gear</legacyrestoration.sign.divinggear>
+  <legacyrestoration.sign.divingmasks>Diving masks</legacyrestoration.sign.divingmasks>
+  <legacyrestoration.notice.revolver>This Barotrauma Classic round uses the six-chamber revolver. Update and approve the matching client plugin before joining.</legacyrestoration.notice.revolver>
+  <legacyrestoration.compat.mapparams>Map parameters: {0}, {1}x{2}, gates {3}.</legacyrestoration.compat.mapparams>
+  <legacyrestoration.compat.legend>Native: original behavior. Yield: specialist mod takes over. Merge: both apply. Conflict: overlapping or unverified behavior.</legacyrestoration.compat.legend>
+  <legacyrestoration.art.profile>Texture profile</legacyrestoration.art.profile>
+  <legacyrestoration.art.gentle>Hybrid (gentle)</legacyrestoration.art.gentle>
+  <entityname.classicshipcomputer>Shipboard computer</entityname.classicshipcomputer>
+  <entitydescription.classicshipcomputer>Runs a saved panel program. Wire power, sensors and actuators to the matching terminals.</entitydescription.classicshipcomputer>
+  <entityname.classiccontroller>Programmable controller</entityname.classiccontroller>
+  <entitydescription.classiccontroller>Four input and four output pins for programmable automation. Requires power.</entitydescription.classiccontroller>
+  <entityname.classicbustx>Data bus transmitter</entityname.classicbustx>
+  <entitydescription.classicbustx>Multiplexes four named signals onto one wire. Assign channel names with alias.</entitydescription.classicbustx>
+  <entityname.classicbusrx>Data bus receiver</entityname.classicbusrx>
+  <entitydescription.classicbusrx>Routes named channels from one bus wire to individual output terminals.</entitydescription.classicbusrx>
+  <entityname.classiccamera>Inspection camera</entityname.classiccamera>
+  <entitydescription.classiccamera>Wired camera for interior and exterior inspection. Use the direction buttons to move the capture area.</entitydescription.classiccamera>
+  <entityname.classicvideomonitor>CCTV monitor</entityname.classicvideomonitor>
+  <entitydescription.classicvideomonitor>Displays a live feed from a wired camera. Connect additional cameras to switch views.</entitydescription.classicvideomonitor>
+  <classiceng.load>Load</classiceng.load>
+  <classiceng.save>Save</classiceng.save>
+  <classiceng.run>Run</classiceng.run>
+  <classiceng.stop>Stop</classiceng.stop>
+  <classiceng.restart>Restart</classiceng.restart>
+  <classiceng.next>Next camera</classiceng.next>
+  <classiceng.inspect>Inspect</classiceng.inspect>
+  <classiceng.nosignal>NO SIGNAL</classiceng.nosignal>
+  <classiceng.offline>No power or device unavailable</classiceng.offline>
+  <classiceng.ready>Ready</classiceng.ready>
+  <classiceng.saved>Program saved</classiceng.saved>
+  <classiceng.running>Running</classiceng.running>
+  <classiceng.stopped>Stopped</classiceng.stopped>
+  <classiceng.autoon>Autostart enabled</classiceng.autoon>
+  <classiceng.autooff>Autostart disabled</classiceng.autooff>
+  <classiceng.stale>Program changed. Load it before saving.</classiceng.stale>
+  <classiceng.camerahelp>Choose a direction or enter direction 45 to shift the view. Use name to label the camera.</classiceng.camerahelp>
+  <classiceng.bushelp>Set a pin name with alias, e.g. alias in1 temp or alias out1 temp.</classiceng.bushelp>
+  <classiceng.pin.bus_in>Bus input</classiceng.pin.bus_in>
+  <classiceng.pin.bus_out>Bus output</classiceng.pin.bus_out>
+  <classiceng.pin.video_in>Camera inputs</classiceng.pin.video_in>
+  <classiceng.pin.video_out>Camera address</classiceng.pin.video_out>
+  <classiceng.pin.select_in>Next view (rising edge)</classiceng.pin.select_in>
+  <classiceng.pin.in1>Input 1</classiceng.pin.in1>
+  <classiceng.pin.out1>Output 1</classiceng.pin.out1>
+  <classiceng.pin.in2>Input 2</classiceng.pin.in2>
+  <classiceng.pin.out2>Output 2</classiceng.pin.out2>
+  <classiceng.pin.in3>Input 3</classiceng.pin.in3>
+  <classiceng.pin.out3>Output 3</classiceng.pin.out3>
+  <classiceng.pin.in4>Input 4</classiceng.pin.in4>
+  <classiceng.pin.out4>Output 4</classiceng.pin.out4>
+  <classiceng.pin.in5>Input 5</classiceng.pin.in5>
+  <classiceng.pin.out5>Output 5</classiceng.pin.out5>
+  <classiceng.pin.in6>Input 6</classiceng.pin.in6>
+  <classiceng.pin.out6>Output 6</classiceng.pin.out6>
+  <legacyrestoration.setting.classic_programs>Programmable equipment</legacyrestoration.setting.classic_programs>
+  <legacyrestoration.setting.classic_programs.tooltip>Enables program execution on wired computers and controllers.</legacyrestoration.setting.classic_programs.tooltip>
+  <legacyrestoration.setting.classic_bus>Data bus</legacyrestoration.setting.classic_bus>
+  <legacyrestoration.setting.classic_bus.tooltip>Enables wired multiplexers and receivers.</legacyrestoration.setting.classic_bus.tooltip>
+  <legacyrestoration.setting.classic_cctv>Video surveillance</legacyrestoration.setting.classic_cctv>
+  <legacyrestoration.setting.classic_cctv.tooltip>Enables powered cameras and physical monitors.</legacyrestoration.setting.classic_cctv.tooltip>
+  <classiceng.error.sourcelimit>Program too long</classiceng.error.sourcelimit>
+  <classiceng.error.linelimit>Too many statements</classiceng.error.linelimit>
+  <classiceng.error.instructionbudget>Instruction budget exceeded</classiceng.error.instructionbudget>
+  <classiceng.error.recursionorcalldepth>Recursive or too many nested calls</classiceng.error.recursionorcalldepth>
+  <classiceng.error.indentedblockrequired>An indented block is required</classiceng.error.indentedblockrequired>
+  <classiceng.error.unexpectedindentation>Unexpected indentation</classiceng.error.unexpectedindentation>
+  <classiceng.error.indentationorlinesize>Check indentation and line length</classiceng.error.indentationorlinesize>
+  <classiceng.error.unexpectedtoken>Unexpected token</classiceng.error.unexpectedtoken>
+  <classiceng.error.unexpectedcharacter>Unexpected character</classiceng.error.unexpectedcharacter>
+  <classiceng.error.invalidstring>Invalid string literal</classiceng.error.invalidstring>
+  <classiceng.error.invalidescape>Invalid escape sequence</classiceng.error.invalidescape>
+  <classiceng.error.numberrequired>Number required</classiceng.error.numberrequired>
+  <classiceng.error.numericrange>Number out of range</classiceng.error.numericrange>
+  <classiceng.error.repeatrange>Repeat count must be an integer from 0 to 32</classiceng.error.repeatrange>
+  <classiceng.error.invalidchannelormemoryname>Invalid channel or memory key</classiceng.error.invalidchannelormemoryname>
+  <classiceng.error.invalidvariable>Invalid variable name</classiceng.error.invalidvariable>
+  <classiceng.error.invalidfunction>Invalid function</classiceng.error.invalidfunction>
+  <classiceng.error.functionheader>Invalid function header</classiceng.error.functionheader>
+  <classiceng.error.returnoutsidefunction>Return outside a function</classiceng.error.returnoutsidefunction>
+  <classiceng.error.expressionlimit>Expression too complex</classiceng.error.expressionlimit>
+  <classiceng.error.expectedvalue>Value expected</classiceng.error.expectedvalue>
+  <classiceng.error.incompleteordeepexpression>Incomplete or deeply nested expression</classiceng.error.incompleteordeepexpression>
+  <classiceng.error.argumentlimit>Too many arguments</classiceng.error.argumentlimit>
+  <classiceng.error.variablelimit>Too many variables</classiceng.error.variablelimit>
+  <classiceng.error.entrylimit>Too many entries</classiceng.error.entrylimit>
+  <classiceng.error.stringlimit>String too long</classiceng.error.stringlimit>
+  <classiceng.error.emptyprogram>Empty program</classiceng.error.emptyprogram>
+  <classiceng.error.unknowncommand>Unknown command</classiceng.error.unknowncommand>
+  <classiceng.error.invalidtext>Invalid text</classiceng.error.invalidtext>
+  <classiceng.error.namelimit>Invalid or too long a device name</classiceng.error.namelimit>
+  <classiceng.error.duplicatechannel>Channel name already assigned</classiceng.error.duplicatechannel>
+  <classiceng.error.angleindegrees>Enter a finite angle in degrees</classiceng.error.angleindegrees>
+  <classiceng.error.unknownoutput>Unknown output</classiceng.error.unknownoutput>
+  <classiceng.error.unknown>Unknown variable</classiceng.error.unknown>
+  <classiceng.error.functionorargumentcount>Unknown function or wrong argument count</classiceng.error.functionorargumentcount>
+  <classiceng.error.line>Line</classiceng.error.line>
+  <classiceng.panleft>Left</classiceng.panleft>
+  <classiceng.panup>Up</classiceng.panup>
+  <classiceng.pancenter>Center</classiceng.pancenter>
+  <classiceng.pandown>Down</classiceng.pandown>
+  <classiceng.panright>Right</classiceng.panright>
+  <classiceng.cameras>Cameras</classiceng.cameras>
+  <entityname.classicoredrill>Hull-mounted rotary drill</entityname.classicoredrill>
+  <entitydescription.classicoredrill>Mount outside the hull and connect power. Drill ore cores, ice obstructions or cave walls. Empty the six-slot hopper by hand.</entitydescription.classicoredrill>
+  <entityname.classicorewasher>Ore mill and separator</entityname.classicorewasher>
+  <entitydescription.classicorewasher>Mills dense iron and copper cores into usable metal. Leave room in the hopper for the product.</entitydescription.classicorewasher>
+  <entityname.classicironcore>Iron ore core</entityname.classicironcore>
+  <entitydescription.classicironcore>A dense iron-rich seam sample. The rotary drill extracts it faster than a hand cutter.</entitydescription.classicironcore>
+  <entityname.classiccoppercore>Copper ore core</entityname.classiccoppercore>
+  <entitydescription.classiccoppercore>A hard copper-bearing seam sample for an industrial separator.</entitydescription.classiccoppercore>
+  <classicindustry.drive>Drive power</classicindustry.drive>
+  <classicindustry.bearing>Drill bearing (°)</classicindustry.bearing>
+  <classicindustry.set_state>Set drive (0/1)</classicindustry.set_state>
+  <classicindustry.set_direction>Set bearing (°)</classicindustry.set_direction>
+  <classicindustry.active_out>Working (0/1)</classicindustry.active_out>
+  <classicindustry.progress_out>Work progress (%)</classicindustry.progress_out>
+  <classicindustry.fill_out>Hopper occupancy (%)</classicindustry.fill_out>
+  <classicindustry.status.idle>Stopped</classicindustry.status.idle>
+  <classicindustry.status.searching>Waiting for material</classicindustry.status.searching>
+  <classicindustry.status.cutting>Drilling</classicindustry.status.cutting>
+  <classicindustry.status.full>Hopper full</classicindustry.status.full>
+  <classicindustry.status.milling>Separating ore</classicindustry.status.milling>
+  <classicindustry.status.salvaging>Recovering scrap</classicindustry.status.salvaging>
+  <legacyrestoration.setting.classic_spatial_water>Interior water dynamics</legacyrestoration.setting.classic_spatial_water>
+  <legacyrestoration.setting.classic_spatial_water.tooltip>Simulate moving water, internal currents and trim in single player.</legacyrestoration.setting.classic_spatial_water.tooltip>
+  <legacyrestoration.setting.classic_spatial_gas>Spatial smoke and steam</legacyrestoration.setting.classic_spatial_gas>
+  <legacyrestoration.setting.classic_spatial_gas.tooltip>Transport smoke, heat and vapor through open passages in single player.</legacyrestoration.setting.classic_spatial_gas.tooltip>
+  <legacyrestoration.setting.classic_terrain_deformation>Drill cave rock</legacyrestoration.setting.classic_terrain_deformation>
+  <legacyrestoration.setting.classic_terrain_deformation.tooltip>In single player, plasma cutters, drills and disc saws cut rock outside protected areas. Cuts last until the level unloads.</legacyrestoration.setting.classic_terrain_deformation.tooltip>
+  <legacyrestoration.setting.classic_industry>Deep sea industry</legacyrestoration.setting.classic_industry>
+  <legacyrestoration.setting.classic_industry.tooltip>Enable powered drills and ore mills. Stored materials remain accessible when stopped.</legacyrestoration.setting.classic_industry.tooltip>
+  <missionname.classiccoresurvey>Iron seam survey</missionname.classiccoresurvey>
+  <missiondescription.classiccoresurvey>Bring three intact iron ore cores aboard for inspection at the destination. After the survey you keep the samples.</missiondescription.classiccoresurvey>
+  <missionheader0.classiccoresurvey>Survey coordinates</missionheader0.classiccoresurvey>
+  <missionmessage0.classiccoresurvey>The deposit has been marked on sonar. Bring all three samples back to the submarine.</missionmessage0.classiccoresurvey>
+  <missionsuccess.classiccoresurvey>The survey team logged the cores. You can now process them.</missionsuccess.classiccoresurvey>
+  <missionfailure.classiccoresurvey>The survey team did not receive the samples.</missionfailure.classiccoresurvey>
+  <entityname.classicairvent>Ventilation unit</entityname.classicairvent>
+  <entityname.classicairpump>Gas pump</entityname.classicairpump>
+  <entityname.classicairfilter>Air scrubber</entityname.classicairfilter>
+  <entityname.classicairmanualvalve>Manual gas valve</entityname.classicairmanualvalve>
+  <entityname.classicairelectricvalve>Motorized gas valve</entityname.classicairelectricvalve>
+  <entityname.classicairtee>Pipe junction</entityname.classicairtee>
+  <entityname.classicairgassensor>Atmosphere analyzer</entityname.classicairgassensor>
+  <entityname.classicairbarometer>Pressure sensor</entityname.classicairbarometer>
+  <entityname.classicairthermometer>Compartment thermometer</entityname.classicairthermometer>
+  <entityname.classicairheater>Compartment heater</entityname.classicairheater>
+  <entityname.classicairsuppressor>Fixed fire suppression unit</entityname.classicairsuppressor>
+  <entityname.classicairmonitor>Atmosphere monitor</entityname.classicairmonitor>
+  <entityname.classicairpipe>Gas pipe</entityname.classicairpipe>
+  <entitydescription.classicairvent>Exchanges air between this room and the connected pipe. Install one at each end of a ventilation route.</entitydescription.classicairvent>
+  <entitydescription.classicairpump>Drives gas from the inlet to the outlet. Needs power and stalls against high back pressure.</entitydescription.classicairpump>
+  <entitydescription.classicairfilter>Removes carbon dioxide and smoke from piped gas. Replace the spent carbon cartridge with carbon.</entitydescription.classicairfilter>
+  <entitydescription.classicairmanualvalve>Set the opening at the handwheel to restrict or isolate the pipe.</entitydescription.classicairmanualvalve>
+  <entitydescription.classicairelectricvalve>Sets the opening locally or by signal. Closes when power is lost.</entitydescription.classicairelectricvalve>
+  <entitydescription.classicairtee>Connect up to three pipes to a shared unpowered manifold.</entitydescription.classicairtee>
+  <entitydescription.classicairgassensor>Measures oxygen, carbon dioxide and smoke. Wire its sample output to an atmosphere monitor.</entitydescription.classicairgassensor>
+  <entitydescription.classicairbarometer>Reports compartment gas pressure in kPa.</entitydescription.classicairbarometer>
+  <entitydescription.classicairthermometer>Reports compartment temperature in degrees Celsius.</entitydescription.classicairthermometer>
+  <entitydescription.classicairheater>Heats the compartment up to the selected temperature.</entitydescription.classicairheater>
+  <entitydescription.classicairsuppressor>Fit a fire extinguisher. When armed, the unit discharges it into a burning room.</entitydescription.classicairsuppressor>
+  <entitydescription.classicairmonitor>Displays a recent sample from a physically wired atmosphere analyzer.</entitydescription.classicairmonitor>
+  <entitydescription.classicairpipe>Route this pipe with a screwdriver between two gas ports. A damaged line can leak at its coupling.</entitydescription.classicairpipe>
+  <classicair.drive>Enable unit</classicair.drive>
+  <classicair.armed>Armed</classicair.armed>
+  <classicair.standby>Standby / no sample</classicair.standby>
+  <classicair.pipe_in>Gas inlet</classicair.pipe_in>
+  <classicair.pipe_out>Gas outlet</classicair.pipe_out>
+  <classicair.pipe_branch>Gas branch</classicair.pipe_branch>
+  <classicair.set_state>Enable (0/1)</classicair.set_state>
+  <classicair.set_valve>Set valve opening (%)</classicair.set_valve>
+  <classicair.set_temperature>Temperature setpoint (°C)</classicair.set_temperature>
+  <classicair.sample_in>Sample input</classicair.sample_in>
+  <classicair.sample_out>Atmosphere sample</classicair.sample_out>
+  <classicair.oxygen_out>Oxygen (%)</classicair.oxygen_out>
+  <classicair.co2_out>Carbon dioxide (%)</classicair.co2_out>
+  <classicair.smoke_out>Smoke (%)</classicair.smoke_out>
+  <classicair.pressure_out>Gas pressure (kPa)</classicair.pressure_out>
+  <classicair.temperature_out>Temperature (°C)</classicair.temperature_out>
+  <classicair.flow_out>Gas flow (units/s)</classicair.flow_out>
+  <classicair.valve_out>Valve opening (%)</classicair.valve_out>
+  <classicair.filter_out>Filter charge (%)</classicair.filter_out>
+  <classicair.alarm_out>Atmosphere alarm (0/1)</classicair.alarm_out>
+  <legacyrestoration.setting.classic_atmosphere>Extended atmosphere</legacyrestoration.setting.classic_atmosphere>
+  <legacyrestoration.setting.classic_atmosphere.tooltip>Track gas composition and pressure on vessels with installed atmosphere equipment.</legacyrestoration.setting.classic_atmosphere.tooltip>
+  <legacyrestoration.setting.classic_pipes>Gas pipelines</legacyrestoration.setting.classic_pipes>
+  <legacyrestoration.setting.classic_pipes.tooltip>Allow gas transport through physically connected pipe fittings.</legacyrestoration.setting.classic_pipes.tooltip>
+  <legacyrestoration.setting.classic_temperature>Compartment temperature</legacyrestoration.setting.classic_temperature>
+  <legacyrestoration.setting.classic_temperature.tooltip>Simulate heat from equipment, water, ventilation and fires.</legacyrestoration.setting.classic_temperature.tooltip>
+  <legacyrestoration.setting.classic_smoke>Smoke and fire suppression</legacyrestoration.setting.classic_smoke>
+  <legacyrestoration.setting.classic_smoke.tooltip>Simulate persistent smoke and allow stationary extinguishers to operate.</legacyrestoration.setting.classic_smoke.tooltip>
+  <legacyrestoration.setting.classic_showpipes>Show gas pipes</legacyrestoration.setting.classic_showpipes>
+  <legacyrestoration.setting.classic_showpipes.tooltip>Show the routes of gas pipes in the game world. Routes remain visible while editing.</legacyrestoration.setting.classic_showpipes.tooltip>
+  <legacyrestoration.setting.classic_hull_roll>Submarine dynamics</legacyrestoration.setting.classic_hull_roll>
+  <legacyrestoration.setting.classic_hull_roll.tooltip>Allow physical trim, distributed buoyancy and interior inertia in single player.</legacyrestoration.setting.classic_hull_roll.tooltip>
+  <entityname.classiccurrentmeter>Ocean current meter</entityname.classiccurrentmeter>
+  <entitydescription.classiccurrentmeter>Measures the exterior Classic current in m/s. Bearing starts at east and increases towards north.</entitydescription.classiccurrentmeter>
+  <legacyrestoration.setting.classic_dynamic_ocean>Dynamic ocean</legacyrestoration.setting.classic_dynamic_ocean>
+  <legacyrestoration.setting.classic_dynamic_ocean.tooltip>Apply exterior currents to undocked vessels, swimmers and loose items in single player.</legacyrestoration.setting.classic_dynamic_ocean.tooltip>
+  <classicocean.velocity_x>Current east (+X)</classicocean.velocity_x>
+  <classicocean.velocity_y>Current north (+Y)</classicocean.velocity_y>
+  <classicocean.speed_out>Current speed (m/s)</classicocean.speed_out>
+  <classicocean.direction_out>Current bearing (°)</classicocean.direction_out>
+  <legacyrestoration.setting.classic_rope_physics>Cable physics</legacyrestoration.setting.classic_rope_physics>
+    <legacyrestoration.setting.classic_rope_physics.tooltip>Allow physical lines in single player. Disabling releases active lines.</legacyrestoration.setting.classic_rope_physics.tooltip>
+    <legacyrestoration.setting.classic_wide_roll>Full rotation</legacyrestoration.setting.classic_wide_roll>
+  <legacyrestoration.setting.classic_wide_roll.tooltip>Allow angles beyond 12° and complete turns in single player.</legacyrestoration.setting.classic_wide_roll.tooltip>
+  <entityname.classicinclinometer>Inclinometer</entityname.classicinclinometer>
+  <entitydescription.classicinclinometer>A powered instrument that reports hull angle, angular speed and acceleration along the deck and towards the ceiling.</entitydescription.classicinclinometer>
+  <classicdynamics.angle_out>Hull angle (°)</classicdynamics.angle_out>
+  <classicdynamics.angular_velocity>Angular velocity (°/s)</classicdynamics.angular_velocity>
+  <classicdynamics.acceleration_x>Longitudinal acceleration (m/s²)</classicdynamics.acceleration_x>
+  <classicdynamics.acceleration_y>Vertical acceleration (m/s²)</classicdynamics.acceleration_y>
+  <classicdynamics.dock.approach>Approaching port. Levelling hull.</classicdynamics.dock.approach>
+  <classicdynamics.dock.ready>Align ports and press Dock.</classicdynamics.dock.ready>
+  <classicdynamics.dock.align>Docking requested. Levelling hull.</classicdynamics.dock.align>
+  <classicdynamics.dock.blocked>Docking blocked. Move clear.</classicdynamics.dock.blocked>
+  <classicdynamics.dock.expired>Docking cancelled. Approach again.</classicdynamics.dock.expired>
+  <entityname.classicdiscsaw>Legacy disc saw</entityname.classicdiscsaw>
+  <entitydescription.classicdiscsaw>Existing installations take a saw power pack in the hopper. A detached saw can be salvaged. New saws are installed at the outpost weapons desk.</entitydescription.classicdiscsaw>
+  <entityname.classiccaverock>Cave rock</entityname.classiccaverock>
+  <entitydescription.classiccaverock>A low-value fragment recovered from excavated cave walls.</entitydescription.classiccaverock>
+  <entityname.classiccaveice>Cave ice</entityname.classiccaveice>
+  <entitydescription.classiccaveice>A piece of ice recovered from an ice cave.</entitydescription.classiccaveice>
+  <entityname.classicdiscsawturret>Industrial disc saw turret</entityname.classicdiscsawturret>
+  <entitydescription.classicdiscsawturret>Order at the outpost weapons desk. Insert a saw power pack in the linked coilgun loader and operate the existing periscope. Empty the hopper before swapping weapons.</entitydescription.classicdiscsawturret>
+  <classicindustry.rockwork>Cutting rock</classicindustry.rockwork>
+  <entityname.classicsawpowerpack>Industrial saw power pack</entityname.classicsawpowerpack>
+  <entitydescription.classicsawpowerpack>Heavy rechargeable motor cartridge. Place it in the coilgun loader linked to a disc saw. Recharge it in a powered charging dock.</entitydescription.classicsawpowerpack>
+  <classicindustry.packcharge>Pack charge</classicindustry.packcharge>
+  <legacyrestoration.setting.classic_ocean_random>Randomized round currents</legacyrestoration.setting.classic_ocean_random>
+  <legacyrestoration.setting.classic_ocean_random.tooltip>Draw a new ocean seed on every start or retry. Changes apply next round.</legacyrestoration.setting.classic_ocean_random.tooltip>
+  <legacyrestoration.setting.classic_ocean_strength>Current strength</legacyrestoration.setting.classic_ocean_strength>
+  <legacyrestoration.setting.classic_ocean_strength.tooltip>Scale exterior flow speed. Normal is 1.0.</legacyrestoration.setting.classic_ocean_strength.tooltip>
+  <legacyrestoration.setting.classic_ocean_rate>Current variability</legacyrestoration.setting.classic_ocean_rate>
+  <legacyrestoration.setting.classic_ocean_rate.tooltip>Change how fast currents evolve. Zero freezes the pattern.</legacyrestoration.setting.classic_ocean_rate.tooltip>
+  <legacyrestoration.setting.classic_ocean_noise>Turbulence</legacyrestoration.setting.classic_ocean_noise>
+  <legacyrestoration.setting.classic_ocean_noise.tooltip>Adjust local fluctuations in speed and direction.</legacyrestoration.setting.classic_ocean_noise.tooltip>
+  <legacyrestoration.setting.classic_ocean_vertical>Vertical currents</legacyrestoration.setting.classic_ocean_vertical>
+  <legacyrestoration.setting.classic_ocean_vertical.tooltip>Allow rising and sinking currents outside the hull.</legacyrestoration.setting.classic_ocean_vertical.tooltip>
+  <legacyrestoration.setting.classic_ocean_environment>Environmental current effects</legacyrestoration.setting.classic_ocean_environment>
+  <legacyrestoration.setting.classic_ocean_environment.tooltip>Apply currents to swimmers and loose items outside the hull.</legacyrestoration.setting.classic_ocean_environment.tooltip>
+  <legacyrestoration.setting.classic_ocean_visual>Drifting particles</legacyrestoration.setting.classic_ocean_visual>
+  <legacyrestoration.setting.classic_ocean_visual.tooltip>Show faint current traces near a diver outside the hull.</legacyrestoration.setting.classic_ocean_visual.tooltip>
+  <entityname.classicsafetytether>Safety tether</entityname.classicsafetytether>
+  <entitydescription.classicsafetytether>16 m. Aim and use near an anchor, a teammate or loose cargo. Stow in a belt slot to keep both hands free. J releases the line.</entitydescription.classicsafetytether>
+  <entityname.classicoxygenhose>Oxygen umbilical</entityname.classicoxygenhose>
+  <entitydescription.classicoxygenhose>18 m. Wear a diving suit and use on a powered support station. Carry a reserve oxygen tank.</entitydescription.classicoxygenhose>
+  <entityname.classicutilityline>Utility umbilical</entityname.classicutilityline>
+  <entitydescription.classicutilityline>24 m. Tether, oxygen and up to 60 kW from a support station. The work light draws 12 kW in hand.</entitydescription.classicutilityline>
+  <entityname.classicdiveanchor>Anchor point</entityname.classicdiveanchor>
+  <entitydescription.classicdiveanchor>Mount on the wall or outer hull. Clip a tether to a second anchor to leave it between them. Recover it from the second socket.</entitydescription.classicdiveanchor>
+  <entityname.classicdivereel>Manual diving reel</entityname.classicdivereel>
+  <entitydescription.classicdivereel>Hold aim and use to haul in a connected line. Hold sprint as well to pay out. The clutch slips under load.</entitydescription.classicdivereel>
+  <entityname.classicdivestation>Diver support station</entityname.classicdivestation>
+  <entitydescription.classicdivestation>Mount indoors and wire to power. Feed clean air into pipe_in or insert an oxygen tank. Two sockets. Base load 90 kW.</entitydescription.classicdivestation>
+  <classicdive.on>Line secured</classicdive.on>
+  <classicdive.off>Disconnected</classicdive.off>
+  <classicdive.snap>Line failed under load</classicdive.snap>
+  <classicdive.pinch>Line pinched and released</classicdive.pinch>
+  <classicdive.busy>Attachment occupied</classicdive.busy>
+  <classicdive.blocked>Path obstructed or line too short</classicdive.blocked>
+  <classicdive.needstation>Aim at a mounted support station</classicdive.needstation>
+  <classicdive.needsuit>Put on a diving suit</classicdive.needsuit>
+  <classicdive.target>Aim at an anchor, a diver or cargo nearby</classicdive.target>
+  <classicdive.inactive>Requires single player and cable physics</classicdive.inactive>
+  <classicdive.wind>Aim + Use to haul. Hold Y to pay out.</classicdive.wind>
+  <classicdive.aim>Aim + use to clip or release</classicdive.aim>
+  <classicdive.reserve>No feed</classicdive.reserve>
+  <classicdive.drop>Release</classicdive.drop>
+  <classicdive.pipe>Pipe</classicdive.pipe>
+  <classicdive.nopower>No station power</classicdive.nopower>
+  <classicdive.divers_out>Connected divers</classicdive.divers_out>
+  <classicdive.supply_out>Divers receiving oxygen</classicdive.supply_out>
+  <classicdive.oxygen_out>Oxygen available</classicdive.oxygen_out>
+  <classicdive.load_out>Load (kW)</classicdive.load_out>
+  <classicdive.tension_out>Peak tension (N)</classicdive.tension_out>
+  <classicdive.alarm_out>Oxygen supply failure</classicdive.alarm_out>
+  <entityname.classicrescuewinch>Rescue winch</entityname.classicrescuewinch>
+  <entitydescription.classicrescuewinch>12 m. Mount, wire power and clip a line. To use a hose, wire service_out on a support station to service_in.</entitydescription.classicrescuewinch>
+  <entityname.classicindustrialwinch>Industrial winch</entityname.classicindustrialwinch>
+  <entitydescription.classicindustrialwinch>24 m drum. Clip a tether to the winch, then to loose cargo. A connected hose requires a wired support station.</entitydescription.classicindustrialwinch>
+  <classicdive.first>Y · Short belay. Aim + Use for full length.</classicdive.first>
+  <classicdive.second>Y · Transfer to another anchor or secure cargo. J · Release.</classicdive.second>
+  <classicdive.place>Aim + use to mount on a wall or outer hull.</classicdive.place>
+  <classicdive.connect>Disconnected. Wear a diving suit. Aim + use on a powered station or linked winch.</classicdive.connect>
+  <classicdive.jumper>Connect station service_out to winch service_in</classicdive.jumper>
+  <classicdive.consumption>Draw</classicdive.consumption>
+  <classicdive.consumer>No compatible load</classicdive.consumer>
+  <classicdive.damaged>Damaged</classicdive.damaged>
+  <classicdive.reservehint>Check the station tank and power. Hold the utility line to light it.</classicdive.reservehint>
+  <classicdive.drum>Open the winch to reel. Aim + use on a teammate to pass the end.</classicdive.drum>
+  <classicdive.returnline>Use again to recover the line.</classicdive.returnline>
+  <classicdive.switchoff>Station switched off</classicdive.switchoff>
+  <classicdive.wrongbottle>Check suit tank type</classicdive.wrongbottle>
+  <classicdive.dirty>Unsafe gas. Insert O₂ tank</classicdive.dirty>
+  <classicdive.empty>No oxygen. Check tank or pipe</classicdive.empty>
+  <classicwinch.service_in>Station link</classicwinch.service_in>
+  <classicwinch.service_out>Winch link</classicwinch.service_out>
+  <classicwinch.set_mode>Set mode</classicwinch.set_mode>
+  <classicwinch.set_length>Set length (m)</classicwinch.set_length>
+  <classicwinch.set_tension>Set tension (N)</classicwinch.set_tension>
+  <classicwinch.retract_in>Reel in</classicwinch.retract_in>
+  <classicwinch.extend_in>Pay out</classicwinch.extend_in>
+  <classicwinch.stop_in>Emergency stop</classicwinch.stop_in>
+  <classicwinch.release_in>Disconnect</classicwinch.release_in>
+  <classicwinch.mode_out>Mode</classicwinch.mode_out>
+  <classicwinch.length_out>Length (m)</classicwinch.length_out>
+  <classicwinch.tension_out>Pull (N)</classicwinch.tension_out>
+  <classicwinch.speed_out>Reel speed (m/s)</classicwinch.speed_out>
+  <classicwinch.brake_out>Brake</classicwinch.brake_out>
+  <classicwinch.load_out>Draw (kW)</classicwinch.load_out>
+  <classicwinch.connected_out>Line connected</classicwinch.connected_out>
+  <classicwinch.alarm_out>Alarm</classicwinch.alarm_out>
+  <classicwinch.line>Length</classicwinch.line>
+  <classicwinch.goal>Set</classicwinch.goal>
+  <classicwinch.force>Pull / limit</classicwinch.force>
+  <classicwinch.speed>Reeling</classicwinch.speed>
+  <classicwinch.in>Reel in</classicwinch.in>
+  <classicwinch.out>Pay out</classicwinch.out>
+  <classicwinch.length>Hold length</classicwinch.length>
+  <classicwinch.tension>Tension</classicwinch.tension>
+  <classicwinch.free>Free spool</classicwinch.free>
+  <classicwinch.rescue>Rescue</classicwinch.rescue>
+  <classicwinch.stop>Stop</classicwinch.stop>
+  <classicwinch.release>Disconnect</classicwinch.release>
+  <classicwinch.empty>Clip a line</classicwinch.empty>
+  <classicwinch.braked>Brake on</classicwinch.braked>
+  <classicwinch.running>Brake off</classicwinch.running>
+  <classicwinch.off>Physics off</classicwinch.off>
+  <classicwinch.estop>Emergency stop</classicwinch.estop>
+  <classicwinch.unpowered>No power</classicwinch.unpowered>
+  <classicwinch.broken>Damaged</classicwinch.broken>
+  <classicwinch.blocked>Blocked</classicwinch.blocked>
+  <classicwinch.limit>At limit</classicwinch.limit>
+  <classicwinch.overload>Overload</classicwinch.overload>
+  <classicwinch.pinch>Pinched</classicwinch.pinch>
+  <classicwinch.released>Released</classicwinch.released>
+  <classicwinch.held>Holding</classicwinch.held>
+  <classicwinch.none>Ready</classicwinch.none>
+  <entityname.classictowline>Reinforced towline</entityname.classictowline>
+  <entityname.classictoweye>Towing padeye</entityname.classictoweye>
+  <entityname.classictowwinch>Industrial towing winch</entityname.classictowwinch>
+  <entityname.classicliftbag>Small lift bag</entityname.classicliftbag>
+  <entityname.classicheavyliftbag>Industrial lift bag</entityname.classicheavyliftbag>
+  <entitydescription.classictowline>40 m · 72 kN. Aim and use at a winch, then at a padeye on another undocked vessel or at loose cargo.</entitydescription.classictowline>
+  <entitydescription.classictoweye>Mount on the exposed side of the hull. Take the line out of its slot to disconnect.</entitydescription.classictoweye>
+  <entitydescription.classictowwinch>40 m drum · 52 kN · 1.35 m/s. Connect power_in. Keep clear of the line of pull.</entitydescription.classictowwinch>
+  <entitydescription.classicliftbag>Up to 70 N. Insert an oxygen tank or use a powered diver station. Aim at loose cargo and use. Point at the bag to adjust it.</entitydescription.classicliftbag>
+  <entitydescription.classicheavyliftbag>Up to 320 N. Fit several to heavy cargo. Insert a tank or fill at a diver station. Aim at the bag to adjust it.</entitydescription.classicheavyliftbag>
+  <classicdive.towfirst>Aim + use at a towing or industrial winch, or a towing padeye</classicdive.towfirst>
+  <classicdive.towsecond>Aim + use at the other vessel’s padeye or loose cargo · J to detach</classicdive.towsecond>
+  <classicdive.towinvalid>Use two independent moving vessels. Undock first.</classicdive.towinvalid>
+  <classicdive.liftselect>Aim + use on nearby loose cargo</classicdive.liftselect>
+  <classicdive.liftvalve>Up - Fill   Down - Vent</classicdive.liftvalve>
+  <classicdive.liftgas>Insert O₂ tank or approach a working station</classicdive.liftgas>
+  <classicdive.puncture>Leaking · repair required</classicdive.puncture>
+  <legacyrestoration.setting.classic_crew_safety>Crew stability</legacyrestoration.setting.classic_crew_safety>
+  <legacyrestoration.setting.classic_crew_safety.tooltip>Footing on sloped surfaces, falls after impacts and rail grips in single player.</legacyrestoration.setting.classic_crew_safety.tooltip>
+  <entityname.classichandrail>Horizontal handrail</entityname.classichandrail>
+  <entityname.classicverticalrail>Vertical handrail</entityname.classicverticalrail>
+  <entitydescription.classichandrail>Mount inside the hull at chest level. Aim at the grip and press G with one hand free. Press G again to let go.</entitydescription.classichandrail>
+  <entitydescription.classicverticalrail>Mount beside an access opening. G to grip or release. Up and down move your hand along the rail.</entitydescription.classicverticalrail>
+  <classicdive.grip>G - Grip rail</classicdive.grip>
+  <classicdive.letgo>G - Let go</classicdive.letgo>
+  <classicdive.lashed>Cargo secured. Remove the line from its anchor to release.</classicdive.lashed>
+  <classicdive.manual>L + wheel or [ / ] · Shorten slack / pay out</classicdive.manual>
+  <classicdive.manualblocked>Under load · Use a reel or winch to pull</classicdive.manualblocked>
+  <classicdive.quick>Y · Clip at the cursor. Short belay on a local anchor.</classicdive.quick>
+  <legacyrestoration.setting.classic_stamina>Physical stamina</legacyrestoration.setting.classic_stamina>
+  <legacyrestoration.setting.classic_stamina.tooltip>Sprinting and hard work drain stamina. Walk or stand still to recover.</legacyrestoration.setting.classic_stamina.tooltip>
+  <legacyrestoration.setting.classic_stamina_always>Always show the legacy stamina bar</legacyrestoration.setting.classic_stamina_always>
+  <legacyrestoration.setting.classic_stamina_always.tooltip>Keep the bar visible even at rest in Legacy Bar mode.</legacyrestoration.setting.classic_stamina_always.tooltip>
+  <legacyrestoration.setting.classic_fatigue>Accumulated fatigue</legacyrestoration.setting.classic_fatigue>
+  <legacyrestoration.setting.classic_fatigue.tooltip>Prolonged effort lowers capacity and slows recovery. Check fatigue in the health window. Rest on a bunk to recover faster.</legacyrestoration.setting.classic_fatigue.tooltip>
+  <legacyrestoration.setting.classic_effort_oxygen>Exertion and oxygen</legacyrestoration.setting.classic_effort_oxygen>
+  <legacyrestoration.setting.classic_effort_oxygen.tooltip>In single player, exertion increases oxygen use by up to 16%.</legacyrestoration.setting.classic_effort_oxygen.tooltip>
+  <classicenergy.stamina>Stamina</classicenergy.stamina>
+  <classicenergy.fatigue>Fatigue</classicenergy.fatigue>
+  <legacyrestoration.setting.classic_limp>Injury gait</legacyrestoration.setting.classic_limp>
+  <legacyrestoration.setting.classic_limp.tooltip>In single player, adapt Classic steps and posture to leg wounds and low health.</legacyrestoration.setting.classic_limp.tooltip>
+  <legacyrestoration.setting.classic_injury_effects>Health and physical ability</legacyrestoration.setting.classic_injury_effects>
+  <legacyrestoration.setting.classic_injury_effects.tooltip>In single player, injuries affect stamina, movement, balance, handrails and manual reeling.</legacyrestoration.setting.classic_injury_effects.tooltip>
+  <legacyrestoration.setting.classic_psychosis>Extended psychosis</legacyrestoration.setting.classic_psychosis>
+  <legacyrestoration.setting.classic_psychosis.tooltip>Adds private sights and sounds during psychosis in single player. Switching this off clears them immediately.</legacyrestoration.setting.classic_psychosis.tooltip>
+  <legacyrestoration.setting.classic_psych_instruments>False instrument readings</legacyrestoration.setting.classic_psych_instruments>
+  <legacyrestoration.setting.classic_psych_instruments.tooltip>Allow occasional false displays on your own instruments and CCTV. Wiring always carries real values.</legacyrestoration.setting.classic_psych_instruments.tooltip>
+  <legacyrestoration.setting.classic_psych_fatigue>Fatigue and psychosis</legacyrestoration.setting.classic_psych_fatigue>
+  <legacyrestoration.setting.classic_psych_fatigue.tooltip>Fatigue slightly intensifies existing psychosis. It cannot cause psychosis.</legacyrestoration.setting.classic_psych_fatigue.tooltip>
+  <legacyrestoration.setting.classic_psych_gentle>Reduce flashes</legacyrestoration.setting.classic_psych_gentle>
+  <legacyrestoration.setting.classic_psych_gentle.tooltip>Smooth light changes and suppress camera interference during hallucinations.</legacyrestoration.setting.classic_psych_gentle.tooltip>
+  <legacyrestoration.setting.classic_psych_intensity>Hallucination intensity</legacyrestoration.setting.classic_psych_intensity>
+  <legacyrestoration.setting.classic_psych_intensity.tooltip>Adjust how often extra hallucinations appear and how strong they are. 1.0 is standard.</legacyrestoration.setting.classic_psych_intensity.tooltip>
+  <classicmind.bleed>Bleeding</classicmind.bleed>
+  <classicmind.burn>Burns</classicmind.burn>
+  <classicmind.breath>Oxygen low</classicmind.breath>
+  <classicmind.weak>Vital signs falling</classicmind.weak>
+  <classicmind.floodalarm>Flooding</classicmind.floodalarm>
+  <classicmind.damage>Hull damage</classicmind.damage>
+  <classicmind.heat>Overheating</classicmind.heat>
+  <classicmind.air>Air quality warning</classicmind.air>
+  <legacyrestoration.world.size>World size</legacyrestoration.world.size>
+  <legacyrestoration.world.width>Map width</legacyrestoration.world.width>
+  <legacyrestoration.world.height>Map height</legacyrestoration.world.height>
+  <legacyrestoration.world.density>Location density</legacyrestoration.world.density>
+  <legacyrestoration.world.outposts>Outpost density</legacyrestoration.world.outposts>
+  <legacyrestoration.world.routes>Route density</legacyrestoration.world.routes>
+  <legacyrestoration.world.vanilla>Vanilla</legacyrestoration.world.vanilla>
+  <legacyrestoration.world.classic>Classic</legacyrestoration.world.classic>
+  <legacyrestoration.world.large>Large</legacyrestoration.world.large>
+  <legacyrestoration.world.custom>Custom</legacyrestoration.world.custom>
+  <legacyrestoration.world.conflict>External generator</legacyrestoration.world.conflict>
+  <legacyrestoration.setting.classic_sonar_currents>Ocean Current Sonar Visualization</legacyrestoration.setting.classic_sonar_currents>
+  <legacyrestoration.setting.classic_sonar_currents.tooltip>Show local water currents as the active sonar pulse passes. Single player only.</legacyrestoration.setting.classic_sonar_currents.tooltip>
+  <legacyrestoration.setting.classic_stamina_display>Stamina Display Mode</legacyrestoration.setting.classic_stamina_display>
+  <legacyrestoration.setting.classic_stamina_display.tooltip>Choose how to show exertion. Hiding it does not change stamina or recovery.</legacyrestoration.setting.classic_stamina_display.tooltip>
+  <classicexertion.mode.native>Native Affliction</classicexertion.mode.native>
+  <classicexertion.mode.bar>Legacy Bar</classicexertion.mode.bar>
+  <classicexertion.mode.hidden>Hidden</classicexertion.mode.hidden>
+  <AfflictionName.classicexertion>Exertion</AfflictionName.classicexertion>
+  <AfflictionDescription.classicexertion>Rest to catch your breath.</AfflictionDescription.classicexertion>
+  <classicexertion.light>Mild exertion. Your breathing is getting faster.</classicexertion.light>
+  <classicexertion.moderate>Fatigue. It is harder to keep up the pace. Take a short break.</classicexertion.moderate>
+  <classicexertion.heavy>Heavy fatigue. You are breathing hard and your muscles are tiring.</classicexertion.heavy>
+  <classicexertion.exhausted>Exhaustion. Stop and catch your breath before moving on.</classicexertion.exhausted>
+</infotexts>

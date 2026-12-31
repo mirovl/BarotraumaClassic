@@ -1,0 +1,5 @@
+Barotrauma © Undertow Games and the respective rights holders.
+Barotrauma Classic is an unofficial, modified, non-commercial work for licensed Barotrauma players. It is not endorsed by the developers.
+The equipment sheets use project-authored coatings. Original game materials remain subject to the Barotrauma EULA.
+https://raw.githubusercontent.com/FakeFishGames/Barotrauma/master/EULA.txt
+No standalone asset licence or sublicence is granted.

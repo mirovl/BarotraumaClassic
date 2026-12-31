@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Randomevents>
+  <!-- Natural encounters for restored Legacy Coelanth, Legacy Carrier, and Classic Orange Legacy Mantis (additive; preserves all vanilla events, modern Mantis, and Orangeboy) -->
+  <EventSet identifier="legacyrestoration.mantisclassic.encounters" leveltype="LocationConnection" minleveldifficulty="5" maxleveldifficulty="65" chooserandom="true" campaign="true" additive="true" allowatstart="false" mindistancetraveled="0.25" minintensity="0.0" maxintensity="0.35">
+    <MonsterEvent characterfile="LegacyMantisClassic" minamount="1" maxamount="2" spawntype="mainpath,sidepath,ruin" commonness="28" />
+  </EventSet>
+
+  <EventSet identifier="legacyrestoration.mantisclassic.caves" leveltype="LocationConnection" minleveldifficulty="8" maxleveldifficulty="70" chooserandom="true" campaign="true" additive="true" allowatstart="false" mindistancetraveled="0.30" minintensity="0.0" maxintensity="0.40">
+    <MonsterEvent characterfile="LegacyMantisClassic" minamount="2" maxamount="3" spawntype="cave" commonness="22" />
+  </EventSet>
+
+  <EventSet identifier="legacyrestoration.coelanth.encounters" leveltype="LocationConnection" minleveldifficulty="12" maxleveldifficulty="75" chooserandom="true" campaign="true" additive="true" allowatstart="false" mindistancetraveled="0.35" minintensity="0.0" maxintensity="0.25">
+    <MonsterEvent characterfile="LegacyCoelanth" minamount="1" maxamount="1" spawntype="mainpath,sidepath" commonness="20" />
+  </EventSet>
+
+  <EventSet identifier="legacyrestoration.carrier.encounters" leveltype="LocationConnection" minleveldifficulty="28" maxleveldifficulty="95" chooserandom="true" campaign="true" additive="true" allowatstart="false" mindistancetraveled="0.55" minintensity="0.0" maxintensity="0.20">
+    <MonsterEvent characterfile="LegacyCarrier" minamount="1" maxamount="1" spawntype="mainpath,sidepath" commonness="14" />
+  </EventSet>
+</Randomevents>

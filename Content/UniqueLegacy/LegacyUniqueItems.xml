@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Items>
+  <!-- Restored removed Barotrauma Legacy Alien Artifact Weapon: Ancient Weapon -->
+  <Item name="" identifier="legacy_ancientweapon" category="Alien,Weapon" tags="alien,weapon,smallitem,railgunammo" cargocontaineridentifier="metalcrate" scale="0.65" impactsoundtag="impact_metal_heavy">
+    <Price baseprice="1650" sold="false" canbespecial="true">
+      <Price storeidentifier="merchantresearch" sold="true" minavailable="0" maxavailable="1" multiplier="1.15" />
+    </Price>
+    <Deconstruct time="20">
+      <Item identifier="steel" amount="2" />
+      <Item identifier="fulgurium" amount="1" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Artifacts/alientools.png" depth="0.55" sourcerect="0,0,95,50" origin="0.5,0.4" />
+    <Body width="85" height="40" density="15" />
+    <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="35,-10" aimpos="42,0" handle1="-12,-6" handle2="16,4" msg="ItemMsgPickUpSelect" />
+    <RepairTool firedamage="12.0" structurefixamount="-5.0" range="600" barrelpos="38,8" combatpriority="50" repairmultiple="true" repairthroughwalls="false" maxoverlappingwalldist="0.0" repairthroughholes="true" levelwallfixamount="-2.0" targetforce="18">
+      <RequiredItems items="weldingtoolfuel,oxygensource,oxygeniteshard" type="Contained" msg="ItemMsgWeldingFuelRequired" />
+      <ParticleEmitter particle="plasma" particlespersecond="45" copyentityangle="true" />
+      <ParticleEmitterHitStructure particle="plasmaspark" particlespersecond="90" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="700" />
+      <ParticleEmitterHitItem particle="plasmaspark" particlespersecond="90" anglemin="-40" anglemax="40" velocitymin="100" velocitymax="700" />
+      <ParticleEmitterHitCharacter particle="fleshsmoke" particlespersecond="6" anglemin="-5" anglemax="5" velocitymin="10" velocitymax="80" />
+      <sound file="%ModDir%/Content/Legacy/Items/Artifacts/alienweapon.ogg" type="OnUse" range="850.0" loop="true" />
+      <StatusEffect type="OnUse" targettype="Contained" targets="weldingtoolfuel,oxygensource,oxygeniteshard" Condition="-1.8" />
+      <StatusEffect type="OnUse" targettype="UseTarget" targets="character" Comparison="And">
+        <Affliction identifier="burn" amount="2.2" />
+        <Affliction identifier="lacerations" amount="1.0" />
+      </StatusEffect>
+      <LightComponent LightColor="204,178,255,220" Flicker="0.4" range="420">
+        <sprite texture="%ModDir%/Content/Legacy/Items/Electricity/lightsprite.png" origin="0.5,0.5" />
+      </LightComponent>
+    </RepairTool>
+    <Propulsion force="-28" usablein="both" particles="bubbles" />
+    <ItemContainer capacity="1" maxstacksize="1" hideitems="false" itempos="8,-12" containedspritedepth="0.56">
+      <Containable items="weldingtoolfuel,oxygensource,oxygeniteshard" />
+    </ItemContainer>
+    <Projectile characterusable="false" launchimpulse="80">
+      <Attack structuredamage="500" structuresoundtype="StructureBlunt">
+        <Affliction identifier="blunttrauma" strength="1000" />
+        <Affliction identifier="bleeding" strength="10" />
+      </Attack>
+      <StatusEffect type="OnImpact" target="This" condition="0" setvalue="true">
+        <Conditional Condition="gt 0" />
+        <Sound file="%ModDir%/Content/Legacy/Items/Artifacts/alienweapon.ogg" range="2000" />
+        <Explosion range="1000" structuredamage="500" force="50">
+          <Affliction identifier="blunttrauma" strength="1000" />
+          <Affliction identifier="stun" strength="10" />
+        </Explosion>
+        <Remove />
+      </StatusEffect>
+      <StatusEffect type="OnActive" target="This">
+        <ParticleEmitter particle="bubbles" anglemin="0" anglemax="360" particleamount="10" velocitymin="0" velocitymax="50" />
+      </StatusEffect>
+    </Projectile>
+  </Item>
+
+  <!-- Restored removed Barotrauma Legacy Alien Mineral: Sulphurite Shard -->
+  <Item name="" identifier="legacy_sulphuriteshard" category="Alien,Material" tags="alien,smallitem" cargocontaineridentifier="metalcrate" scale="0.7" spritecolor="235,55,45,255" impacttolerance="8" impactsoundtag="impact_rock">
+    <Price baseprice="240" sold="false" canbespecial="true">
+      <Price storeidentifier="merchantresearch" sold="true" minavailable="0" maxavailable="2" />
+    </Price>
+    <Deconstruct time="15">
+      <Item identifier="steel" />
+      <Item identifier="sulphuricacid" mincondition="0.1" />
+      <Item identifier="sulphuricacid" mincondition="0.5" />
+      <Item identifier="sulphuricacid" mincondition="0.9" />
+    </Deconstruct>
+    <Sprite texture="%ModDir%/Content/Legacy/Items/Artifacts/artifact.png" depth="0.7" sourcerect="119,0,9,32" origin="0.5,0.5" />
+    <Body width="9" height="32" density="15" />
+    <Throwable slots="Any,RightHand,LeftHand" handle1="0,-5" throwforce="4.0" aimpos="35,-10" msg="ItemMsgPickUpSelect">
+      <StatusEffect type="OnImpact" target="This" Condition="0.0" setvalue="true">
+        <Explosion range="220.0" structuredamage="35" itemdamage="40" force="6.0" flames="false" smoke="true" sparks="true">
+          <Affliction identifier="acidburn" strength="35" />
+          <Affliction identifier="stun" strength="2" />
+        </Explosion>
+      </StatusEffect>
+    </Throwable>
+  </Item>
+</Items>

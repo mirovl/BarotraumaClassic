@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<contentpackage name="Barotrauma Classic" altnames="Barotrauma Legacy Restoration" modversion="2.0.0" corepackage="False" gameversion="1.15.41.0" accentcolor="#7EA6C4">
+  <Dependency identifier="classic_dynamic_europa" ids="2532991202" isoptional="true" />
+  <Dependency identifier="classic_barotraumatic" ids="2518816103" isoptional="true" />
+  <PluginInfo file="%ModDir%/Content/PluginInfo.xml" />
+  <Particles file="%ModDir%/Content/Atmospherics/Effects.xml" />
+  <Item file="%ModDir%/Content/Diving/Diving.xml" />
+  <Item file="%ModDir%/Content/Diving/Winches.xml" />
+  <Item file="%ModDir%/Content/Diving/Towing.xml" />
+  <Item file="%ModDir%/Content/Diving/Safety.xml" />
+  <Afflictions file="%ModDir%/Content/Ocean/Exertion.xml" />
+  <Item file="%ModDir%/Content/Ocean/Devices.xml" />
+  <Item file="%ModDir%/Content/Atmospherics/Devices.xml" />
+  <Item file="%ModDir%/Content/Industry/Industry.xml" />
+  <Missions file="%ModDir%/Content/Industry/Contracts.xml" />
+  <Item file="%ModDir%/Content/Engineering/Devices.xml" />
+  <Item file="%ModDir%/Content/UniqueLegacy/LegacyUniqueMedical.xml" />
+  <Item file="%ModDir%/Content/UniqueLegacy/LegacyUniqueItems.xml" />
+  <Character file="%ModDir%/Content/UniqueLegacy/Characters/LegacyCoelanth/LegacyCoelanth.xml" />
+  <Character file="%ModDir%/Content/UniqueLegacy/Characters/LegacyCarrier/LegacyCarrier.xml" />
+  <Character file="%ModDir%/Content/UniqueLegacy/Characters/LegacyMantisClassic/LegacyMantisClassic.xml" />
+  <Item file="%ModDir%/Content/UniqueLegacy/LegacyFleetItems.xml" />
+  <BackgroundCreaturePrefabs file="%ModDir%/Content/ContentRestoration/LegacyBackgroundCreatures.xml" />
+  <Missions file="%ModDir%/Content/UniqueLegacy/LegacyUniqueMissions.xml" />
+  <RandomEvents file="%ModDir%/Content/UniqueLegacy/LegacyUniqueEvents.xml" />
+  <Submarine file="%ModDir%/Content/Submarines/Legacy/Vellamo.sub" />
+  <Submarine file="%ModDir%/Content/Submarines/Legacy/AegirMarkIII.sub" />
+  <Submarine file="%ModDir%/Content/Submarines/Legacy/Nehalennia.sub" />
+  <Submarine file="%ModDir%/Content/Submarines/Legacy/TheBlindCarp.sub" />
+  <Submarine file="%ModDir%/Content/Submarines/Legacy/TheNibbler.sub" />
+  <Text file="%ModDir%/Content/Texts/English.xml" />
+  <Text file="%ModDir%/Content/Texts/Russian.xml" />
+  <Text file="%ModDir%/Content/Texts/SimplifiedChinese.xml" />
+  <Text file="%ModDir%/Content/Texts/TraditionalChinese.xml" />
+  <Character file="%ModDir%/Content/ContentRestoration/Characters/Husk/Husk.xml" />
+  <FileGroup>
+    <Conditional dependencies="neq classic_barotraumatic,neq classic_dynamic_europa" operator="And" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Crawler/Crawler.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Crawler/ClassicCrawlerHatchlingBase.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Crawler/Crawler_hatchling.xml" />
+  </FileGroup>
+  <FileGroup>
+    <Conditional dependencies="neq classic_barotraumatic" operator="And" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Moloch/Moloch.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Charybdis/Charybdis.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Endworm/Endworm.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Fractalguardian/Fractalguardian.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/Fractalguardian2.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Tigerthresher.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Watcher/Watcher.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Endworm/ClassicDoomwormBase.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Endworm/Doomworm.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/ClassicArmedGuardianBase.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Fractalguardian2/Fractalguardian3.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/ClassicTigerthresherHatchlingBase.xml" />
+    <Character file="%ModDir%/Content/ContentRestoration/Characters/Tigerthresher/Tigerthresher_hatchling.xml" />
+  </FileGroup>
+</contentpackage>

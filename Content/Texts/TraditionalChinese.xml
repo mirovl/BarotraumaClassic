@@ -1,0 +1,651 @@
+<infotexts language="Traditional Chinese" translatedname="中文(繁體)" nowhitespace="true">
+  <legacyrestoration.packagetitle>Barotrauma Classic</legacyrestoration.packagetitle>
+  <legacyrestoration.setting.legacy_menu>經典主選單</legacyrestoration.setting.legacy_menu>
+  <legacyrestoration.setting.legacy_menu.tooltip>恢復 Legacy 的水下主選單、游動的泥偶迅猛龍、波光扭曲效果和緩緩浮現的標志。在支持的系統上也使用原版視窗圖標。</legacyrestoration.setting.legacy_menu.tooltip>
+  <legacyrestoration.setting.legacy_sprites>經典精靈圖</legacyrestoration.setting.legacy_sprites>
+  <legacyrestoration.setting.legacy_sprites.tooltip>恢復角色、生物、服裝、武器、工具、物品和炮塔的 Legacy 圖像，並適配現代版 Barotrauma。</legacyrestoration.setting.legacy_sprites.tooltip>
+  <legacyrestoration.setting.legacy_environment>經典環境</legacyrestoration.setting.legacy_environment>
+  <legacyrestoration.setting.legacy_environment.tooltip>恢復 Legacy 的潛艇內裝、墻壁、艙門、結構、遺跡、關卡背景、冰壁和浮塵。</legacyrestoration.setting.legacy_environment.tooltip>
+  <legacyrestoration.setting.legacy_ui>經典介面</legacyrestoration.setting.legacy_ui>
+  <legacyrestoration.setting.legacy_ui.tooltip>恢復 Legacy 冷峻的鋼藍色工業介面，包括 UI_Atlas 邊框、按鈕、Exo2 字型、游標和設備面板。</legacyrestoration.setting.legacy_ui.tooltip>
+  <legacyrestoration.setting.legacy_hud>經典抬頭顯示</legacyrestoration.setting.legacy_hud>
+  <legacyrestoration.setting.legacy_hud.tooltip>恢復生命、氧氣、出血和壓力指示，缺氧時的雪花噪點、受傷時的螢幕效果，以及工業風格的物品欄。</legacyrestoration.setting.legacy_hud.tooltip>
+  <legacyrestoration.setting.legacy_campaign_map>經典戰役地圖</legacyrestoration.setting.legacy_campaign_map>
+  <legacyrestoration.setting.legacy_campaign_map.tooltip>恢復歐羅巴冰面、表示航線的紅色裂紋、橙綠白三色地點標記和帶邊框的地名。</legacyrestoration.setting.legacy_campaign_map.tooltip>
+  <legacyrestoration.setting.legacy_music>經典音樂</legacyrestoration.setting.legacy_music>
+  <legacyrestoration.setting.legacy_music.tooltip>恢復 Legacy 原聲和每次播放一首曲目的規則。反應堆停機、進水、怪物、深度和遺跡均會影響選曲。</legacyrestoration.setting.legacy_music.tooltip>
+  <legacyrestoration.setting.legacy_sounds>經典音效</legacyrestoration.setting.legacy_sounds>
+  <legacyrestoration.setting.legacy_sounds.tooltip>恢復啟動低鳴、水聲、遠處的生物叫聲、冰層吱嘎聲，以及腳步、受傷、武器、物品、生物和介面音效。介面、受傷和環境音效立即切換；物品、機器和角色音效於下一回合切換。</legacyrestoration.setting.legacy_sounds.tooltip>
+  <legacyrestoration.setting.legacy_lighting>經典照明</legacyrestoration.setting.legacy_lighting>
+  <legacyrestoration.setting.legacy_lighting.tooltip>恢復陰冷的環境光、艙室之間的光線傳遞、黑暗的無照明艙室和玩家身邊的微光。</legacyrestoration.setting.legacy_lighting.tooltip>
+  <legacyrestoration.setting.legacy_rendering>經典畫面</legacyrestoration.setting.legacy_rendering>
+  <legacyrestoration.setting.legacy_rendering.tooltip>恢復清晰的視野邊界、鋼藍色水體折射及原版鏡頭縮放，關閉現代版的色差和膠片顆粒。</legacyrestoration.setting.legacy_rendering.tooltip>
+  <legacyrestoration.setting.legacy_animations>經典動作［伺服器］</legacyrestoration.setting.legacy_animations>
+  <legacyrestoration.setting.legacy_animations.tooltip>用戶端與伺服器均使用移植的 Legacy 人體動作算法，控制站立、行走、奔跑、蹲伏、游泳、攀爬及手部逆向運動學。</legacyrestoration.setting.legacy_animations.tooltip>
+  <legacyrestoration.setting.legacy_turret_mechanics>經典炮塔操控［伺服器］</legacyrestoration.setting.legacy_turret_mechanics>
+  <legacyrestoration.setting.legacy_turret_mechanics.tooltip>按住滑鼠右鍵通過潛望鏡操控炮塔。炮塔按比例直接轉動，消除彈簧式回擺；螢幕上方顯示充能和彈藥，瞄準時使用單一準星。多人游戲中同步。</legacyrestoration.setting.legacy_turret_mechanics.tooltip>
+  <legacyrestoration.setting.legacy_gameplay>經典玩法［伺服器］</legacyrestoration.setting.legacy_gameplay>
+  <legacyrestoration.setting.legacy_gameplay.tooltip>恢復 Legacy 的潛望鏡操控、鏡頭手感，以及反應堆和艇體的響應特性。多人游戲中同步。</legacyrestoration.setting.legacy_gameplay.tooltip>
+  <legacyrestoration.setting.legacy_submarines>經典潛艇［伺服器］</legacyrestoration.setting.legacy_submarines>
+  <legacyrestoration.setting.legacy_submarines.tooltip>將 2017 至 2018 年 Legacy 的 Vellamo、Aegir Mark III、Nehalennia、The Blind Carp 和 The Nibbler 加入可選或可購船隊，同時保留現代潛艇。</legacyrestoration.setting.legacy_submarines.tooltip>
+  <legacyrestoration.setting.legacy_campaign_generation>經典戰役地圖</legacyrestoration.setting.legacy_campaign_generation>
+  <legacyrestoration.setting.legacy_campaign_generation.tooltip>僅為新單人戰役生成區域航線。請在建立戰役時選擇世界大小。保留已有地圖。</legacyrestoration.setting.legacy_campaign_generation.tooltip>
+  <legacyrestoration.setting.legacy_styled_modern_content>現代內容經典配色</legacyrestoration.setting.legacy_styled_modern_content>
+  <legacyrestoration.setting.legacy_styled_modern_content.tooltip>為現代版獨有的物品、結構和生物使用低飽和鋼藍色調，並調整對比度，使其與原版畫面協調。</legacyrestoration.setting.legacy_styled_modern_content.tooltip>
+  <legacyrestoration.setting.legacy_outpost_menu>經典前哨站選單</legacyrestoration.setting.legacy_outpost_menu>
+  <legacyrestoration.setting.legacy_outpost_menu.tooltip>從統一選單進入商店、招募、任務、升級與維修、潛艇、診所和航線圖。各項服務沿用現代系統，仍可自由探索前哨站。</legacyrestoration.setting.legacy_outpost_menu.tooltip>
+  <legacyrestoration.setting.legacy_navigation>經典導航終端</legacyrestoration.setting.legacy_navigation>
+  <legacyrestoration.setting.legacy_navigation.tooltip>恢復 Legacy 導航終端佈局：左上方的自動駕駛選項、綠色速度和深度讀數、直接轉向矢量準星，並整合現代對接與聲納控制。</legacyrestoration.setting.legacy_navigation.tooltip>
+  <legacyrestoration.setting.legacy_autopilot>經典操舵與自動駕駛［伺服器］</legacyrestoration.setting.legacy_autopilot>
+  <legacyrestoration.setting.legacy_autopilot.tooltip>恢復手動操舵的即時響應、全速自動尋路、更精確的定點保持和避障，兼容現代引擎、壓載艙、對接和布線。多人游戲中同步。</legacyrestoration.setting.legacy_autopilot.tooltip>
+  <legacyrestoration.setting.legacy_sonar>經典聲納</legacyrestoration.setting.legacy_sonar>
+  <legacyrestoration.setting.legacy_sonar.tooltip>導航終端、聲納監視器和手持聲納使用原版掃描圓環、雷達疊層、回波余輝、清晰的艇體線框和脈沖音效。畫面立即切換，脈沖音效於下一回合切換。</legacyrestoration.setting.legacy_sonar.tooltip>
+  <legacyrestoration.setting.legacy_reactor_ui>經典反應堆面板</legacyrestoration.setting.legacy_reactor_ui>
+  <legacyrestoration.setting.legacy_reactor_ui.tooltip>恢復 Legacy 反應堆面板：紅黃雙色輸出與負載示波圖、橙色裂變曲線、淺藍色冷卻曲線，以及燃料棒槽旁的加減按鈕。</legacyrestoration.setting.legacy_reactor_ui.tooltip>
+  <legacyrestoration.setting.legacy_reactor_mechanics>經典反應堆機制［伺服器］</legacyrestoration.setting.legacy_reactor_mechanics>
+  <legacyrestoration.setting.legacy_reactor_mechanics.tooltip>恢復按比例變化的熱力學、預測式自動控溫和更緊迫的過熱熔毀進程，兼容現代電網、燃料棒和布線。多人游戲中同步。</legacyrestoration.setting.legacy_reactor_mechanics.tooltip>
+  <legacyrestoration.outpost.openmenu>前哨站選單</legacyrestoration.outpost.openmenu>
+  <legacyrestoration.outpost.explore>探索前哨站</legacyrestoration.outpost.explore>
+  <legacyrestoration.outpost.tab.map>地圖與任務</legacyrestoration.outpost.tab.map>
+  <legacyrestoration.outpost.tab.store>商店</legacyrestoration.outpost.tab.store>
+  <legacyrestoration.outpost.tab.crew>船員</legacyrestoration.outpost.tab.crew>
+  <legacyrestoration.outpost.tab.upgrade>升級與維修</legacyrestoration.outpost.tab.upgrade>
+  <legacyrestoration.outpost.tab.subs>潛艇</legacyrestoration.outpost.tab.subs>
+  <legacyrestoration.outpost.tab.medical>醫療</legacyrestoration.outpost.tab.medical>
+  <legacyrestoration.outpost.unavailable>此前哨站未提供這項服務</legacyrestoration.outpost.unavailable>
+  <legacyrestoration.outpost.hostile>陣營敵對，無法使用</legacyrestoration.outpost.hostile>
+  <legacyrestoration.outpost.physicalnpcs>站內可交談的人物：[count]</legacyrestoration.outpost.physicalnpcs>
+  <legacyrestoration.periscope.holdaimhint>按住 [[aim]] 操作炮塔  |  [[release] / A / D] 離開</legacyrestoration.periscope.holdaimhint>
+  <entityname.legacy_corrigodone>科利戈酮</entityname.legacy_corrigodone>
+  <entitydescription.legacy_corrigodone>木衛二聯盟的經典創傷藥物，沿用 Legacy 配方。可迅速治療外傷，不會導致阿片成癮。</entitydescription.legacy_corrigodone>
+  <entityname.legacy_erythrozine>紅氧嗪</entityname.legacy_erythrozine>
+  <entitydescription.legacy_erythrozine>經典增氧藥，用於緩解急性缺氧和輕度失血。</entitydescription.legacy_erythrozine>
+  <entityname.legacy_fibrinozine>纖凝嗪</entityname.legacy_fibrinozine>
+  <entitydescription.legacy_fibrinozine>經典促凝藥，可迅速控制嚴重出血。</entitydescription.legacy_fibrinozine>
+  <entityname.legacy_chloromydride>氯髓定</entityname.legacy_chloromydride>
+  <entitydescription.legacy_chloromydride>經典神經和心臟興奮劑，用於穩定危重船員的狀況。</entitydescription.legacy_chloromydride>
+  <entityname.legacy_auxiliorizine>輔生嗪</entityname.legacy_auxiliorizine>
+  <entitydescription.legacy_auxiliorizine>早期歐羅巴探險隊使用的強效再生興奮劑，以科利戈酮為基礎制成。</entitydescription.legacy_auxiliorizine>
+  <entityname.legacy_ancientweapon>遠古兵器</entityname.legacy_ancientweapon>
+  <entitydescription.legacy_ancientweapon>從 Legacy 找回的異星等離子發射器。裝填焊接燃料、氧氣或氧礦碎片后可連續噴射破壞力極強的等離子流，後座力很大。</entitydescription.legacy_ancientweapon>
+  <entityname.legacy_sulphuriteshard>硫晶碎片</entityname.legacy_sulphuriteshard>
+  <entitydescription.legacy_sulphuriteshard>早期歐羅巴遺跡中發現的深紅色不穩定晶體。撞擊時會碎裂並引發酸液爆炸，也可分解為濃硫酸。</entitydescription.legacy_sulphuriteshard>
+  <character.legacycoelanth>多目腔棘魚</character.legacycoelanth>
+  <character.legacycarrier>載體</character.legacycarrier>
+  <character.legacymantisclassic>經典蝦脊螳螂</character.legacymantisclassic>
+  <missionname.legacy_killcoelanth>目擊多目腔棘魚</missionname.legacy_killcoelanth>
+  <missiondescription.legacy_killcoelanth>遠程聲納在 [location1] 和 [location2] 之間發現一條沿航線獵食的深水多目腔棘魚。消滅它即可領取 [reward] 的賞金。</missiondescription.legacy_killcoelanth>
+  <missionsuccess.legacy_killcoelanth>多目腔棘魚已被消滅。</missionsuccess.legacy_killcoelanth>
+  <missionfailure.legacy_killcoelanth>未能消滅多目腔棘魚。</missionfailure.legacy_killcoelanth>
+  <missionheader0.legacy_killcoelanth>目標已消滅</missionheader0.legacy_killcoelanth>
+  <missionmessage0.legacy_killcoelanth>多目腔棘魚已死。將潛艇駛至目的地前哨站領取賞金。</missionmessage0.legacy_killcoelanth>
+  <missionsonarlabel.legacy_killcoelanth>多目腔棘魚</missionsonarlabel.legacy_killcoelanth>
+  <missionname.legacy_killcarrier>異常載體</missionname.legacy_killcarrier>
+  <missiondescription.legacy_killcarrier>有人在 [location1] 至 [location2] 的航道附近目擊了一只行為異常的生物機械載體。在它危及當地船隊之前將其摧毀。報酬為 [reward]。</missiondescription.legacy_killcarrier>
+  <missionsuccess.legacy_killcarrier>載體已被摧毀。</missionsuccess.legacy_killcarrier>
+  <missionfailure.legacy_killcarrier>未能摧毀載體。</missionfailure.legacy_killcarrier>
+  <missionheader0.legacy_killcarrier>目標已消滅</missionheader0.legacy_killcarrier>
+  <missionmessage0.legacy_killcarrier>載體已被摧毀。抵達目的地前哨站領取賞金。</missionmessage0.legacy_killcarrier>
+  <missionsonarlabel.legacy_killcarrier>載體</missionsonarlabel.legacy_killcarrier>
+  <missionname.legacy_killmantis>螳螂群</missionname.legacy_killmantis>
+  <missiondescription.legacy_killmantis>一群金甲蝦脊螳螂正在 [location1] 與 [location2] 之間伏擊過往船隻。消滅它們即可領取 [reward] 的賞金。</missiondescription.legacy_killmantis>
+  <missionsuccess.legacy_killmantis>經典蝦脊螳螂群已被消滅。</missionsuccess.legacy_killmantis>
+  <missionfailure.legacy_killmantis>未能消滅經典蝦脊螳螂群。</missionfailure.legacy_killmantis>
+  <missionheader0.legacy_killmantis>螳螂群已消滅</missionheader0.legacy_killmantis>
+  <missionmessage0.legacy_killmantis>蝦脊螳螂均已死亡。駛往目的地前哨站領取賞金。</missionmessage0.legacy_killmantis>
+  <missionsonarlabel.legacy_killmantis>經典蝦脊螳螂</missionsonarlabel.legacy_killmantis>
+  <entityname.legacy_medicalsyringe>醫用注射器</entityname.legacy_medicalsyringe>
+  <missionname.legacy_infrasonicsignal>打撈遺物</missionname.legacy_infrasonicsignal>
+  <missiondescription.legacy_infrasonicsignal>[location1] 的研究人員接收到一個次聲波信號，與此前在歐羅巴發現的異星遺物發出的信號極其相似。前往調查，嘗試取回遺物。</missiondescription.legacy_infrasonicsignal>
+  <missionsonarlabel.legacy_infrasonicsignal>次聲波信號</missionsonarlabel.legacy_infrasonicsignal>
+  <missionsuccess.legacy_infrasonicsignal>原來信號來自一只摩螺克。雖然沒有找到遺物，[location1] 的研究人員仍愿意為你清除摩螺克支付報酬。</missionsuccess.legacy_infrasonicsignal>
+  <missionheader0.legacy_infrasonicsignal>打撈遺物</missionheader0.legacy_infrasonicsignal>
+  <missionmessage0.legacy_infrasonicsignal>原來信號來自一只摩螺克。雖然沒有找到遺物，[location1] 的研究人員仍愿意為你清除摩螺克支付報酬。</missionmessage0.legacy_infrasonicsignal>
+  <missionname.legacy_missingfreighter>打撈失蹤貨船</missionname.legacy_missingfreighter>
+  <missiondescription.legacy_missingfreighter>約兩個月前，一艘小型貨船在從 [location1] 向 [location2] 運送異星材料時失蹤。人們以為它早已葬身深淵，現在它的應急信標似乎在 [location2] 附近啟動了。找到貨船並取回貨物。</missiondescription.legacy_missingfreighter>
+  <missionsonarlabel.legacy_missingfreighter>緊急信號</missionsonarlabel.legacy_missingfreighter>
+  <missionsuccess.legacy_missingfreighter>[location2] 的研究人員急切地想聽你講述遭遇的所有細節，卻似乎不愿回答有關貨船的問題。不過，他們還是給了你 1000 信用點，稱之為“辛苦費”。</missionsuccess.legacy_missingfreighter>
+  <missionheader0.legacy_missingfreighter>打撈失蹤貨船</missionheader0.legacy_missingfreighter>
+  <missionmessage0.legacy_missingfreighter>[location2] 的研究人員急切地想聽你講述遭遇的所有細節，卻似乎不愿回答有關貨船的問題。不過，他們還是給了你 1000 信用點，稱之為“辛苦費”。</missionmessage0.legacy_missingfreighter>
+  <legacyrestoration.shipdescription.vellamo>一艘佈局簡單的中型船隻，有著很長的走廊，中間沒有艙壁分隔。</legacyrestoration.shipdescription.vellamo>
+  <legacyrestoration.shipdescription.aegirmarkiii>一艘笨重的老潛艇。在為艦隊服役的數十年間，它逐步接受了現代化改裝。</legacyrestoration.shipdescription.aegirmarkiii>
+  <legacyrestoration.shipdescription.nehalennia>一艘快速緊湊的船隻，艇首裝有兩門軌道炮。</legacyrestoration.shipdescription.nehalennia>
+  <legacyrestoration.shipdescription.theblindcarp>一艘小巧快速的運輸船，因其奇特的外形和沒有舷窗而得名。</legacyrestoration.shipdescription.theblindcarp>
+  <legacyrestoration.shipdescription.thenibbler>一艘沒有武裝的小船，主要用於運送人員。</legacyrestoration.shipdescription.thenibbler>
+  <entitydescription.legacy_medicalsyringe>將藥瓶放入注射器。可手動注射，也可裝入注射器槍。</entitydescription.legacy_medicalsyringe>
+  <legacyrestoration.crew.all>全體船員</legacyrestoration.crew.all>
+  <legacyrestoration.crew.empty>沒有可選船員</legacyrestoration.crew.empty>
+  <legacyrestoration.crew.idle>暫無命令</legacyrestoration.crew.idle>
+  <legacyrestoration.crew.categoryempty>此類別沒有命令</legacyrestoration.crew.categoryempty>
+  <legacyrestoration.crew.select>請至少選擇一名船員</legacyrestoration.crew.select>
+  <legacyrestoration.crew.count>{0} 名船員</legacyrestoration.crew.count>
+  <legacyrestoration.crew.dismiss>已取消：{0}（{1}）</legacyrestoration.crew.dismiss>
+  <legacyrestoration.crew.promote>最高優先級：{0}（{1}）</legacyrestoration.crew.promote>
+  <legacyrestoration.crew.dismisscount>已取消 {0} 項命令</legacyrestoration.crew.dismisscount>
+  <legacyrestoration.crew.nodismiss>沒有可取消的命令</legacyrestoration.crew.nodismiss>
+  <legacyrestoration.crew.choose>先點擊船員卡片選擇執行者，再選擇命令。</legacyrestoration.crew.choose>
+  <legacyrestoration.crew.single>已選：{0}。點擊其他卡片可多選。</legacyrestoration.crew.single>
+  <legacyrestoration.crew.multiple>已選 {0} 名船員</legacyrestoration.crew.multiple>
+  <legacyrestoration.reactor.output>輸出：{0} kW</legacyrestoration.reactor.output>
+  <legacyrestoration.reactor.load>負載：{0} kW</legacyrestoration.reactor.load>
+  <legacyrestoration.reactor.on>供電開啟</legacyrestoration.reactor.on>
+  <legacyrestoration.reactor.off>供電關閉</legacyrestoration.reactor.off>
+  <legacyrestoration.reactor.temp>溫度：{0} °C（{1}%）</legacyrestoration.reactor.temp>
+  <legacyrestoration.reactor.lowtemp>溫度低</legacyrestoration.reactor.lowtemp>
+  <legacyrestoration.reactor.hot>過熱</legacyrestoration.reactor.hot>
+  <legacyrestoration.reactor.melt>熔毀</legacyrestoration.reactor.melt>
+  <legacyrestoration.reactor.scram>緊急停堆</legacyrestoration.reactor.scram>
+  <legacyrestoration.reactor.lowout>輸出低</legacyrestoration.reactor.lowout>
+  <legacyrestoration.reactor.highout>輸出高</legacyrestoration.reactor.highout>
+  <legacyrestoration.reactor.lowfuel>燃料不足</legacyrestoration.reactor.lowfuel>
+  <legacyrestoration.reactor.nofuel>燃料耗盡</legacyrestoration.reactor.nofuel>
+  <legacyrestoration.reactor.fission>裂變率：{0}%（目標 {1}%）</legacyrestoration.reactor.fission>
+  <legacyrestoration.reactor.turbine>渦輪／冷卻：{0}%（目標 {1}%）</legacyrestoration.reactor.turbine>
+  <legacyrestoration.graph.output>輸出 {0} kW</legacyrestoration.graph.output>
+  <legacyrestoration.graph.load>負載 {0} kW</legacyrestoration.graph.load>
+  <legacyrestoration.graph.fission>裂變 {0}%</legacyrestoration.graph.fission>
+  <legacyrestoration.graph.turbine>渦輪 {0}%</legacyrestoration.graph.turbine>
+  <legacyrestoration.nav.error>故障</legacyrestoration.nav.error>
+  <legacyrestoration.nav.auto>自動駕駛</legacyrestoration.nav.auto>
+  <legacyrestoration.nav.manual>手動</legacyrestoration.nav.manual>
+  <legacyrestoration.nav.vx>橫速：{0,5:0.0} {1}</legacyrestoration.nav.vx>
+  <legacyrestoration.nav.vy>縱速：{0,5:0.0} {1}</legacyrestoration.nav.vy>
+  <legacyrestoration.nav.depth>深度：{0}</legacyrestoration.nav.depth>
+  <legacyrestoration.nav.mode>模式：{0}</legacyrestoration.nav.mode>
+  <legacyrestoration.nav.sonar>聲納</legacyrestoration.nav.sonar>
+  <legacyrestoration.nav.compartments>艙室（水／氧氣／火情）</legacyrestoration.nav.compartments>
+  <legacyrestoration.nav.hull>艙室</legacyrestoration.nav.hull>
+  <legacyrestoration.nav.equipment>設備與電力狀態</legacyrestoration.nav.equipment>
+  <legacyrestoration.nav.fire>火情（{0}）</legacyrestoration.nav.fire>
+  <legacyrestoration.settings.packages>{0}（另有 {1} 個模組）</legacyrestoration.settings.packages>
+  <legacyrestoration.compat.multiple>啟用了多個醫療模組。</legacyrestoration.compat.multiple>
+  <legacyrestoration.compat.archived>尚未驗證舊版 Lua Neurotrauma。</legacyrestoration.compat.archived>
+  <legacyrestoration.compat.ntversion>Neurotrauma CS {0} 尚未驗證。</legacyrestoration.compat.ntversion>
+  <legacyrestoration.compat.medicalsync>醫療內容未同步。</legacyrestoration.compat.medicalsync>
+  <legacyrestoration.compat.medical>Classic 創傷、燒傷和止血治療僅影響 internaldamage、burn 和 bleeding。外科病癥由 Neurotrauma 處理。</legacyrestoration.compat.medical>
+  <legacyrestoration.compat.withheld> Classic 的通用創傷、燒傷和出血治療已停用。</legacyrestoration.compat.withheld>
+  <legacyrestoration.compat.health>病癥圖標的顯示由 Neurotrauma 決定。Classic 邊框和生命條與獨立的手術面板共存。</legacyrestoration.compat.health>
+  <legacyrestoration.compat.syringe>Classic 藥瓶和已裝藥的注射器沿用原有的消耗、發射及給藥方式。</legacyrestoration.compat.syringe>
+  <legacyrestoration.compat.animation>臥姿和輪椅動作使用 Neurotrauma 控制器，日常移動由 Classic 控制。</legacyrestoration.compat.animation>
+  <legacyrestoration.compat.competing>適配器沖突：</legacyrestoration.compat.competing>
+  <legacyrestoration.compat.package>內容包 {0} [{1}] {2}，同步內容={3}</legacyrestoration.compat.package>
+  <legacyrestoration.compat.adapters>適配器：</legacyrestoration.compat.adapters>
+  <legacyrestoration.compat.none>無</legacyrestoration.compat.none>
+  <legacyrestoration.compat.lua>Neurotrauma CS 依賴創意工坊的 LuaCs。未找到 LuaCs 包標識，請檢查運行環境。</legacyrestoration.compat.lua>
+  <legacyrestoration.compat.deversion>已檢查內容包 2.0.286。</legacyrestoration.compat.deversion>
+  <legacyrestoration.compat.deunknown>尚未驗證此組合或版本，采用保守策略。</legacyrestoration.compat.deunknown>
+  <legacyrestoration.compat.topology> 地圖尺寸、關卡、地點和進度由 Dynamic Europa 提供。</legacyrestoration.compat.topology>
+  <legacyrestoration.compat.mapdisplay>保留 Classic 的邊框與標簽，並沿用專用地圖的圖塊、圖標、航線、鏡頭范圍和指示器。</legacyrestoration.compat.mapdisplay>
+  <legacyrestoration.compat.outpost>可手動打開 Classic 地圖；到站內與人物交談可使用服務和觸發劇情。</legacyrestoration.compat.outpost>
+  <legacyrestoration.compat.crawler>DE-Wastecrawler 需要與其外觀兼容的 Crawler 骨架。基礎定義按原生內容包優先級選擇。</legacyrestoration.compat.crawler>
+  <legacyrestoration.compat.missions>保留 Classic 任務及其航線條件。</legacyrestoration.compat.missions>
+  <legacyrestoration.compat.demission>abandonedoutposthumans 由 Dynamic Europa 提供。</legacyrestoration.compat.demission>
+  <legacyrestoration.compat.btversion>已檢查源內容包 1.0.282。</legacyrestoration.compat.btversion>
+  <legacyrestoration.compat.btunknown>尚未驗證此組合或版本，已停用已知重疊替換。</legacyrestoration.compat.btunknown>
+  <legacyrestoration.compat.species> 重疊物種及依賴它們的原版變體交由原生文件組決定。保留 Classic 畫皮和三個獨有物種。</legacyrestoration.compat.species>
+  <legacyrestoration.compat.audio>即使文件名與 Classic 替換規則相同，也保留模組自帶音效。</legacyrestoration.compat.audio>
+  <legacyrestoration.compat.encounters>Barotraumatic 管理自己的事件和遭遇，另外保留 Classic 的生物遭遇及任務。</legacyrestoration.compat.encounters>
+  <legacyrestoration.compat.btmission>abandonedoutposthumans 由 Barotraumatic 提供。</legacyrestoration.compat.btmission>
+  <legacyrestoration.compat.controls>Barotraumatic 和 Neurotrauma CS 均替換 invertcontrols，使用原生內容包優先級決定定義。</legacyrestoration.compat.controls>
+  <legacyrestoration.compat.groups>創意工坊 {0} 選用了不同的角色文件。請在客戶端與伺服器啟用相同內容包，然后重新連接。</legacyrestoration.compat.groups>
+  <legacyrestoration.compat.condition>缺少病癥 {0}。</legacyrestoration.compat.condition>
+  <legacyrestoration.compat.provider>{0} 的來源或類型異常：{1}/{2}。</legacyrestoration.compat.provider>
+  <legacyrestoration.compat.network>網絡角色定義沖突。</legacyrestoration.compat.network>
+  <legacyrestoration.compat.pinned>本回合的玩法規則已鎖定。</legacyrestoration.compat.pinned>
+  <legacyrestoration.compat.lobby>使用當前大廳及內容包配置。</legacyrestoration.compat.lobby>
+  <legacyrestoration.compat.pending>內容包變更將在下一回合生效：</legacyrestoration.compat.pending>
+  <legacyrestoration.compat.nativefallback>MedicalReductions 沖突。回退至原生處理：</legacyrestoration.compat.nativefallback>
+  <legacyrestoration.compat.owner>物種 {0}：{1}（{2}）</legacyrestoration.compat.owner>
+  <legacyrestoration.compat.unavailable>物種 {0}：預制體不可用。</legacyrestoration.compat.unavailable>
+  <legacyrestoration.compat.registry>已注冊 Classic 任務 {0} 個，遭遇組 {1} 個。</legacyrestoration.compat.registry>
+  <legacyrestoration.notice.version>Barotrauma Classic 已停用。當前游戲版本為 {0}，已驗證版本為 {1}。</legacyrestoration.notice.version>
+  <legacyrestoration.notice.settings>可用設置：</legacyrestoration.notice.settings>
+  <legacyrestoration.notice.onoff>請輸入 on 或 off。</legacyrestoration.notice.onoff>
+  <legacyrestoration.notice.denied>此客戶端無法更改“{0}”。</legacyrestoration.notice.denied>
+  <legacyrestoration.notice.unknown>未知的 Barotrauma Classic 設置“{0}”。</legacyrestoration.notice.unknown>
+  <legacyrestoration.notice.refresh>已刷新 Barotrauma Classic 模塊。</legacyrestoration.notice.refresh>
+  <legacyrestoration.notice.toggled>已更改“{0}”：{1}。</legacyrestoration.notice.toggled>
+  <legacyrestoration.sign.diving>潛水</legacyrestoration.sign.diving>
+  <legacyrestoration.sign.dock>對接</legacyrestoration.sign.dock>
+  <legacyrestoration.sign.electronics>電子設備</legacyrestoration.sign.electronics>
+  <legacyrestoration.sign.floodlight>探照燈</legacyrestoration.sign.floodlight>
+  <legacyrestoration.sign.hatch>艙蓋</legacyrestoration.sign.hatch>
+  <legacyrestoration.sign.reactoroverheat>反應堆過熱</legacyrestoration.sign.reactoroverheat>
+  <legacyrestoration.sign.reactorshutdown>反應堆停機</legacyrestoration.sign.reactorshutdown>
+  <legacyrestoration.sign.resetalarm>復位警報</legacyrestoration.sign.resetalarm>
+  <legacyrestoration.sign.tools>工具</legacyrestoration.sign.tools>
+  <legacyrestoration.sign.undock>脫離對接</legacyrestoration.sign.undock>
+  <legacyrestoration.sign.airlockpump>氣閘水泵</legacyrestoration.sign.airlockpump>
+  <legacyrestoration.sign.ballast>壓載艙</legacyrestoration.sign.ballast>
+  <legacyrestoration.sign.bilgepump>艙底泵</legacyrestoration.sign.bilgepump>
+  <legacyrestoration.sign.reactorcritical>反應堆危急</legacyrestoration.sign.reactorcritical>
+  <legacyrestoration.sign.readytodock>對接就緒</legacyrestoration.sign.readytodock>
+  <legacyrestoration.sign.keelcam>艇底攝像頭</legacyrestoration.sign.keelcam>
+  <legacyrestoration.sign.sailcam>圍殼攝像頭</legacyrestoration.sign.sailcam>
+  <legacyrestoration.sign.ballastdoors>壓載艙門</legacyrestoration.sign.ballastdoors>
+  <legacyrestoration.sign.divinggear>潛水裝備</legacyrestoration.sign.divinggear>
+  <legacyrestoration.sign.divingmasks>潛水面罩</legacyrestoration.sign.divingmasks>
+  <legacyrestoration.notice.revolver>本回合使用 Classic 六膛轉輪手槍。請更新為與伺服器匹配的客戶端插件並批準載入，然后重新加入。</legacyrestoration.notice.revolver>
+  <legacyrestoration.compat.mapparams>地圖參數：{0}，{1}×{2}，關卡 {3}。</legacyrestoration.compat.mapparams>
+  <legacyrestoration.compat.legend>Native：原有行為。Yield：交由專用模組。Merge：協同工作。Conflict：定義重疊或組合未經驗證。</legacyrestoration.compat.legend>
+  <legacyrestoration.art.profile>材質風格</legacyrestoration.art.profile>
+  <legacyrestoration.art.gentle>Hybrid（柔和）</legacyrestoration.art.gentle>
+  <entityname.classicshipcomputer>艦載電腦</entityname.classicshipcomputer>
+  <entitydescription.classicshipcomputer>執行已儲存的程式。請將電源、感測器及致動器接至對應端子。</entitydescription.classicshipcomputer>
+  <entityname.classiccontroller>可程式控制器</entityname.classiccontroller>
+  <entitydescription.classiccontroller>提供四個輸入及四個輸出端子，用於可程式自動控制。需要供電。</entitydescription.classiccontroller>
+  <entityname.classicbustx>資料匯流排傳送器</entityname.classicbustx>
+  <entitydescription.classicbustx>將四路具名訊號合併至一條導線上。使用 alias 設定通道名稱。</entitydescription.classicbustx>
+  <entityname.classicbusrx>資料匯流排接收器</entityname.classicbusrx>
+  <entitydescription.classicbusrx>將匯流排導線上的具名通道分配至各輸出端子。</entitydescription.classicbusrx>
+  <entityname.classiccamera>監控攝影機</entityname.classiccamera>
+  <entitydescription.classiccamera>用於觀察艙內與艙外的有線攝影機。方向按鈕可平移取景區域。</entitydescription.classiccamera>
+  <entityname.classicvideomonitor>監視螢幕</entityname.classicvideomonitor>
+  <entitydescription.classicvideomonitor>顯示有線攝影機的即時畫面。連接多台攝影機即可切換視角。</entitydescription.classicvideomonitor>
+  <classiceng.load>讀取</classiceng.load>
+  <classiceng.save>儲存</classiceng.save>
+  <classiceng.run>執行</classiceng.run>
+  <classiceng.stop>停止</classiceng.stop>
+  <classiceng.restart>重新啟動</classiceng.restart>
+  <classiceng.next>下一台攝影機</classiceng.next>
+  <classiceng.inspect>重新整理</classiceng.inspect>
+  <classiceng.nosignal>無訊號</classiceng.nosignal>
+  <classiceng.offline>未供電或設備無法使用</classiceng.offline>
+  <classiceng.ready>就緒</classiceng.ready>
+  <classiceng.saved>程式已儲存</classiceng.saved>
+  <classiceng.running>執行中</classiceng.running>
+  <classiceng.stopped>已停止</classiceng.stopped>
+  <classiceng.autoon>自動啟動已開啟</classiceng.autoon>
+  <classiceng.autooff>自動啟動已關閉</classiceng.autooff>
+  <classiceng.stale>程式已變更，請先重新讀取。</classiceng.stale>
+  <classiceng.camerahelp>選擇方向或輸入 direction 45 平移畫面。用 name 為攝影機命名。</classiceng.camerahelp>
+  <classiceng.bushelp>使用 alias 指定通道，如 alias in1 temp 或 alias out1 temp。</classiceng.bushelp>
+  <classiceng.pin.bus_in>匯流排輸入</classiceng.pin.bus_in>
+  <classiceng.pin.bus_out>匯流排輸出</classiceng.pin.bus_out>
+  <classiceng.pin.video_in>攝影機輸入</classiceng.pin.video_in>
+  <classiceng.pin.video_out>攝影機位址</classiceng.pin.video_out>
+  <classiceng.pin.select_in>切換畫面（上升緣）</classiceng.pin.select_in>
+  <classiceng.pin.in1>輸入 1</classiceng.pin.in1>
+  <classiceng.pin.out1>輸出 1</classiceng.pin.out1>
+  <classiceng.pin.in2>輸入 2</classiceng.pin.in2>
+  <classiceng.pin.out2>輸出 2</classiceng.pin.out2>
+  <classiceng.pin.in3>輸入 3</classiceng.pin.in3>
+  <classiceng.pin.out3>輸出 3</classiceng.pin.out3>
+  <classiceng.pin.in4>輸入 4</classiceng.pin.in4>
+  <classiceng.pin.out4>輸出 4</classiceng.pin.out4>
+  <classiceng.pin.in5>輸入 5</classiceng.pin.in5>
+  <classiceng.pin.out5>輸出 5</classiceng.pin.out5>
+  <classiceng.pin.in6>輸入 6</classiceng.pin.in6>
+  <classiceng.pin.out6>輸出 6</classiceng.pin.out6>
+  <legacyrestoration.setting.classic_programs>可程式設備</legacyrestoration.setting.classic_programs>
+  <legacyrestoration.setting.classic_programs.tooltip>允許有線電腦及控制器執行程式。</legacyrestoration.setting.classic_programs.tooltip>
+  <legacyrestoration.setting.classic_bus>資料匯流排</legacyrestoration.setting.classic_bus>
+  <legacyrestoration.setting.classic_bus.tooltip>啟用有線匯流排傳送器及接收器。</legacyrestoration.setting.classic_bus.tooltip>
+  <legacyrestoration.setting.classic_cctv>影像監控</legacyrestoration.setting.classic_cctv>
+  <legacyrestoration.setting.classic_cctv.tooltip>啟用有線攝影機及監視螢幕。</legacyrestoration.setting.classic_cctv.tooltip>
+  <classiceng.error.sourcelimit>程式過長</classiceng.error.sourcelimit>
+  <classiceng.error.linelimit>敘述過多</classiceng.error.linelimit>
+  <classiceng.error.instructionbudget>已超出本次運算限額</classiceng.error.instructionbudget>
+  <classiceng.error.recursionorcalldepth>遞迴或呼叫層級過深</classiceng.error.recursionorcalldepth>
+  <classiceng.error.indentedblockrequired>需要縮排區塊</classiceng.error.indentedblockrequired>
+  <classiceng.error.unexpectedindentation>非預期的縮排</classiceng.error.unexpectedindentation>
+  <classiceng.error.indentationorlinesize>請檢查縮排及行長</classiceng.error.indentationorlinesize>
+  <classiceng.error.unexpectedtoken>非預期的語彙</classiceng.error.unexpectedtoken>
+  <classiceng.error.unexpectedcharacter>無效字元</classiceng.error.unexpectedcharacter>
+  <classiceng.error.invalidstring>字串無效</classiceng.error.invalidstring>
+  <classiceng.error.invalidescape>無效跳脫序列</classiceng.error.invalidescape>
+  <classiceng.error.numberrequired>需要數字</classiceng.error.numberrequired>
+  <classiceng.error.numericrange>數值超出範圍</classiceng.error.numericrange>
+  <classiceng.error.repeatrange>重複次數須為 0 至 32 的整數</classiceng.error.repeatrange>
+  <classiceng.error.invalidchannelormemoryname>通道名稱或記憶鍵無效</classiceng.error.invalidchannelormemoryname>
+  <classiceng.error.invalidvariable>變數名稱無效</classiceng.error.invalidvariable>
+  <classiceng.error.invalidfunction>函式無效</classiceng.error.invalidfunction>
+  <classiceng.error.functionheader>函式宣告無效</classiceng.error.functionheader>
+  <classiceng.error.returnoutsidefunction>return 不在函式內</classiceng.error.returnoutsidefunction>
+  <classiceng.error.expressionlimit>運算式過於複雜</classiceng.error.expressionlimit>
+  <classiceng.error.expectedvalue>需要一個值</classiceng.error.expectedvalue>
+  <classiceng.error.incompleteordeepexpression>運算式不完整或巢狀過深</classiceng.error.incompleteordeepexpression>
+  <classiceng.error.argumentlimit>引數過多</classiceng.error.argumentlimit>
+  <classiceng.error.variablelimit>變數過多</classiceng.error.variablelimit>
+  <classiceng.error.entrylimit>項目過多</classiceng.error.entrylimit>
+  <classiceng.error.stringlimit>字串過長</classiceng.error.stringlimit>
+  <classiceng.error.emptyprogram>程式為空</classiceng.error.emptyprogram>
+  <classiceng.error.unknowncommand>未知指令</classiceng.error.unknowncommand>
+  <classiceng.error.invalidtext>無效文字</classiceng.error.invalidtext>
+  <classiceng.error.namelimit>設備名稱無效或過長</classiceng.error.namelimit>
+  <classiceng.error.duplicatechannel>通道名稱已使用</classiceng.error.duplicatechannel>
+  <classiceng.error.angleindegrees>請輸入以度為單位的有限角度</classiceng.error.angleindegrees>
+  <classiceng.error.unknownoutput>未知輸出</classiceng.error.unknownoutput>
+  <classiceng.error.unknown>未知變數</classiceng.error.unknown>
+  <classiceng.error.functionorargumentcount>未知函式或引數數量錯誤</classiceng.error.functionorargumentcount>
+  <classiceng.error.line>行</classiceng.error.line>
+  <classiceng.panleft>向左</classiceng.panleft>
+  <classiceng.panup>向上</classiceng.panup>
+  <classiceng.pancenter>置中</classiceng.pancenter>
+  <classiceng.pandown>向下</classiceng.pandown>
+  <classiceng.panright>向右</classiceng.panright>
+  <classiceng.cameras>攝影機</classiceng.cameras>
+  <entityname.classicoredrill>舷外旋轉鑽機</entityname.classicoredrill>
+  <entitydescription.classicoredrill>安裝在艇殼外側並接通電源，可開採礦芯、鑽穿冰障和洞壁。六格料斗需手動清空。</entitydescription.classicoredrill>
+  <entityname.classicorewasher>礦石破碎分選機</entityname.classicorewasher>
+  <entitydescription.classicorewasher>將緻密的鐵礦芯和銅礦芯加工成金屬。請在料倉中為成品留出空間。</entitydescription.classicorewasher>
+  <entityname.classicironcore>鐵礦芯</entityname.classicironcore>
+  <entitydescription.classicironcore>富含鐵的緻密礦芯。旋轉鑽機比手持切割器開採得更快。</entitydescription.classicironcore>
+  <entityname.classiccoppercore>銅礦芯</entityname.classiccoppercore>
+  <entitydescription.classiccoppercore>堅硬的含銅礦芯，可用工業分選機加工。</entitydescription.classiccoppercore>
+  <classicindustry.drive>驅動開關</classicindustry.drive>
+  <classicindustry.bearing>鑽進角度 (°)</classicindustry.bearing>
+  <classicindustry.set_state>驅動開關 (0/1)</classicindustry.set_state>
+  <classicindustry.set_direction>設定角度 (°)</classicindustry.set_direction>
+  <classicindustry.active_out>運轉中 (0/1)</classicindustry.active_out>
+  <classicindustry.progress_out>工作進度 (%)</classicindustry.progress_out>
+  <classicindustry.fill_out>料倉占用率 (%)</classicindustry.fill_out>
+  <classicindustry.status.idle>已停止</classicindustry.status.idle>
+  <classicindustry.status.searching>等待物料</classicindustry.status.searching>
+  <classicindustry.status.cutting>鑽進中</classicindustry.status.cutting>
+  <classicindustry.status.full>料倉已滿</classicindustry.status.full>
+  <classicindustry.status.milling>正在分選</classicindustry.status.milling>
+  <classicindustry.status.salvaging>正在回收廢料</classicindustry.status.salvaging>
+  <legacyrestoration.setting.classic_spatial_water>艙內水流模擬</legacyrestoration.setting.classic_spatial_water>
+  <legacyrestoration.setting.classic_spatial_water.tooltip>在單人遊戲中模擬水面、艙內水流及其對潛艇縱傾的影響。</legacyrestoration.setting.classic_spatial_water.tooltip>
+  <legacyrestoration.setting.classic_spatial_gas>煙霧與蒸汽擴散</legacyrestoration.setting.classic_spatial_gas>
+  <legacyrestoration.setting.classic_spatial_gas.tooltip>在單人遊戲中模擬煙霧、熱量與蒸汽透過開放通道的傳播。</legacyrestoration.setting.classic_spatial_gas.tooltip>
+  <legacyrestoration.setting.classic_terrain_deformation>鑽掘洞壁</legacyrestoration.setting.classic_terrain_deformation>
+  <legacyrestoration.setting.classic_terrain_deformation.tooltip>單人遊戲中可用電漿切割器、鑽機和圓盤鋸切削保護區外的岩石。切口保留至本關卡卸載。</legacyrestoration.setting.classic_terrain_deformation.tooltip>
+  <legacyrestoration.setting.classic_industry>深海工業</legacyrestoration.setting.classic_industry>
+  <legacyrestoration.setting.classic_industry.tooltip>啟用鑽機和礦石分選機。停機後仍可取出存料。</legacyrestoration.setting.classic_industry.tooltip>
+  <missionname.classiccoresurvey>鐵礦脈取樣</missionname.classiccoresurvey>
+  <missiondescription.classiccoresurvey>採集三個完整的鐵礦芯，運至目的地查驗。勘測結束後，樣品歸船員所有。</missiondescription.classiccoresurvey>
+  <missionheader0.classiccoresurvey>勘探座標</missionheader0.classiccoresurvey>
+  <missionmessage0.classiccoresurvey>礦床已在聲納上標出。將三個樣品全部帶回潛艇。</missionmessage0.classiccoresurvey>
+  <missionsuccess.classiccoresurvey>勘探隊已登記礦芯。現在可以加工樣品了。</missionsuccess.classiccoresurvey>
+  <missionfailure.classiccoresurvey>勘探隊未收到樣品。</missionfailure.classiccoresurvey>
+  <entityname.classicairvent>通風機組</entityname.classicairvent>
+  <entityname.classicairpump>氣泵</entityname.classicairpump>
+  <entityname.classicairfilter>空氣洗滌器</entityname.classicairfilter>
+  <entityname.classicairmanualvalve>手動氣閥</entityname.classicairmanualvalve>
+  <entityname.classicairelectricvalve>電動氣閥</entityname.classicairelectricvalve>
+  <entityname.classicairtee>三通管</entityname.classicairtee>
+  <entityname.classicairgassensor>氣體分析儀</entityname.classicairgassensor>
+  <entityname.classicairbarometer>氣壓感測器</entityname.classicairbarometer>
+  <entityname.classicairthermometer>艙室溫度感測器</entityname.classicairthermometer>
+  <entityname.classicairheater>艙室加熱器</entityname.classicairheater>
+  <entityname.classicairsuppressor>固定式滅火裝置</entityname.classicairsuppressor>
+  <entityname.classicairmonitor>大氣監視器</entityname.classicairmonitor>
+  <entityname.classicairpipe>輸氣管</entityname.classicairpipe>
+  <entitydescription.classicairvent>在本艙室與連接的管道之間交換空氣。通風管線兩端各需一台。</entitydescription.classicairvent>
+  <entitydescription.classicairpump>將氣體從入口泵至出口。需要電力，背壓過高時停轉。</entitydescription.classicairpump>
+  <entitydescription.classicairfilter>從管道氣體中濾除二氧化碳與煙塵。請裝入碳並在耗盡後更換。</entitydescription.classicairfilter>
+  <entitydescription.classicairmanualvalve>調整手輪開度可限制或切斷氣流。</entitydescription.classicairmanualvalve>
+  <entitydescription.classicairelectricvalve>可在面板或透過訊號調節開度。斷電時關閉。</entitydescription.classicairelectricvalve>
+  <entitydescription.classicairtee>無需供電，可匯合最多三根管道。</entitydescription.classicairtee>
+  <entitydescription.classicairgassensor>測量氧氣、二氧化碳與煙塵。將取樣輸出連接至大氣監視器。</entitydescription.classicairgassensor>
+  <entitydescription.classicairbarometer>以千帕為單位輸出艙內氣壓。</entitydescription.classicairbarometer>
+  <entitydescription.classicairthermometer>輸出艙室溫度，單位為攝氏度。</entitydescription.classicairthermometer>
+  <entitydescription.classicairheater>將艙室加熱至設定溫度。</entitydescription.classicairheater>
+  <entitydescription.classicairsuppressor>裝入滅火器。啟用後在艙內起火時釋放滅火劑。</entitydescription.classicairsuppressor>
+  <entitydescription.classicairmonitor>顯示透過線路連接的氣體分析儀的最新取樣。</entitydescription.classicairmonitor>
+  <entitydescription.classicairpipe>用螺絲起子將管道鋪設於兩個氣口之間。受損管道可能從接頭漏氣。</entitydescription.classicairpipe>
+  <classicair.drive>啟用設備</classicair.drive>
+  <classicair.armed>已就緒</classicair.armed>
+  <classicair.standby>待機／無取樣</classicair.standby>
+  <classicair.pipe_in>進氣口</classicair.pipe_in>
+  <classicair.pipe_out>出氣口</classicair.pipe_out>
+  <classicair.pipe_branch>支路氣口</classicair.pipe_branch>
+  <classicair.set_state>啟用（0/1）</classicair.set_state>
+  <classicair.set_valve>設定閥門開度（%）</classicair.set_valve>
+  <classicair.set_temperature>溫度設定值（°C）</classicair.set_temperature>
+  <classicair.sample_in>取樣輸入</classicair.sample_in>
+  <classicair.sample_out>大氣取樣</classicair.sample_out>
+  <classicair.oxygen_out>氧氣（%）</classicair.oxygen_out>
+  <classicair.co2_out>二氧化碳（%）</classicair.co2_out>
+  <classicair.smoke_out>煙塵（%）</classicair.smoke_out>
+  <classicair.pressure_out>氣壓（kPa）</classicair.pressure_out>
+  <classicair.temperature_out>溫度（°C）</classicair.temperature_out>
+  <classicair.flow_out>氣體流量（單位/秒）</classicair.flow_out>
+  <classicair.valve_out>閥門開度（%）</classicair.valve_out>
+  <classicair.filter_out>濾芯餘量（%）</classicair.filter_out>
+  <classicair.alarm_out>大氣警報（0/1）</classicair.alarm_out>
+  <legacyrestoration.setting.classic_atmosphere>擴充大氣模擬</legacyrestoration.setting.classic_atmosphere>
+  <legacyrestoration.setting.classic_atmosphere.tooltip>在安裝了大氣設備的潛艇上模擬氣體成分和壓力。</legacyrestoration.setting.classic_atmosphere.tooltip>
+  <legacyrestoration.setting.classic_pipes>輸氣管網</legacyrestoration.setting.classic_pipes>
+  <legacyrestoration.setting.classic_pipes.tooltip>允許氣體在實際連接的管件之間輸送。</legacyrestoration.setting.classic_pipes.tooltip>
+  <legacyrestoration.setting.classic_temperature>艙室溫度</legacyrestoration.setting.classic_temperature>
+  <legacyrestoration.setting.classic_temperature.tooltip>模擬設備、水、通風與火災帶來的熱交換。</legacyrestoration.setting.classic_temperature.tooltip>
+  <legacyrestoration.setting.classic_smoke>煙塵與滅火</legacyrestoration.setting.classic_smoke>
+  <legacyrestoration.setting.classic_smoke.tooltip>模擬持續煙塵並啟用固定滅火裝置。</legacyrestoration.setting.classic_smoke.tooltip>
+  <legacyrestoration.setting.classic_showpipes>顯示氣管</legacyrestoration.setting.classic_showpipes>
+  <legacyrestoration.setting.classic_showpipes.tooltip>顯示遊戲世界中的管線走向。編輯時一律可見。</legacyrestoration.setting.classic_showpipes.tooltip>
+  <legacyrestoration.setting.classic_hull_roll>潛艇動力學</legacyrestoration.setting.classic_hull_roll>
+  <legacyrestoration.setting.classic_hull_roll.tooltip>在單人遊戲中啟用物理縱傾、分布浮力及艙內慣性。</legacyrestoration.setting.classic_hull_roll.tooltip>
+  <entityname.classiccurrentmeter>洋流感測器</entityname.classiccurrentmeter>
+  <entitydescription.classiccurrentmeter>測量外部 Classic 洋流，單位為公尺/秒。方向從正東向正北遞增。</entitydescription.classiccurrentmeter>
+  <legacyrestoration.setting.classic_dynamic_ocean>動態海洋</legacyrestoration.setting.classic_dynamic_ocean>
+  <legacyrestoration.setting.classic_dynamic_ocean.tooltip>在單人遊戲中，外部洋流會影響未對接的潛艇、游泳者和散落物品。</legacyrestoration.setting.classic_dynamic_ocean.tooltip>
+  <classicocean.velocity_x>向東分量 (+X)</classicocean.velocity_x>
+  <classicocean.velocity_y>向北分量 (+Y)</classicocean.velocity_y>
+  <classicocean.speed_out>流速（公尺/秒）</classicocean.speed_out>
+  <classicocean.direction_out>流向（°）</classicocean.direction_out>
+  <legacyrestoration.setting.classic_rope_physics>纜繩物理</legacyrestoration.setting.classic_rope_physics>
+    <legacyrestoration.setting.classic_rope_physics.tooltip>在單人遊戲中啟用纜繩模擬。關閉時會斷開所有已連接的纜繩。</legacyrestoration.setting.classic_rope_physics.tooltip>
+    <legacyrestoration.setting.classic_wide_roll>整圈翻轉</legacyrestoration.setting.classic_wide_roll>
+  <legacyrestoration.setting.classic_wide_roll.tooltip>允許在單人遊戲中傾斜超過 12° 並完成整圈翻轉。</legacyrestoration.setting.classic_wide_roll.tooltip>
+  <entityname.classicinclinometer>傾角儀</entityname.classicinclinometer>
+  <entitydescription.classicinclinometer>通電後顯示艇體傾角、角速度，以及沿甲板與朝向艙頂的加速度。</entitydescription.classicinclinometer>
+  <classicdynamics.angle_out>艇體傾角（°）</classicdynamics.angle_out>
+  <classicdynamics.angular_velocity>角速度（°/秒）</classicdynamics.angular_velocity>
+  <classicdynamics.acceleration_x>縱向加速度（公尺/秒²）</classicdynamics.acceleration_x>
+  <classicdynamics.acceleration_y>垂直加速度（公尺/秒²）</classicdynamics.acceleration_y>
+  <classicdynamics.dock.approach>正在接近對接口，自動調平艇體。</classicdynamics.dock.approach>
+  <classicdynamics.dock.ready>艇體已調平。請對準接口並按下對接按鈕。</classicdynamics.dock.ready>
+  <classicdynamics.dock.align>已要求對接，正在調平艇體。</classicdynamics.dock.align>
+  <classicdynamics.dock.blocked>對接受阻。請操縱潛艇遠離障礙物。</classicdynamics.dock.blocked>
+  <classicdynamics.dock.expired>對接已取消。請確認周圍有足夠空間，再將對接口靠近。</classicdynamics.dock.expired>
+  <entityname.classicdiscsaw>舊式圓鋸</entityname.classicdiscsaw>
+  <entitydescription.classicdiscsaw>已安裝的舊式圓鋸可在料斗中裝入動力電池。拆下後可回收材料。新圓鋸須在前哨站的武器改裝選單安裝。</entitydescription.classicdiscsaw>
+  <entityname.classiccaverock>洞穴碎岩</entityname.classiccaverock>
+  <entitydescription.classiccaverock>開鑿洞壁時回收的廉價岩塊。</entitydescription.classiccaverock>
+  <entityname.classiccaveice>洞穴冰塊</entityname.classiccaveice>
+  <entitydescription.classiccaveice>從冰洞中採得的冰塊。</entitydescription.classiccaveice>
+  <entityname.classicdiscsawturret>工業圓鋸砲塔</entityname.classicdiscsawturret>
+  <entitydescription.classicdiscsawturret>在前哨站的武器改裝選單訂購。將動力電池放入相連的電磁砲裝彈器，透過潛望鏡操作圓鋸。更換武器前請清空料斗。</entitydescription.classicdiscsawturret>
+  <classicindustry.rockwork>切割岩壁</classicindustry.rockwork>
+  <entityname.classicsawpowerpack>工業圓鋸動力電池</entityname.classicsawpowerpack>
+  <entitydescription.classicsawpowerpack>重型可更換電池。裝入與圓鋸相連的電磁砲裝彈器，在通電的充電站充電。</entitydescription.classicsawpowerpack>
+  <classicindustry.packcharge>電池電量</classicindustry.packcharge>
+  <legacyrestoration.setting.classic_ocean_random>每回合隨機洋流</legacyrestoration.setting.classic_ocean_random>
+  <legacyrestoration.setting.classic_ocean_random.tooltip>每次開始或重試時產生新洋流種子。下回合生效。</legacyrestoration.setting.classic_ocean_random.tooltip>
+  <legacyrestoration.setting.classic_ocean_strength>洋流強度</legacyrestoration.setting.classic_ocean_strength>
+  <legacyrestoration.setting.classic_ocean_strength.tooltip>海水流速倍率。預設值為 1。</legacyrestoration.setting.classic_ocean_strength.tooltip>
+  <legacyrestoration.setting.classic_ocean_rate>洋流變化速度</legacyrestoration.setting.classic_ocean_rate>
+  <legacyrestoration.setting.classic_ocean_rate.tooltip>零表示水流模式不隨時間變化。</legacyrestoration.setting.classic_ocean_rate.tooltip>
+  <legacyrestoration.setting.classic_ocean_noise>紊流</legacyrestoration.setting.classic_ocean_noise>
+  <legacyrestoration.setting.classic_ocean_noise.tooltip>調整局部流速和方向的波動。</legacyrestoration.setting.classic_ocean_noise.tooltip>
+  <legacyrestoration.setting.classic_ocean_vertical>垂直洋流</legacyrestoration.setting.classic_ocean_vertical>
+  <legacyrestoration.setting.classic_ocean_vertical.tooltip>允許艇外出現上升和下降水流。</legacyrestoration.setting.classic_ocean_vertical.tooltip>
+  <legacyrestoration.setting.classic_ocean_environment>洋流環境影響</legacyrestoration.setting.classic_ocean_environment>
+  <legacyrestoration.setting.classic_ocean_environment.tooltip>影響艇外游泳者和散落物品。</legacyrestoration.setting.classic_ocean_environment.tooltip>
+  <legacyrestoration.setting.classic_ocean_visual>漂浮微粒</legacyrestoration.setting.classic_ocean_visual>
+  <legacyrestoration.setting.classic_ocean_visual.tooltip>顯示艇外潛水員附近的水流痕跡。</legacyrestoration.setting.classic_ocean_visual.tooltip>
+  <entityname.classicsafetytether>安全繩</entityname.classicsafetytether>
+  <entitydescription.classicsafetytether>16 公尺。瞄準附近的錨點、隊友或貨物並使用。放入腰帶欄可騰出雙手。按 J 解開。</entitydescription.classicsafetytether>
+  <entityname.classicoxygenhose>供氧軟管</entityname.classicoxygenhose>
+  <entitydescription.classicoxygenhose>18 公尺。穿好潛水服後連接通電的支援站。請備好氧氣瓶。</entitydescription.classicoxygenhose>
+  <entityname.classicutilityline>多用途潛水臍帶纜</entityname.classicutilityline>
+  <entitydescription.classicutilityline>24 公尺。提供安全繩、氧氣及最高 60 千瓦供電。手持工作燈消耗 12 千瓦。</entitydescription.classicutilityline>
+  <entityname.classicdiveanchor>潛水錨點</entityname.classicdiveanchor>
+  <entitydescription.classicdiveanchor>安裝在牆壁或外殼上。將繩索扣在第二個錨點上即可固定。從第二個插槽取回。</entitydescription.classicdiveanchor>
+  <entityname.classicdivereel>手動潛水捲盤</entityname.classicdivereel>
+  <entitydescription.classicdivereel>按住瞄準和使用收繩，同時按住奔跑放繩。過載時離合器打滑。</entitydescription.classicdivereel>
+  <entityname.classicdivestation>潛水員支援站</entityname.classicdivestation>
+  <entitydescription.classicdivestation>安裝在艙內並接電。從 pipe_in 輸入清潔空氣或插入氧氣瓶。雙介面，基礎功耗 90 千瓦。</entitydescription.classicdivestation>
+  <classicdive.on>纜繩已連接</classicdive.on>
+  <classicdive.off>已斷開</classicdive.off>
+  <classicdive.snap>纜繩過載斷開</classicdive.snap>
+  <classicdive.pinch>纜繩受夾已釋放</classicdive.pinch>
+  <classicdive.busy>連接點已占用</classicdive.busy>
+  <classicdive.blocked>路徑受阻或長度不足</classicdive.blocked>
+  <classicdive.needstation>請瞄準已安裝的支援站</classicdive.needstation>
+  <classicdive.needsuit>請穿潛水服</classicdive.needsuit>
+  <classicdive.target>瞄準附近的錨點、潛水員或貨物</classicdive.target>
+  <classicdive.inactive>需單人遊戲並啟用繩索物理</classicdive.inactive>
+  <classicdive.wind>瞄準 + 使用收繩。按住 Y 放繩。</classicdive.wind>
+  <classicdive.aim>瞄準並使用以連接或釋放</classicdive.aim>
+  <classicdive.reserve>供氧中斷</classicdive.reserve>
+  <classicdive.drop>脫離</classicdive.drop>
+  <classicdive.pipe>管線</classicdive.pipe>
+  <classicdive.nopower>供氧站無電</classicdive.nopower>
+  <classicdive.divers_out>已連接潛水員數</classicdive.divers_out>
+  <classicdive.supply_out>供氧人數</classicdive.supply_out>
+  <classicdive.oxygen_out>氧氣可用</classicdive.oxygen_out>
+  <classicdive.load_out>負載（千瓦）</classicdive.load_out>
+  <classicdive.tension_out>最大張力（牛）</classicdive.tension_out>
+  <classicdive.alarm_out>供氧故障</classicdive.alarm_out>
+  <entityname.classicrescuewinch>救援絞車</entityname.classicrescuewinch>
+  <entitydescription.classicrescuewinch>12 公尺。安裝後接通電源並掛上繩索。使用軟管時將供氧站的 service_out 接至 service_in。</entitydescription.classicrescuewinch>
+  <entityname.classicindustrialwinch>工業絞車</entityname.classicindustrialwinch>
+  <entitydescription.classicindustrialwinch>24 公尺捲筒。將繩索掛在絞車上，再掛到散裝貨物上。軟管需要有線連接的供氧站。</entitydescription.classicindustrialwinch>
+  <classicdive.first>Y 連接短繩。瞄準 + 使用連接全長繩索。</classicdive.first>
+  <classicdive.second>Y 更換錨點或固定貨物。J 解除連接。</classicdive.second>
+  <classicdive.place>瞄準內壁或外殼並使用以安裝。</classicdive.place>
+  <classicdive.connect>未連接。穿上潛水衣，瞄準通電的供氧站或已連接的絞車並使用。</classicdive.connect>
+  <classicdive.jumper>連接供氧站 service_out 與絞車 service_in</classicdive.jumper>
+  <classicdive.consumption>實際功耗</classicdive.consumption>
+  <classicdive.consumer>無相容用電器</classicdive.consumer>
+  <classicdive.damaged>已損壞</classicdive.damaged>
+  <classicdive.reservehint>檢查供氧站氣瓶和電源。手持複合纜可照明。</classicdive.reservehint>
+  <classicdive.drum>用絞車面板收放。瞄準隊友並使用可轉交繩頭。</classicdive.drum>
+  <classicdive.returnline>再次使用以收回繩索。</classicdive.returnline>
+  <classicdive.switchoff>供氧站已關閉</classicdive.switchoff>
+  <classicdive.wrongbottle>檢查潛水衣氣瓶類型</classicdive.wrongbottle>
+  <classicdive.dirty>氣體不合格，裝入氧氣瓶</classicdive.dirty>
+  <classicdive.empty>無氧氣，檢查氣瓶或管道</classicdive.empty>
+  <classicwinch.service_in>供氧站介面</classicwinch.service_in>
+  <classicwinch.service_out>絞車介面</classicwinch.service_out>
+  <classicwinch.set_mode>設定模式</classicwinch.set_mode>
+  <classicwinch.set_length>設定長度 (m)</classicwinch.set_length>
+  <classicwinch.set_tension>設定張力 (N)</classicwinch.set_tension>
+  <classicwinch.retract_in>收繩</classicwinch.retract_in>
+  <classicwinch.extend_in>放繩</classicwinch.extend_in>
+  <classicwinch.stop_in>急停</classicwinch.stop_in>
+  <classicwinch.release_in>脫鉤</classicwinch.release_in>
+  <classicwinch.mode_out>模式</classicwinch.mode_out>
+  <classicwinch.length_out>長度 (m)</classicwinch.length_out>
+  <classicwinch.tension_out>拉力 (N)</classicwinch.tension_out>
+  <classicwinch.speed_out>收繩速度 (m/s)</classicwinch.speed_out>
+  <classicwinch.brake_out>煞車</classicwinch.brake_out>
+  <classicwinch.load_out>功耗 (kW)</classicwinch.load_out>
+  <classicwinch.connected_out>已連接</classicwinch.connected_out>
+  <classicwinch.alarm_out>警報</classicwinch.alarm_out>
+  <classicwinch.line>長度</classicwinch.line>
+  <classicwinch.goal>設定</classicwinch.goal>
+  <classicwinch.force>拉力 / 上限</classicwinch.force>
+  <classicwinch.speed>收放速度</classicwinch.speed>
+  <classicwinch.in>收繩</classicwinch.in>
+  <classicwinch.out>放繩</classicwinch.out>
+  <classicwinch.length>定長</classicwinch.length>
+  <classicwinch.tension>恆張力</classicwinch.tension>
+  <classicwinch.free>自由放繩</classicwinch.free>
+  <classicwinch.rescue>救援</classicwinch.rescue>
+  <classicwinch.stop>停止</classicwinch.stop>
+  <classicwinch.release>脫鉤</classicwinch.release>
+  <classicwinch.empty>請掛繩</classicwinch.empty>
+  <classicwinch.braked>已煞車</classicwinch.braked>
+  <classicwinch.running>已鬆閘</classicwinch.running>
+  <classicwinch.off>物理關閉</classicwinch.off>
+  <classicwinch.estop>急停</classicwinch.estop>
+  <classicwinch.unpowered>無電源</classicwinch.unpowered>
+  <classicwinch.broken>損壞</classicwinch.broken>
+  <classicwinch.blocked>路徑受阻</classicwinch.blocked>
+  <classicwinch.limit>到達極限</classicwinch.limit>
+  <classicwinch.overload>過載</classicwinch.overload>
+  <classicwinch.pinch>夾住</classicwinch.pinch>
+  <classicwinch.released>已脫鉤</classicwinch.released>
+  <classicwinch.held>保持</classicwinch.held>
+  <classicwinch.none>就緒</classicwinch.none>
+  <entityname.classictowline>強化拖纜</entityname.classictowline>
+  <entityname.classictoweye>拖曳吊耳</entityname.classictoweye>
+  <entityname.classictowwinch>工業拖曳絞車</entityname.classictowwinch>
+  <entityname.classicliftbag>小型浮力袋</entityname.classicliftbag>
+  <entityname.classicheavyliftbag>工業浮力袋</entityname.classicheavyliftbag>
+  <entitydescription.classictowline>40 米 · 72 千牛。先瞄準絞車使用，再瞄準另一艘未對接船的吊耳或貨物使用。</entitydescription.classictowline>
+  <entitydescription.classictoweye>安裝在外殼上。取出槽內的拖纜即可斷開。</entitydescription.classictoweye>
+  <entitydescription.classictowwinch>捲筒 40 米 · 52 千牛 · 1.35 米/秒。連接 power_in。遠離受力纜繩。</entitydescription.classictowwinch>
+  <entitydescription.classicliftbag>最高 70 牛。裝入氧氣瓶或靠近通電的潛水站。瞄準貨物使用，指向袋子調節。</entitydescription.classicliftbag>
+  <entitydescription.classicheavyliftbag>最高 320 牛。重物可安裝多個。用氧氣瓶或潛水站充氣。指向袋子調節。</entitydescription.classicheavyliftbag>
+  <classicdive.towfirst>瞄準拖曳絞車、工業絞車或吊耳使用</classicdive.towfirst>
+  <classicdive.towsecond>對另一艘船的吊耳或貨物使用 · J 斷開</classicdive.towsecond>
+  <classicdive.towinvalid>需要兩艘可移動的獨立船隻。請先解除對接。</classicdive.towinvalid>
+  <classicdive.liftselect>瞄準附近的可移動貨物使用</classicdive.liftselect>
+  <classicdive.liftvalve>上鍵充氣   下鍵放氣</classicdive.liftvalve>
+  <classicdive.liftgas>裝入氧氣瓶或靠近運作中的潛水站</classicdive.liftgas>
+  <classicdive.puncture>洩漏 · 需要維修</classicdive.puncture>
+  <legacyrestoration.setting.classic_crew_safety>船員穩定性</legacyrestoration.setting.classic_crew_safety>
+  <legacyrestoration.setting.classic_crew_safety.tooltip>單人遊戲中依地面傾角調整平衡，撞擊時可能跌倒，可抓住扶手。</legacyrestoration.setting.classic_crew_safety.tooltip>
+  <entityname.classichandrail>水平扶手</entityname.classichandrail>
+  <entityname.classicverticalrail>垂直扶手</entityname.classicverticalrail>
+  <entitydescription.classichandrail>安裝在艙內胸口高度。空出一隻手，指向扶手後按 G 抓住，再按一次鬆開。</entitydescription.classichandrail>
+  <entitydescription.classicverticalrail>安裝在通道旁。按 G 抓住或鬆開。上下移動可改變抓握位置。</entitydescription.classicverticalrail>
+  <classicdive.grip>G - 抓住扶手</classicdive.grip>
+  <classicdive.letgo>G - 鬆開扶手</classicdive.letgo>
+  <classicdive.lashed>貨物已固定。從錨點取出繩索即可鬆開。</classicdive.lashed>
+  <classicdive.manual>L + 滾輪或 [ / ] · 收緊鬆繩 / 放繩</classicdive.manual>
+  <classicdive.manualblocked>繩索受力。請使用捲盤或絞車牽引。</classicdive.manualblocked>
+  <classicdive.quick>Y · 連接游標處的目標。在本艇錨點使用短繩。</classicdive.quick>
+  <legacyrestoration.setting.classic_stamina>體力</legacyrestoration.setting.classic_stamina>
+  <legacyrestoration.setting.classic_stamina.tooltip>奔跑和重體力勞動會消耗體力。步行或停下即可恢復。</legacyrestoration.setting.classic_stamina.tooltip>
+  <legacyrestoration.setting.classic_stamina_always>一律顯示舊版體力條</legacyrestoration.setting.classic_stamina_always>
+  <legacyrestoration.setting.classic_stamina_always.tooltip>在舊版體力條模式下，休息時也顯示體力條。</legacyrestoration.setting.classic_stamina_always.tooltip>
+  <legacyrestoration.setting.classic_fatigue>累積疲勞</legacyrestoration.setting.classic_fatigue>
+  <legacyrestoration.setting.classic_fatigue.tooltip>長時間用力會降低體力上限並減慢恢復速度。可在健康面板查看疲勞程度。躺在床鋪上可更快消除疲勞。</legacyrestoration.setting.classic_fatigue.tooltip>
+  <legacyrestoration.setting.classic_effort_oxygen>體力消耗與耗氧量</legacyrestoration.setting.classic_effort_oxygen>
+  <legacyrestoration.setting.classic_effort_oxygen.tooltip>單人遊戲中，劇烈活動最多會使耗氧量增加 16%。</legacyrestoration.setting.classic_effort_oxygen.tooltip>
+  <classicenergy.stamina>體力</classicenergy.stamina>
+  <classicenergy.fatigue>疲勞</classicenergy.fatigue>
+  <legacyrestoration.setting.classic_limp>受傷步態</legacyrestoration.setting.classic_limp>
+  <legacyrestoration.setting.classic_limp.tooltip>單人遊戲中，Classic 會依腿傷和健康狀況調整步幅與姿勢。</legacyrestoration.setting.classic_limp.tooltip>
+  <legacyrestoration.setting.classic_injury_effects>健康與體能</legacyrestoration.setting.classic_injury_effects>
+  <legacyrestoration.setting.classic_injury_effects.tooltip>單人遊戲中，受傷會影響耐力、移動、平衡、抓握扶手和手動收繩。</legacyrestoration.setting.classic_injury_effects.tooltip>
+  <legacyrestoration.setting.classic_psychosis>擴充精神病症狀</legacyrestoration.setting.classic_psychosis>
+  <legacyrestoration.setting.classic_psychosis.tooltip>在單人遊戲中，精神病會引發個人幻視和幻聽。關閉後立即清除這些額外效果。</legacyrestoration.setting.classic_psychosis.tooltip>
+  <legacyrestoration.setting.classic_psych_instruments>虛假儀表讀數</legacyrestoration.setting.classic_psych_instruments>
+  <legacyrestoration.setting.classic_psych_instruments.tooltip>你的儀表和監視畫面偶爾會出錯。線路始終傳輸真實資料。</legacyrestoration.setting.classic_psych_instruments.tooltip>
+  <legacyrestoration.setting.classic_psych_fatigue>疲勞與精神病</legacyrestoration.setting.classic_psych_fatigue>
+  <legacyrestoration.setting.classic_psych_fatigue.tooltip>疲勞會略微加重已有的精神病症狀，但不會引發精神病。</legacyrestoration.setting.classic_psych_fatigue.tooltip>
+  <legacyrestoration.setting.classic_psych_gentle>減少閃爍</legacyrestoration.setting.classic_psych_gentle>
+  <legacyrestoration.setting.classic_psych_gentle.tooltip>減緩幻覺中的亮度變化並消除監視器干擾。</legacyrestoration.setting.classic_psych_gentle.tooltip>
+  <legacyrestoration.setting.classic_psych_intensity>幻覺強度</legacyrestoration.setting.classic_psych_intensity>
+  <legacyrestoration.setting.classic_psych_intensity.tooltip>調節額外幻覺的頻率和強度。標準值為 1.0。</legacyrestoration.setting.classic_psych_intensity.tooltip>
+  <classicmind.bleed>出血</classicmind.bleed>
+  <classicmind.burn>燒傷</classicmind.burn>
+  <classicmind.breath>氧氣不足</classicmind.breath>
+  <classicmind.weak>生命徵象惡化</classicmind.weak>
+  <classicmind.floodalarm>進水</classicmind.floodalarm>
+  <classicmind.damage>船體受損</classicmind.damage>
+  <classicmind.heat>過熱</classicmind.heat>
+  <classicmind.air>空氣品質警報</classicmind.air>
+  <legacyrestoration.world.size>世界大小</legacyrestoration.world.size>
+  <legacyrestoration.world.width>地圖寬度</legacyrestoration.world.width>
+  <legacyrestoration.world.height>地圖高度</legacyrestoration.world.height>
+  <legacyrestoration.world.density>地點密度</legacyrestoration.world.density>
+  <legacyrestoration.world.outposts>前哨站密度</legacyrestoration.world.outposts>
+  <legacyrestoration.world.routes>航線密度</legacyrestoration.world.routes>
+  <legacyrestoration.world.vanilla>原版</legacyrestoration.world.vanilla>
+  <legacyrestoration.world.classic>經典</legacyrestoration.world.classic>
+  <legacyrestoration.world.large>大型</legacyrestoration.world.large>
+  <legacyrestoration.world.custom>自訂</legacyrestoration.world.custom>
+  <legacyrestoration.world.conflict>外部產生器</legacyrestoration.world.conflict>
+  <legacyrestoration.setting.classic_sonar_currents>聲納顯示洋流</legacyrestoration.setting.classic_sonar_currents>
+  <legacyrestoration.setting.classic_sonar_currents.tooltip>主動聲納脈衝經過時顯示當地水流。僅限單人遊戲。</legacyrestoration.setting.classic_sonar_currents.tooltip>
+  <legacyrestoration.setting.classic_stamina_display>體力顯示模式</legacyrestoration.setting.classic_stamina_display>
+  <legacyrestoration.setting.classic_stamina_display.tooltip>選擇體力消耗的顯示方式。隱藏提示不影響體力消耗或恢復。</legacyrestoration.setting.classic_stamina_display.tooltip>
+  <classicexertion.mode.native>原生狀態</classicexertion.mode.native>
+  <classicexertion.mode.bar>舊版體力條</classicexertion.mode.bar>
+  <classicexertion.mode.hidden>隱藏</classicexertion.mode.hidden>
+  <AfflictionName.classicexertion>疲勞</AfflictionName.classicexertion>
+  <AfflictionDescription.classicexertion>停下來喘口氣。</AfflictionDescription.classicexertion>
+  <classicexertion.light>輕微疲勞。呼吸開始加快。</classicexertion.light>
+  <classicexertion.moderate>疲勞。越來越難保持速度了，稍微休息一下吧。</classicexertion.moderate>
+  <classicexertion.heavy>重度疲勞。呼吸急促，肌肉已經不堪負荷。</classicexertion.heavy>
+  <classicexertion.exhausted>筋疲力盡。請停下來，等呼吸平穩後再繼續。</classicexertion.exhausted>
+</infotexts>
